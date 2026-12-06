@@ -219,11 +219,42 @@ dialog .in{padding:22px}
 .fmempty{position:absolute;inset:0;display:grid;place-items:center;color:var(--mut);font-size:14px;z-index:1;pointer-events:none}
 .rec li[data-tid]{cursor:pointer;border-radius:10px;transition:background .15s}.rec li[data-tid]:hover{background:var(--soft)}.rec li.on{background:var(--bsoft);box-shadow:inset 3px 0 0 #12b76a}.rec li.on time,.rec li.on span{padding-left:6px}
 #vMap,#railMap,#dMap,#fmOpen{display:none!important}.dbtn.three{grid-template-columns:1fr 1fr}
+
+.rl{display:none}
+.carc{padding-top:34px}
+@media(max-width:959px){
+ body{padding-bottom:calc(68px + env(safe-area-inset-bottom))}
+ .rail{display:flex!important;position:fixed;left:0;right:0;bottom:0;top:auto;z-index:60;flex-direction:row;justify-content:space-around;align-items:stretch;height:auto;min-height:0;padding:4px 4px calc(4px + env(safe-area-inset-bottom));background:var(--rail);box-shadow:0 -6px 20px rgb(0 0 0/.18)}
+ .rail a{flex:1;width:auto;height:58px;display:flex;flex-direction:column;gap:3px;align-items:center;justify-content:center;border-radius:14px;color:#9aa3b2}
+ .rail a svg{width:22px;height:22px}.rail a.on{background:#1b2230;color:#fff}.rail a.on svg{color:var(--blue)}
+ .rail .rl{display:block;font-size:11px;font-weight:600;white-space:nowrap}.rail a{text-decoration:none}
+ header{padding:10px 14px;gap:8px 10px;position:sticky;top:0;z-index:30}
+ header h1{font-size:20px;margin-right:auto}
+ header .views,#setBtn,header .sync{display:none!important}
+ header .carsel{order:5;flex:1 1 100%}header .carsel select{flex:1;width:100%}
+ header .lang button{min-height:34px;padding:0 10px}
+}
+@media(max-width:1099px){
+ .det{position:static!important;max-height:none!important;border-radius:18px!important;box-shadow:var(--sh)!important;z-index:auto!important}
+ #closeDet{display:none}
+ .fleet>.fmapw{order:1}.det{order:2}
+ .fleet{gap:12px}
+}
+@media(max-width:700px){
+ .fleet{padding:12px 10px 24px}
+ .fhead{flex-wrap:wrap}.fhead h2{font-size:26px}.fsearch{flex:1 1 100%;min-width:0}
+ .cards{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;margin:0 -10px;padding:2px 10px 8px;scrollbar-width:none}.cards::-webkit-scrollbar{display:none}
+ .cc{flex:0 0 76%;scroll-snap-align:start;min-height:200px}.cc.addc{flex-basis:46%}
+ .det{padding:16px}.det .big svg{max-height:120px}
+ .fleet>.fmapw{height:58vh;min-height:320px}
+ .fmhd b{font-size:15px;padding:7px 12px}.fmkm b{font-size:18px}
+ .dbtn button{min-height:46px}
+}
 </style>
-<script>const BUILD='r1796583823';(async()=>{try{const r=await fetch('version.json?'+Date.now(),{cache:'no-store'});const j=await r.json();if(j.v&&j.v!==BUILD&&sessionStorage.getItem('sp-rl')!==j.v){sessionStorage.setItem('sp-rl',j.v);location.reload()}}catch(e){}})();</script><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+<script>const BUILD='r1796587718';(async()=>{try{const r=await fetch('version.json?'+Date.now(),{cache:'no-store'});const j=await r.json();if(j.v&&j.v!==BUILD&&sessionStorage.getItem('sp-rl')!==j.v){sessionStorage.setItem('sp-rl',j.v);location.reload()}}catch(e){}})();</script><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
-<div class="app"><nav class="rail" aria-label="nav"><a href="#fleet" id="railFleet" aria-label="fleet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></a><a href="#entry" id="railTrip" aria-label="trip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16V7a1 1 0 0 1 1-1h10v10M14 9h4l3 4v3h-7"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg></a><a href="#map" id="railMap" aria-label="map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2zM9 4v14M15 6v14"/></svg></a><a href="#log" aria-label="log"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4h6v3H9zM9 12h6M9 16h4"/></svg></a><a href="#" id="railSet" aria-label="settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-2.9 1.2V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-2.9-1.2l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1A1.7 1.7 0 0 0 3 15H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.2-2.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1A1.7 1.7 0 0 0 9 4.6V4.5a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 2.9 1.2l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0 1.2 2.9h.1a2 2 0 1 1 0 4z"/></svg></a></nav><div>
+<div class="app"><nav class="rail" aria-label="nav"><a href="#fleet" id="railFleet" aria-label="fleet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span class="rl" data-t="fleet"></span></a><a href="#entry" id="railTrip" aria-label="trip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16V7a1 1 0 0 1 1-1h10v10M14 9h4l3 4v3h-7"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg><span class="rl" data-t="tripOne"></span></a><a href="#map" id="railMap" aria-label="map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2zM9 4v14M15 6v14"/></svg></a><a href="#log" id="railLog" aria-label="log"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4h6v3H9zM9 12h6M9 16h4"/></svg><span class="rl" data-t="openLog"></span></a><a href="#" id="railSet" aria-label="settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-2.9 1.2V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-2.9-1.2l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1A1.7 1.7 0 0 0 3 15H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.2-2.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1A1.7 1.7 0 0 0 9 4.6V4.5a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 2.9 1.2l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0 1.2 2.9h.1a2 2 0 1 1 0 4z"/></svg><span class="rl" data-t="settings"></span></a></nav><div>
 <header>
   <h1 data-t="title">Sõidupäevik</h1>
   <span class="views" role="group"><button type="button" id="vFleet" data-t="fleet">Autopark</button><button type="button" id="vTrip" data-t="trips">Sõidud</button><button type="button" id="vMap" data-t="map">Kaart</button></span>
@@ -526,13 +557,14 @@ let fTab='all',selCar=null;
 function carTrips(id){return everyTrip().filter(x=>carOf(x)===id).sort((a,b)=>a.date.localeCompare(b.date)||a.start-b.start)}
 function carStat(c){const L=carTrips(c.id);const last=L[L.length-1];const td=today();let st='new';if(last){const days=(new Date(td)-new Date(last.date))/864e5;st=last.date===td?'go':days<=7?'ok':'idle'}return{L,last,st,odo:last?last.end:c.odo0}}
 const BADGE={go:'b-go',ok:'b-ok',idle:'b-idle',new:'b-new'},STN={go:'stGo',ok:'stOk',idle:'stIdle',new:'stNew'};
-function renderFleet(){const cs=myCars();const q=norm($('fq').value||'');const stats=new Map(cs.map(c=>[c.id,carStat(c)]));
+function renderFleet(){const cs=myCars();if((!selCar||!cs.some(c=>c.id===selCar))&&innerWidth<1100&&cs.length)selCar=cs[0].id;const q=norm($('fq').value||'');const stats=new Map(cs.map(c=>[c.id,carStat(c)]));
   const cnt={all:cs.length,go:0,ok:0,idle:0,new:0};for(const s of stats.values())cnt[s.st]++;
   $('ftabs').innerHTML=['all','go','ok','idle','new'].filter(k=>k==='all'||cnt[k]).map(k=>`<button type="button" data-f="${k}" aria-pressed="${fTab===k}">${esc(k==='all'?t('all'):t(STN[k]))}<small>${cnt[k]}</small></button>`).join('');
   $('ftabs').querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{fTab=b.dataset.f;renderFleet()});
   const list=cs.filter(c=>{const s=stats.get(c.id);if(fTab!=='all'&&s.st!==fTab)return false;if(!q)return true;return norm([c.plate,c.car,s.last?who(s.last):''].join(' ')).includes(q)});
   $('cards').innerHTML=list.map(c=>{const s=stats.get(c.id);return`<button type="button" class="cc${c.id===selCar?' on':''}" data-c="${esc(c.id)}"><div class="top"><div><div class="pl">${esc(c.plate||t('carN'))}</div><div class="mk">${esc(c.car||'')}${c.year?' · '+esc(c.year):''}</div></div><span class="badge ${BADGE[s.st]}">${esc(t(STN[s.st]))}</span></div><dl><div><dt>${esc(t('lastAddr'))}</dt><dd>${esc(s.last?.to?.t||'—')}</dd></div><div><dt>${esc(t('odoNow'))}</dt><dd>${s.odo!=null?fmtN(s.odo)+' km':'—'}</dd></div><div><dt>${esc(t('lastDrv'))}</dt><dd>${esc(s.last?who(s.last)||'—':'—')}</dd></div></dl><div class="pic">${carSvg(c)}</div></button>`}).join('')+(boss?`<button type="button" class="cc addc" id="addCard">＋ ${esc(t('addCar'))}</button>`:'')+(mode==='local'&&!everyTrip().length?`<button type="button" class="cc addc" id="demoCard">${esc(t('loadDemo'))}</button>`:'');
   $('cards').querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{selCar=b.dataset.c;renderFleet()});
+  {const on=$('cards').querySelector('.cc.on');if(on&&innerWidth<=700)$('cards').scrollTo({left:on.offsetLeft-10,behavior:'smooth'})}
   const ac=$('addCard');if(ac)ac.onclick=()=>$('carAdd').click();const dc=$('demoCard');if(dc)dc.onclick=async()=>{try{const j=await (await fetch('demo.json')).json();const real=S.settings.cars.filter(c=>c.plate||c.car);S.settings={...j.settings,company:S.settings.company||j.settings.company,cars:[...real,...j.settings.cars],places:[...(S.settings.places||[]),...j.settings.places]};S.trips={...S.trips,...j.trips};carId=j.settings.cars[0].id;fixSettings();saveLocal();resetForm();renderAll()}catch(e){}};
   if(!selCar&&innerWidth>=1100&&list[0])selCar=list[0].id;
   renderDet(cs.find(c=>c.id===selCar),stats.get(selCar));resolveNames([...new Set(everyTrip().map(x=>x.by).filter(Boolean))])}
@@ -558,7 +590,7 @@ $('fq').addEventListener('input',()=>renderFleet());
 /* ---------- settings ---------- */
 let tmpPlaces=[];
 function drawPlaces(){$('plist').innerHTML=tmpPlaces.map((p,i)=>`<div class="pl"><div><b>${esc(p.name)}</b><small>${esc(p.addr)}</small></div><button type="button" data-x="${i}" aria-label="×">✕</button></div>`).join('');$('plist').querySelectorAll('[data-x]').forEach(b=>b.onclick=()=>{tmpPlaces.splice(+b.dataset.x,1);drawPlaces()})}
-$('railSet').onclick=e=>{e.preventDefault();$('setBtn').click()};
+$('railSet').onclick=e=>{e.preventDefault();$('setBtn').click()};$('railLog').onclick=e=>{e.preventDefault();showView('trip');setTimeout(()=>$('log').scrollIntoView({behavior:'smooth'}),60)};
 let tmpCars=[];
 async function driverNames(ids){if(!U)return{};const ps=await U.profiles(ids);const o={};for(const i of ids)o[i]=ps[i]?.name||'?';return o}
 document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a.mnt');if(!a)return;const r=a.closest('[data-i],.carrow,div');const inp=a.parentElement.querySelector('[data-k=plate]');const p=(inp&&inp.value||a.dataset.pl||'').replace(/\s+/g,'');if(p&&navigator.clipboard)navigator.clipboard.writeText(p).catch(()=>{})});
