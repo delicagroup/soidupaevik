@@ -196,8 +196,15 @@ dialog .in{padding:22px}
 .mnote{font-size:12px;color:var(--mut);margin-top:8px}
 @media(max-width:700px){.mapv{padding:8px 8px 24px}.mbox{height:64vh;min-height:400px}.mtop{left:8px;right:8px;top:8px;padding:10px}.mday .ib{min-width:36px}.mcard{position:static;margin-top:12px;max-width:none}.mctl{bottom:16px}.mch{grid-template-columns:repeat(2,minmax(0,1fr))}.mtop h3{font-size:17px}}
 .dbtn.three{grid-template-columns:1fr 1fr 1fr}
+
+#mgl{position:absolute;inset:0}.mbox.gl .mtiles,.mbox.gl .msvg{display:none}.mbox.gl{cursor:auto;background:light-dark(#f2efe9,#0e1116)}
+.pin{cursor:pointer;filter:drop-shadow(0 3px 4px rgb(16 24 40/.35));transition:transform .15s}.pin:hover{transform:translateY(-3px)}
+.maplibregl-popup-content{font:500 13px/1.4 Inter,system-ui,sans-serif;border-radius:12px;padding:8px 12px;box-shadow:0 6px 20px rgb(16 24 40/.18);color:#111827}
+.maplibregl-ctrl-attrib{font-size:11px}.mattr:empty{display:none}.mbox.gl .mattr{right:auto;left:72px;bottom:10px}
+.mtop,.mcard{backdrop-filter:saturate(1.4) blur(10px);background:light-dark(rgb(255 255 255/.92),rgb(18 23 33/.9))}
+.mctl button{background:light-dark(rgb(255 255 255/.95),rgb(18 23 33/.92))}
 </style>
-<script>const BUILD='r1796582034';(async()=>{try{const r=await fetch('version.json?'+Date.now(),{cache:'no-store'});const j=await r.json();if(j.v&&j.v!==BUILD&&sessionStorage.getItem('sp-rl')!==j.v){sessionStorage.setItem('sp-rl',j.v);location.reload()}}catch(e){}})();</script><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+<script>const BUILD='r1796582296';(async()=>{try{const r=await fetch('version.json?'+Date.now(),{cache:'no-store'});const j=await r.json();if(j.v&&j.v!==BUILD&&sessionStorage.getItem('sp-rl')!==j.v){sessionStorage.setItem('sp-rl',j.v);location.reload()}}catch(e){}})();</script><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
 <div class="app"><nav class="rail" aria-label="nav"><a href="#fleet" id="railFleet" aria-label="fleet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></a><a href="#entry" id="railTrip" aria-label="trip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16V7a1 1 0 0 1 1-1h10v10M14 9h4l3 4v3h-7"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg></a><a href="#map" id="railMap" aria-label="map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2zM9 4v14M15 6v14"/></svg></a><a href="#log" aria-label="log"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4h6v3H9zM9 12h6M9 16h4"/></svg></a><a href="#" id="railSet" aria-label="settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-2.9 1.2V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-2.9-1.2l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1A1.7 1.7 0 0 0 3 15H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.2-2.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1A1.7 1.7 0 0 0 9 4.6V4.5a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 2.9 1.2l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0 1.2 2.9h.1a2 2 0 1 1 0 4z"/></svg></a></nav><div>
@@ -215,7 +222,7 @@ dialog .in{padding:22px}
   <div class="mtop"><div><h3 data-t="mapTitle">Päeva marsruut</h3><div class="sub"><select id="mCar" aria-label="car"></select></div></div>
    <div class="mday"><button type="button" class="ib" id="mPrev" aria-label="prev">‹</button><input type="date" id="mDate"><button type="button" class="ib" id="mNext" aria-label="next">›</button><span class="mkm" id="mKm">0 km</span></div></div>
   <div class="mctl"><button type="button" id="mIn" aria-label="+">+</button><button type="button" id="mOut" aria-label="−">−</button><button type="button" id="mFit" aria-label="fit"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg></button></div>
-  <div class="mattr" id="mAttr">© Maa- ja Ruumiamet · teed © OpenStreetMap</div>
+  <div class="mattr" id="mAttr"></div>
  </div>
  <div class="mcard" id="mCard"></div>
 </div></div>
@@ -580,12 +587,12 @@ const mp=(lat,lon,z)=>{const s=256*(1<<z),sn=Math.sin(lat*Math.PI/180);return{x:
 const hasLL=p=>p&&isFinite(p.lat)&&isFinite(p.lon)&&p.lat;
 function dayTrips(){return carTrips(mapCar).filter(x=>x.date===mapDay)}
 function dayPts(L){const P=[];L.forEach((tr,i)=>{const a=tr.from,b=tr.to;if(hasLL(a)){const l=P[P.length-1];if(!l||l.lat!==a.lat||l.lon!==a.lon)P.push({...a,i})}if(hasLL(b))P.push({...b,i,p:tr.type==='P'});if(tr.round&&hasLL(a))P.push({...a,i,back:1})});return P}
-function mFit(){const P=dayPts(dayTrips());const box=$('mbox');const W=box.clientWidth||800,H=box.clientHeight||500;
+function mFit(){if(GL){glFit();return}const P=dayPts(dayTrips());const box=$('mbox');const W=box.clientWidth||800,H=box.clientHeight||500;
   const top=($('mbox').querySelector('.mtop')?.offsetHeight||70)+30,bot=(getComputedStyle($('mCard')).position==='absolute'?$('mCard').offsetHeight:0)+30;
   if(!P.length){MZ=7;MC=mp(58.65,25.0,7);return}
   for(let z=16;z>=6;z--){const q=P.map(p=>mp(p.lat,p.lon,z));const x0=Math.min(...q.map(a=>a.x)),x1=Math.max(...q.map(a=>a.x)),y0=Math.min(...q.map(a=>a.y)),y1=Math.max(...q.map(a=>a.y));
    if(x1-x0<=W-80&&y1-y0<=H-top-bot||z===6){MZ=z;MC={x:(x0+x1)/2,y:(y0+y1)/2-(top-bot)/2};return}}}
-function mDraw(){const box=$('mbox');if(!box||$('mapV').hidden)return;const W=box.clientWidth,H=box.clientHeight,z=MZ,n=1<<z;
+function mDraw(){const box=$('mbox');if(!box||$('mapV').hidden)return;if(GL){glDraw();return}const W=box.clientWidth,H=box.clientHeight,z=MZ,n=1<<z;
   const ox=MC.x-W/2,oy=MC.y-H/2;const tl=$('mtiles');const want=new Set();let h='';
   for(let tx=Math.floor(ox/256);tx<=Math.floor((ox+W)/256);tx++)for(let ty=Math.floor(oy/256);ty<=Math.floor((oy+H)/256);ty++){if(ty<0||ty>=n)continue;const x=((tx%n)+n)%n;want.add(z+'/'+x+'/'+ty);h+=`<img alt="" draggable="false" data-k="${z}/${x}/${ty}" src="${TILE(z)(x,ty)}" style="left:${tx*256-ox}px;top:${ty*256-oy}px">`}
   tl.innerHTML=h;tl.querySelectorAll('img').forEach(im=>{im.onerror=()=>{im.remove();mTileFail++;if(mTileFail>3&&!mTileOk)$('mAttr').textContent=t('mapNoTiles')};im.onload=()=>{mTileOk++}});
@@ -618,17 +625,46 @@ function renderMap(fit){const cs=myCars();if(!cs.length){$('mCard').innerHTML=`<
    ${L.length?`<ol class="mlist">${L.map((x,i)=>`<li class="${x.type==='P'?'p':''}" data-i="${i}"><i>${i+1}</i><span>${esc((x.from?.t||'?')+' → '+(x.to?.t||'?'))}${x.round?' ↺':''}<em>${esc(x.purpose||t(x.type==='P'?'personal':'business'))}${hasLL(x.to)?'':' · '+esc(t('mapNoPt'))}</em></span><b>${fmtN(x.end-x.start)} km</b></li>`).join('')}</ol>`:`<div class="mnone">${esc(t('mapEmpty'))}</div>`}
    ${off?`<div class="mnote">${esc(t('mapOff').replace('{n}',off))}</div>`:''}`;
   $('mbox').style.setProperty('--cardh',getComputedStyle($('mCard')).position==='absolute'?$('mCard').offsetHeight+'px':'0px');
-  $('mCard').querySelectorAll('li[data-i]').forEach(li=>li.onclick=()=>{const x=L[+li.dataset.i];const pts=[x.from,x.to].filter(hasLL);if(!pts.length)return;MZ=Math.max(MZ,14);const a=pts.map(p=>mp(p.lat,p.lon,MZ));MC={x:a.reduce((s,v)=>s+v.x,0)/a.length,y:a.reduce((s,v)=>s+v.y,0)/a.length};mDraw()});
-  if(fit)mFit();mDraw();mRoads()}
-async function mRoads(){if(!ROUTING)return;const P=dayPts(dayTrips());const day=mapDay,car=mapCar;let need=0,fail=0;const at=$('mAttr'),base=at.dataset.b||(at.dataset.b=at.textContent);for(let i=1;i<P.length;i++){if(mapDay!==day||mapCar!==car)return;const A=P[i-1],B=P[i];if(A.lat===B.lat&&A.lon===B.lon||RC[rkey([A,B])])continue;need++;at.textContent=t('roadWait');if(await road([A,B]))mDraw();else fail++}at.textContent=fail?t('roadFail'):base}
+  $('mCard').querySelectorAll('li[data-i]').forEach(li=>li.onclick=()=>{const x=L[+li.dataset.i];const pts=[x.from,x.to].filter(hasLL);if(!pts.length)return;if(GL){const b=new maplibregl.LngLatBounds();pts.forEach(p=>b.extend([p.lon,p.lat]));const r=hasLL(x.from)&&hasLL(x.to)?RC[rkey([x.from,x.to])]:null;if(r)r.geo.forEach(g=>b.extend([g[1],g[0]]));const card=$('mCard');GL.fitBounds(b,{padding:{top:($('mbox').querySelector('.mtop')?.offsetHeight||70)+50,bottom:(getComputedStyle(card).position==='absolute'?card.offsetHeight:0)+50,left:80,right:50},maxZoom:15,duration:700});return}MZ=Math.max(MZ,14);const a=pts.map(p=>mp(p.lat,p.lon,MZ));MC={x:a.reduce((s,v)=>s+v.x,0)/a.length,y:a.reduce((s,v)=>s+v.y,0)/a.length};mDraw()});
+  if(fit)mFit();mDraw();mRoads();if(ROUTING&&!glTry)glInit()}
+
+/* ---- vector map (MapLibre + OpenFreeMap) on the site ---- */
+let GL=null,glTry=false,glMk=[];
+const glDark=()=>matchMedia('(prefers-color-scheme: dark)').matches;
+function glLoad(){return new Promise((res,rej)=>{if(window.maplibregl)return res();const l=document.createElement('link');l.rel='stylesheet';l.href='https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css';document.head.appendChild(l);const s=document.createElement('script');s.src='https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js';s.onload=res;s.onerror=rej;document.head.appendChild(s)})}
+async function glInit(){glTry=true;try{await glLoad()}catch(e){return}
+  const box=$('mbox');const d=document.createElement('div');d.id='mgl';box.prepend(d);
+  const P=dayPts(dayTrips());const c=P.length?[P[0].lon,P[0].lat]:[25,58.65];
+  const map=new maplibregl.Map({container:d,style:'https://tiles.openfreemap.org/styles/'+(glDark()?'dark':'liberty'),center:c,zoom:P.length?11:6,dragRotate:false,pitchWithRotate:false,attributionControl:{compact:true},cooperativeGestures:false});
+  map.touchZoomRotate.disableRotation();
+  map.on('load',()=>{map.addSource('rt',{type:'geojson',data:{type:'FeatureCollection',features:[]}});
+    map.addLayer({id:'rt-case',type:'line',source:'rt',layout:{'line-cap':'round','line-join':'round'},paint:{'line-color':'#ffffff','line-width':['interpolate',['linear'],['zoom'],6,5,14,11],'line-opacity':.95}});
+    map.addLayer({id:'rt-line',type:'line',source:'rt',filter:['!=',['get','dash'],1],layout:{'line-cap':'round','line-join':'round'},paint:{'line-color':['case',['==',['get','p'],1],'#7a8699','#12b76a'],'line-width':['interpolate',['linear'],['zoom'],6,3,14,6.5]}});
+    map.addLayer({id:'rt-dash',type:'line',source:'rt',filter:['==',['get','dash'],1],layout:{'line-cap':'round','line-join':'round'},paint:{'line-color':'#12b76a','line-width':['interpolate',['linear'],['zoom'],6,2.5,14,5],'line-dasharray':[1.2,1.6]}});
+    GL=map;box.classList.add('gl');glDraw();glFit(false)});
+  map.on('error',()=>{})}
+function pinEl(fill,label,big){const e=document.createElement('div');e.className='pin'+(big?' big':'');e.innerHTML=`<svg viewBox="-17 -44 34 46" width="${big?38:32}" height="${big?51:43}"><path d="M0 0 C-5 -8 -15 -14 -15 -26 A15 15 0 1 1 15 -26 C15 -14 5 -8 0 0Z" fill="${fill}" stroke="#fff" stroke-width="3"/><text y="-21" text-anchor="middle" font-size="${label.length>1?11:14}" font-weight="700" fill="#fff" font-family="Inter,system-ui,sans-serif">${esc(label)}</text></svg>`;return e}
+function glDraw(){if(!GL)return;const L=dayTrips(),P=dayPts(L);const F=[];
+  for(let i=1;i<P.length;i++){const A=P[i-1],B=P[i];if(A.lat===B.lat&&A.lon===B.lon)continue;const r=RC[rkey([A,B])];F.push({type:'Feature',properties:{dash:r?0:1,p:B.p||(A.back&&A.p)?1:0},geometry:{type:'LineString',coordinates:r?r.geo.map(g=>[g[1],g[0]]):[[A.lon,A.lat],[B.lon,B.lat]]}})}
+  GL.getSource('rt')?.setData({type:'FeatureCollection',features:F});
+  glMk.forEach(m=>m.remove());glMk=[];
+  const seen=new Map();P.forEach((p,i)=>{const k=p.lat.toFixed(5)+','+p.lon.toFixed(5);if(!seen.has(k))seen.set(k,{p,n:[]});seen.get(k).n.push(i)});
+  let k=0;const all=[...seen.values()];all.forEach(({p,n},idx)=>{const first=n[0]===0,last=n.includes(P.length-1)&&!first;
+    const el=pinEl(first?'#12b76a':last?'#f5a300':p.p?'#8a94a6':'#1463ff',first?'A':last?'B':String(idx),first||last);
+    const m=new maplibregl.Marker({element:el,anchor:'bottom'}).setLngLat([p.lon,p.lat]).setPopup(new maplibregl.Popup({offset:40,closeButton:false}).setText(p.t||'')).addTo(GL);glMk.push(m)})}
+function glFit(anim=true){if(!GL)return;const P=dayPts(dayTrips());if(!P.length){GL.easeTo({center:[25,58.65],zoom:6,duration:anim?500:0});return}
+  const b=new maplibregl.LngLatBounds();P.forEach(p=>b.extend([p.lon,p.lat]));for(let i=1;i<P.length;i++){const r=RC[rkey([P[i-1],P[i]])];if(r)r.geo.forEach(g=>b.extend([g[1],g[0]]))}
+  const top=($('mbox').querySelector('.mtop')?.offsetHeight||70)+50,card=$('mCard'),bot=(getComputedStyle(card).position==='absolute'?card.offsetHeight:0)+50;
+  GL.fitBounds(b,{padding:{top,bottom:bot,left:80,right:50},maxZoom:15,duration:anim?700:0})}
+async function mRoads(){if(!ROUTING)return;const P=dayPts(dayTrips());const day=mapDay,car=mapCar;let need=0,fail=0;const at=$('mAttr'),base=at.dataset.b||(at.dataset.b=at.textContent);for(let i=1;i<P.length;i++){if(mapDay!==day||mapCar!==car)return;const A=P[i-1],B=P[i];if(A.lat===B.lat&&A.lon===B.lon||RC[rkey([A,B])])continue;need++;at.textContent=t('roadWait');if(await road([A,B]))mDraw();else fail++}at.textContent=fail?t('roadFail'):base;if(GL&&mapDay===day&&mapCar===car)glFit()}
 function openMap(id,day){mapCar=id||mapCar;mapDay=day||null;if(mapCar&&!day){const L=carTrips(mapCar);mapDay=L.length?L[L.length-1].date:today()}showView('map')}
 {const box=$('mbox');let dr=null;
- box.addEventListener('pointerdown',e=>{if(e.target.closest('.mtop,.mctl,.mcard'))return;dr={x:e.clientX,y:e.clientY,c:{...MC}};box.setPointerCapture(e.pointerId);box.classList.add('drag')});
+ box.addEventListener('pointerdown',e=>{if(GL)return;if(e.target.closest('.mtop,.mctl,.mcard'))return;dr={x:e.clientX,y:e.clientY,c:{...MC}};box.setPointerCapture(e.pointerId);box.classList.add('drag')});
  box.addEventListener('pointermove',e=>{if(!dr)return;MC={x:dr.c.x-(e.clientX-dr.x),y:dr.c.y-(e.clientY-dr.y)};mDraw()});
  const up=()=>{dr=null;box.classList.remove('drag')};box.addEventListener('pointerup',up);box.addEventListener('pointercancel',up);
- const zoom=(d,cx,cy)=>{const nz=Math.min(18,Math.max(6,MZ+d));if(nz===MZ)return;const W=box.clientWidth,H=box.clientHeight;cx??=W/2;cy??=H/2;const f=2**(nz-MZ);const px=MC.x-W/2+cx,py=MC.y-H/2+cy;MC={x:px*f-cx+W/2,y:py*f-cy+H/2};MZ=nz;mDraw()};
- box.addEventListener('wheel',e=>{if(e.target.closest('.mcard'))return;e.preventDefault();const r=box.getBoundingClientRect();zoom(e.deltaY<0?1:-1,e.clientX-r.left,e.clientY-r.top)},{passive:false});
- box.addEventListener('dblclick',e=>{if(e.target.closest('.mtop,.mctl,.mcard'))return;const r=box.getBoundingClientRect();zoom(1,e.clientX-r.left,e.clientY-r.top)});
+ const zoom=(d,cx,cy)=>{if(GL){d>0?GL.zoomIn():GL.zoomOut();return}const nz=Math.min(18,Math.max(6,MZ+d));if(nz===MZ)return;const W=box.clientWidth,H=box.clientHeight;cx??=W/2;cy??=H/2;const f=2**(nz-MZ);const px=MC.x-W/2+cx,py=MC.y-H/2+cy;MC={x:px*f-cx+W/2,y:py*f-cy+H/2};MZ=nz;mDraw()};
+ box.addEventListener('wheel',e=>{if(GL)return;if(e.target.closest('.mcard'))return;e.preventDefault();const r=box.getBoundingClientRect();zoom(e.deltaY<0?1:-1,e.clientX-r.left,e.clientY-r.top)},{passive:false});
+ box.addEventListener('dblclick',e=>{if(GL)return;if(e.target.closest('.mtop,.mctl,.mcard'))return;const r=box.getBoundingClientRect();zoom(1,e.clientX-r.left,e.clientY-r.top)});
  $('mIn').onclick=()=>zoom(1);$('mOut').onclick=()=>zoom(-1);$('mFit').onclick=()=>{mFit();mDraw()};
  $('mCar').onchange=()=>{mapCar=$('mCar').value;const L=carTrips(mapCar);mapDay=L.length?L[L.length-1].date:today();renderMap(true)};
  $('mDate').onchange=()=>{if($('mDate').value){mapDay=$('mDate').value;renderMap(true)}};
