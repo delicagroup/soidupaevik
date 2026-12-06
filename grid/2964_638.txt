@@ -1,0 +1,10 @@
+Aegviidu metskond 29	3656	59.29608	25.54458
+Aegviidu metskond 59	3656	59.29210	25.53782
+Aegviidu metskond 60	3656	59.29057	25.53105
+Anija metskond 101	1327	59.29894	25.52370
+Kõrvemaa maastikukaitseala 68	3656	59.28394	25.54240
+Kõrvemaa maastikukaitseala 69	3656	59.28204	25.53663
+Kõrvemaa maastikukaitseala 80	3656	59.28629	25.54576
+Ado	3656	59.29464	25.54702
+Tombi	3656	59.28240	25.53834
+Karjamaa	3656	59.29059	25.52451

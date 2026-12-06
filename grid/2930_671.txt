@@ -1,0 +1,4 @@
+Kääpa maastikukaitseala 4	1115	58.61499	26.85869
+Kääpa maastikukaitseala 5	1115	58.60671	26.85413
+Kääpa maastikukaitseala 6	1115	58.60609	26.86220
+Maarjamõisa	1807	58.61646	26.84622

@@ -1,0 +1,3 @@
+Vaivara metskond 21	716	59.25749	27.85901
+Vaivara metskond 22	716	59.24945	27.87892
+Kassikaku	716	59.24617	27.85286

@@ -1,0 +1,4 @@
+Põdrasoo turbatootmisala	3778	57.68184	26.80012
+Rõuge metskond 1	4329	57.68631	26.82287
+Rõuge metskond 85	4329	57.68055	26.80678
+Mihkli	4689	57.68156	26.83549

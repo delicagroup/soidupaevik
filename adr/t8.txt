@@ -1,0 +1,298 @@
+1 Tallinn-Narva tee T8	1868	59.36813	27.40791
+1 Tallinn-Narva tee T8	4247	59.40432	28.05041
+11 Tallinna ringtee T8	1290	59.32672	24.78135
+11 Tallinna ringtee T8	4048	59.35812	24.88971
+11 Tallinna ringtee T8	583	59.31156	24.55539
+11115 Kurna-Tuhala tee T8	2056	59.34895	24.79681
+11115 Kurna-Tuhala tee T8	29	59.34085	24.82134
+11116 Kanama-Jõgisoo tee T8	598	59.31070	24.56087
+11290 Tallinn-Lagedi tee T8	726	59.41548	24.89767
+11334 Raeküla tee T8	13	59.38732	24.85054
+13103 Lüganuse-Oandu-Tudu tee T8	307	59.34358	27.01493
+13115 Kohtla - Kohtla-Nõmme tee T8	875	59.35826	27.18922
+13178 Püssi jaama tee T8	390	59.36414	27.04852
+13178 Püssi jaama tee T8	971	59.35994	27.04941
+15126 Ambla-Tamsalu tee T8	63	59.19300	25.83543
+15133 Käravete-Aravete tee T8	1248	59.14551	25.75302
+18178 Värska-Ulitina tee T8	2692	57.95308	27.64004
+18179 Värska sanatooriumi tee T8	3505	57.97092	27.62444
+19202 Pärnu-Jaagupi - Kergu tee T8	1442	58.62134	24.53829
+19278 Sindi-Lodja-Silla tee T8	1477	58.34093	24.62043
+2 Tallinn-Tartu-Võru-Luhamaa tee T8	233	58.31235	26.71999
+2 Tallinn-Tartu-Võru-Luhamaa tee T8	3834	58.70767	25.89800
+22103 Tartu-Ilmatsalu-Rõhu tee T8	2517	58.38772	26.56459
+22129 Tõrvandi-Lemmatsi tee T8	229	58.33374	26.70679
+22132 Ülenurme-Külitse tee T8	234	58.31171	26.70668
+22133 Reola-Unipiha tee T8	1603	58.29355	26.71188
+22140 Tõrvandi-Roiu-Uniküla tee T8	229	58.33107	26.72570
+22140 Tõrvandi-Roiu-Uniküla tee T8	296	58.32398	26.80277
+22155 Nõo-Tamsa tee T8	380	58.27481	26.53255
+22845 Kabina kergliiklustee T8	254	58.36169	26.79664
+24124 Viljandi - Suure-Jaani tee T8	618	58.53501	25.46603
+3 Jõhvi-Tartu-Valga tee T8	557	58.33084	26.64610
+38 Põltsamaa-Võhma tee T8	2741	58.63411	25.70219
+45 Tartu-Räpina-Värska tee T8	1201	58.37218	26.79872
+45 Tartu-Räpina-Värska tee T8	1412	58.10264	27.45068
+45 Tartu-Räpina-Värska tee T8	282	58.08125	27.52792
+5 Pärnu-Rakvere-Sõmeru tee T8	1579	59.36288	26.41869
+51 Viljandi-Põltsamaa tee T8	1490	58.53364	25.94493
+52 Viljandi-Rõngu tee T8	2077	58.27849	25.69141
+5650316 Pargi tee T8	1451	58.91250	25.52455
+6080009 Kuusiku-Tuuleveski tee T8	250	58.10732	26.13442
+72 Sangaste-Tõlliste tee T8	248	57.92527	26.32659
+78 Kuressaare-Kihelkonna-Veere tee T8	1337	58.27353	22.45440
+81 Kärdla-Käina tee T8	3554	58.94669	22.77166
+92 Tartu - Viljandi - Kilingi-Nõmme tee T8	2854	58.35788	26.62708
+A. H. Tammsaare tee T8	39	59.40998	24.67219
+Aardla tänav T84	254	58.35414	26.69781
+Ahero tee T8	1840	57.71942	26.48336
+Ahtme maantee T8	1091	59.30720	27.45498
+Ahtri tänav T8	49	59.44142	24.75345
+Ahula-Aravete jalgrattatee T8	1544	59.12701	25.74304
+Aia tänav T8	255	58.37792	24.50170
+Aia-Innu tee T8	1008	59.50174	25.56619
+Aisa tänav T8	255	58.37630	24.51772
+Ajataguse tee T8	1387	59.52986	25.15585
+Akadeemia tee T8	40	59.40784	24.64874
+Anne tänav T80	254	58.37758	26.76209
+Anne tänav T83	254	58.37555	26.76074
+Anne tänav T84	254	58.37874	26.76299
+Anne tänav T85	254	58.37565	26.76268
+Anne tänav T86	254	58.37715	26.76349
+Anne tänav T89	254	58.37665	26.76246
+Anton Hansen Tammsaare puiestee T8	255	58.37445	24.52523
+Astangu tänav T8	40	59.40445	24.64233
+Betooni tänav T8	48	59.42839	24.87552
+Ebavere kergtee T8	1701	59.10497	26.23043
+Edu tänav T8	850	58.88347	25.52846
+Ehitajate tee T8	255	58.39106	24.54212
+Ehitajate tee T8	40	59.42136	24.64968
+Endla tänav T8	38	59.42889	24.70616
+Filtri tee T8	49	59.42233	24.77138
+Friedrich Reinhold Kreutzwaldi tänav T8	254	58.38881	26.69032
+Gonsiori tänav T8	49	59.43525	24.76249
+Haapsalu maantee T8	255	58.38800	24.47965
+Haraka tänav T8	255	58.35779	24.56347
+Hariduse tänav T8	879	59.35182	27.41570
+Harju tänav T8	255	58.35749	24.55776
+Harkumetsa tee T8	40	59.39988	24.64424
+Hirve tänav T8	255	58.34862	24.57022
+Iisaku kergliiklustee T8	401	59.10985	27.30521
+Jaama tänav T8	287	58.06979	27.08008
+Jaama tänav T8	879	59.36296	27.41090
+Jaama tänav T89	254	58.38264	26.74552
+Jaamaküla tee T8	1867	59.30618	27.40626
+Jalgrattatee T8	914	58.70167	22.58388
+Juhan Smuuli tee T8	48	59.42416	24.83765
+Juurikaru kergliiklustee T8	1514	58.64255	25.08349
+Järveotsa tee T8	40	59.40832	24.64356
+Jõeküla tee T8	40	59.43986	24.59370
+Kaalepi-Seidla kergliiklustee T8	2893	59.09711	25.69726
+Kaare tänav T8	879	59.34765	27.41316
+Kadaka puiestee T8	37	59.38645	24.64025
+Kadaka tee T8	40	59.39792	24.63846
+Kadakaranna tänav T8	1387	59.52354	25.14879
+Kaevu tänav T8	255	58.40303	24.49924
+Kakumäe tee T8	40	59.45478	24.58011
+Kalaranna tänav T8	51	59.44920	24.74280
+Kalasadama tänav T8	51	59.44497	24.75040
+Kalevi puiestee T8	255	58.34655	24.57158
+Kanali tänav T8	255	58.37724	24.52254
+Kannusaare tee T8	780	57.73910	26.61506
+Karja tänav T8	255	58.37622	24.52325
+Kasekese tänav T8	850	58.88585	25.53380
+Kastani tänav T8	1474	59.33761	27.38009
+Kasteheina tänav T8	2056	59.34881	24.77938
+Kaubasadama tee T8	276	58.39025	24.44552
+Kergliiklustee T8	2056	59.35149	24.77427
+Kergliiklustee T8	534	59.29916	24.84709
+Kergliiklustee T8	537	59.29293	24.85345
+Kesk tänav T8	255	58.39059	24.46251
+Kesktee T8	50	59.49074	24.85984
+Kipri tänav T8	254	58.40969	26.69315
+Kirsi tänav T8	255	58.40011	24.50871
+Kitsarööpa tee T8	37	59.38798	24.67457
+Kivi tänav T8	311	57.85931	26.98880
+Kloostrimetsa tee T8	50	59.47301	24.88711
+Kooli tänav T8	255	58.38172	24.51827
+Kopli tee T8	54	59.39379	24.79936
+Kopli tänav T8	51	59.45509	24.68330
+Korese tänav T8	40	59.43953	24.60758
+Kraavi ringtee T8	3023	57.85760	26.54362
+Kristeni tänav T8	40	59.43999	24.57584
+Kuldala tee T8	54	59.40543	24.80538
+Kullerkupu tänav T8	2056	59.35310	24.77732
+Kurna tee T8	534	59.30958	24.83850
+Kuuseheki tänav T8	583	59.33096	24.57242
+Käo tänav T8	255	58.34965	24.57994
+Kärsna tee T8	793	57.85745	26.47622
+Kõlviku tee T8	50	59.48263	24.87741
+Kõrgepinge tänav T8	40	59.41328	24.66245
+Küti tee T8	54	59.39598	24.79413
+Laagna tee T8	48	59.44295	24.87223
+Lagedi tee T8	48	59.44111	24.91090
+Lai tänav T8	255	58.38682	24.51025
+Lastekodu tänav T8	49	59.42996	24.76913
+Lauri tee T8	50	59.48123	24.84489
+Lembitu tänav T8	255	58.35285	24.56440
+Lepiku tee T8	50	59.48038	24.88324
+Liikuri tänav T8	48	59.43989	24.81714
+Lille tänav T8	255	58.39908	24.51309
+Lubja tänav T8	255	58.40206	24.48929
+Läike tee T8	54	59.40026	24.82196
+Maarjamõisa kergtee T8	1248	59.13128	25.74361
+Maeru tee T8	172	59.30951	24.25009
+Mai tänav T8	255	58.37219	24.53050
+Maidla-Kiviõli kergliiklustee T8	1176	59.33954	26.99945
+Maidla-Savala jalgtee T8	2216	59.32780	27.01090
+Malmi tänav T8	879	59.35921	27.44964
+Manufaktuuri tänav T8	51	59.44908	24.70425
+Merimetsa tänav T8	255	58.35671	24.56395
+Merirahu tänav T8	40	59.44691	24.61108
+Merivälja tee T8	50	59.47960	24.84051
+Metsamarja põik T8	1387	59.52015	25.15333
+Mooni tänav T8	38	59.42014	24.70673
+Muhu kergtee T8	1484	58.60565	23.23362
+Murksi-Parksi tee T8	3005	59.49956	25.75266
+Mustamäe tee T8	38	59.42766	24.70275
+Mäe tänav T8	255	58.39044	24.52859
+Mändjala kergtee T8	1061	58.21946	22.34049
+Männiku tee T8	37	59.37106	24.71689
+Mõigu tee T8	54	59.39494	24.81405
+Mõisavahe tänav T81	254	58.36722	26.77568
+Narva maantee T8	48	59.45489	24.86626
+Narva maantee T8	879	59.35948	27.42949
+Niidu tänav T8	255	58.39863	24.54401
+Niidu tänav T8	850	58.88459	25.52806
+Nina-Kiriku tee T8	2514	58.60426	27.20997
+Oja tänav T8	255	58.39663	24.50126
+Opmani tee T8	1288	59.32683	24.79582
+Padriku tee T8	50	59.48352	24.85203
+Pae tänav T8	48	59.42832	24.80430
+Paide maantee T8	274	58.36675	24.59629
+Paide maantee kergliiklustee T8	274	58.37338	24.61495
+Palderjani tee T8	50	59.49070	24.86120
+Paldiski maantee T8	40	59.42580	24.65859
+Paldiski mnt lõik T8	40	59.40058	24.60713
+Paljassaare tee T8	51	59.46265	24.70818
+Pallasti tänav T8	48	59.43086	24.79181
+Papiniidu tänav T8	255	58.36694	24.52857
+Pardi tänav T8	255	58.37462	24.51977
+Pargi tänav T8	879	59.35553	27.41679
+Paul Kerese tänav T8	178	59.37279	28.14403
+Peeterristi tee T8	178	59.41919	28.04434
+Peterburi tee T8	48	59.44281	24.90569
+Pikaliiva tänav T8	40	59.42580	24.61841
+Pirita tee T8	49	59.44549	24.80018
+Priisle tee T8	48	59.45405	24.88576
+Punane tänav T8	48	59.43388	24.83667
+Puru tee T8	879	59.35012	27.41990
+Päevakoera tänav T8	50	59.48111	24.87955
+Pärnamäe tee T8	50	59.46942	24.90110
+Pärnu maantee T8	49	59.40684	24.73349
+Põhja-Kudruküla tee T8	178	59.42778	28.03762
+Raatuse tänav T82	254	58.38347	26.73639
+Raatuse tänav T85	254	58.38420	26.73965
+Raatuse tänav T86	254	58.38377	26.73759
+Raba tänav T8	255	58.40136	24.51819
+Raeküla raudtee T8	255	58.36592	24.56033
+Raguli tee T8	791	57.81126	26.60689
+Rahu tee T8	48	59.45201	24.87088
+Rakvere tänav T8	879	59.35888	27.40884
+Randvere tee T8	50	59.49061	24.87898
+Ranna promenaad T8	53	59.48917	25.45331
+Ranniku tee T8	50	59.48834	24.86106
+Raudkivi tee T8	54	59.40222	24.80724
+Raudtee tänav T8	879	59.35996	27.44903
+Raudtee tänav T82	254	58.34829	26.69516
+Rehepapi tee T8	229	58.33164	26.70628
+Riia maantee T8	2	58.34939	25.58276
+Riia maantee T8	255	58.37307	24.54186
+Ringi tänav T8	255	58.38437	24.48823
+Ringtee tänav T8	254	58.34355	26.71983
+Ristiku tänav T8	534	59.30787	24.82584
+Ritsiku tänav T8	2656	57.63289	26.64096
+Roheline tänav T8	255	58.40360	24.49814
+Rohu tänav T8	255	58.39769	24.50567
+Roosi tänav T8	850	58.88836	25.52918
+Roosi tänav T81	254	58.38970	26.73932
+Roosi tänav T83	254	58.39182	26.74157
+Roosi tänav T85	254	58.39143	26.74352
+Roosi tänav T87	254	58.39058	26.74515
+Roostiku tänav T8	40	59.44205	24.57209
+Rukkilille tänav T8	2056	59.35278	24.77620
+Rävala puiestee T8	49	59.43392	24.75747
+Rääma tänav T8	255	58.38901	24.52715
+Savastvere-Mäike tee T8	1613	58.61522	27.06826
+Seidla-Ahula jalgrattatee T8	1544	59.10470	25.71199
+Sepa tänav T8	51	59.46316	24.67893
+Sepamäe tee T8	534	59.31391	24.83136
+Sipelga tänav T8	39	59.40654	24.69924
+Sompa tee T8	50	59.47531	24.87728
+Sompa tänav T8	879	59.35634	27.38853
+Sonda-Kiviõli jalgtee T8	1691	59.35467	26.87975
+Sulemõisa tee T8	1488	57.66645	26.63272
+Suur-Jõe tänav T8	255	58.38680	24.51624
+Suur-Sõjamäe tänav T8	48	59.41578	24.85487
+Suure-Jaani - Olustvere tee T8	3780	58.54155	25.52876
+Suuresere tee T8	2881	57.76004	26.55919
+Suve tänav T8	51	59.43568	24.72955
+Sõle tänav T8	51	59.43819	24.70768
+Sõpruse tänav T8	401	59.09836	27.30524
+Sõrve maantee T8	2542	58.22876	22.39119
+Sügaoru tänav T8	380	58.26709	26.52518
+Tallinna maantee T8	255	58.40188	24.49283
+Taludevahe tänav T8	40	59.43580	24.56508
+Tamme tänav T8	1474	59.33513	27.38402
+Tamme-Kangru tee T8	2056	59.34261	24.78973
+Tammiste raudtee T8	255	58.39133	24.56573
+Tammiste tee T8	255	58.37513	24.56882
+Tani tee T8	3087	58.53087	24.88800
+Tanuma tänav T8	40	59.42984	24.62909
+Tartu maantee T8	379	58.23211	26.40948
+Tehnika tänav T8	49	59.42282	24.76541
+Telliskivi tänav T8	51	59.44060	24.72964
+Tervise tänav T8	254	58.36276	26.68340
+Tiskre tee T8	40	59.43720	24.58090
+Tiskrevälja tänav T8	40	59.43759	24.56094
+Tondi tänav T8	49	59.41489	24.73917
+Toome puiestee T8	37	59.38140	24.63347
+Tule tänav T8	583	59.31282	24.56193
+Tuljaku tänav T8	850	58.88396	25.52768
+Tähe tänav T85	254	58.36280	26.73054
+Tõdva-Hageri kergtee T8	305	59.20680	24.66474
+Tõugu-Joandu tee T8	20	59.51437	25.81947
+Tõusu tee T8	1533	59.52142	25.27264
+Tööstuse tänav T8	51	59.45371	24.70460
+Tööstuse tänav T8	534	59.31145	24.83450
+Ujula tänav T8	254	58.38815	26.72388
+Ujula tänav T84	254	58.39087	26.71758
+Uuri-Pudisoo tee T8	1008	59.50921	25.54845
+Uus-Sauga tänav T8	255	58.39189	24.49062
+Uus-Tehase tänav T8	117	59.41153	27.26375
+Vabaduse puiestee T8	37	59.36788	24.65214
+Vabaõhumuuseumi tee T8	40	59.44394	24.59807
+Vahe tänav T8	255	58.39745	24.46919
+Vahtramäe tee T8	50	59.49053	24.85658
+Vaksali tänav T8	254	58.37294	26.70845
+Valdeku tänav T8	37	59.37579	24.73157
+Vana-Järveküla tee T8	46	59.38216	24.80503
+Vana-Rannamõisa tee T8	40	59.43654	24.60449
+Vana-Sauga tänav T8	255	58.39079	24.47785
+Vanatee T8	2116	58.40405	26.67996
+Vanaveski tee T8	3863	58.37406	25.30982
+Veerenni tänav T8	49	59.41650	24.75326
+Vektori tänav T8	557	58.34942	26.67282
+Veski tänav T8	534	59.31224	24.83951
+Veski tänav T8	879	59.36240	27.41598
+Veskitaguse tee T8	1524	59.31431	24.95405
+Vilja tänav T8	850	58.88905	25.53003
+Viljandi maantee T8	37	59.36219	24.76467
+Voika tänav T8	380	58.27195	26.52201
+Volmre tänav T8	40	59.42433	24.63162
+Väike-Posti tänav T8	255	58.37953	24.51118
+Väljamäe põik T8	869	59.32904	24.83728
+Väljaotsa tee T8	46	59.38515	24.79806
+Võru tänav T83	254	58.35329	26.72030
+Võru tänav T85	254	58.35522	26.72209
+Ülemiste tee T8	48	59.42368	24.79810

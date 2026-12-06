@@ -1,0 +1,233 @@
+D. O. Wirkhausi tn 1	691	58.40887	26.76459
+D. O. Wirkhausi tn 10	691	58.40946	26.76613
+D. O. Wirkhausi tn 11	691	58.40873	26.77047
+D. O. Wirkhausi tn 12	691	58.40959	26.76742
+D. O. Wirkhausi tn 13	691	58.40873	26.77047
+D. O. Wirkhausi tn 14	691	58.40997	26.76761
+D. O. Wirkhausi tn 15	691	58.40873	26.77047
+D. O. Wirkhausi tn 16	691	58.40960	26.76844
+D. O. Wirkhausi tn 17	691	58.40841	26.77094
+D. O. Wirkhausi tn 18	691	58.40955	26.76956
+D. O. Wirkhausi tn 19	691	58.40767	26.77047
+D. O. Wirkhausi tn 2	691	58.40996	26.76351
+D. O. Wirkhausi tn 20	691	58.40938	26.77073
+D. O. Wirkhausi tn 21	691	58.40767	26.77047
+D. O. Wirkhausi tn 22	691	58.40935	26.77184
+D. O. Wirkhausi tn 23	691	58.40774	26.76874
+D. O. Wirkhausi tn 24	691	58.40908	26.77193
+D. O. Wirkhausi tn 25	691	58.40774	26.76874
+D. O. Wirkhausi tn 26	691	58.40879	26.77198
+D. O. Wirkhausi tn 27	691	58.40787	26.76778
+D. O. Wirkhausi tn 28	691	58.40847	26.77196
+D. O. Wirkhausi tn 29	691	58.40770	26.76646
+D. O. Wirkhausi tn 3	691	58.40896	26.76744
+D. O. Wirkhausi tn 30	691	58.40817	26.77186
+D. O. Wirkhausi tn 31	691	58.40770	26.76646
+D. O. Wirkhausi tn 32	691	58.40794	26.77184
+D. O. Wirkhausi tn 33	691	58.40770	26.76646
+D. O. Wirkhausi tn 34	691	58.40767	26.77180
+D. O. Wirkhausi tn 35	691	58.40770	26.76646
+D. O. Wirkhausi tn 36	691	58.40705	26.77174
+D. O. Wirkhausi tn 37	691	58.40802	26.76487
+D. O. Wirkhausi tn 38	691	58.40705	26.77174
+D. O. Wirkhausi tn 39	691	58.40802	26.76487
+D. O. Wirkhausi tn 4	691	58.40982	26.76401
+D. O. Wirkhausi tn 40	691	58.40698	26.77102
+D. O. Wirkhausi tn 41	691	58.40816	26.76374
+D. O. Wirkhausi tn 42	691	58.40694	26.77030
+D. O. Wirkhausi tn 44	691	58.40697	26.76932
+D. O. Wirkhausi tn 46	691	58.40703	26.76814
+D. O. Wirkhausi tn 48	691	58.40700	26.76688
+D. O. Wirkhausi tn 5	691	58.40897	26.76841
+D. O. Wirkhausi tn 50	691	58.40698	26.76571
+D. O. Wirkhausi tn 52	691	58.40709	26.76435
+D. O. Wirkhausi tn 54	691	58.40709	26.76435
+D. O. Wirkhausi tn 56	691	58.40752	26.76393
+D. O. Wirkhausi tn 6	691	58.40964	26.76460
+D. O. Wirkhausi tn 7	691	58.40897	26.76841
+D. O. Wirkhausi tn 8	691	58.40952	26.76526
+D. O. Wirkhausi tn 9	691	58.40891	26.76928
+David Otto Wirkhausi tänav	691	58.40926	26.76721
+E. Wiiralti tn 1	254	58.35958	26.78027
+E. Wiiralti tn 11	254	58.35951	26.78165
+E. Wiiralti tn 15	254	58.35949	26.78197
+E. Wiiralti tn 17	254	58.35957	26.78217
+E. Wiiralti tn 19	254	58.35947	26.78242
+E. Wiiralti tn 2	254	58.36323	26.78639
+E. Wiiralti tn 21	254	58.35945	26.78264
+E. Wiiralti tn 23	254	58.35944	26.78286
+E. Wiiralti tn 25	254	58.35943	26.78308
+E. Wiiralti tn 27	254	58.35950	26.78336
+E. Wiiralti tn 29	254	58.35942	26.78358
+E. Wiiralti tn 3	254	58.35966	26.78094
+E. Wiiralti tn 31	254	58.35943	26.78464
+E. Wiiralti tn 33	254	58.35945	26.78578
+E. Wiiralti tn 35	254	58.35961	26.78661
+E. Wiiralti tn 37	254	58.35916	26.78932
+E. Wiiralti tn 39	254	58.35901	26.78976
+E. Wiiralti tn 41	254	58.35891	26.79017
+E. Wiiralti tn 43	254	58.35876	26.79107
+Eduard Wiiralti tänav T1	254	58.35932	26.77969
+Eduard Wiiralti tänav T11	254	58.35970	26.78464
+Eduard Wiiralti tänav T37	254	58.35893	26.79113
+F. J. Wiedemanni tn 1	149	58.94911	23.53584
+F. J. Wiedemanni tn 1	49	59.43650	24.77826
+F. J. Wiedemanni tn 1	609	58.80974	25.43017
+F. J. Wiedemanni tn 10	149	58.94840	23.53454
+F. J. Wiedemanni tn 10	49	59.43554	24.78099
+F. J. Wiedemanni tn 10	609	58.80820	25.43614
+F. J. Wiedemanni tn 11	149	58.94752	23.53487
+F. J. Wiedemanni tn 11	49	59.43609	24.78040
+F. J. Wiedemanni tn 11	609	58.80856	25.43827
+F. J. Wiedemanni tn 11/1	149	58.94753	23.53512
+F. J. Wiedemanni tn 11a	149	58.94755	23.53550
+F. J. Wiedemanni tn 11a	49	59.43595	24.78030
+F. J. Wiedemanni tn 11b	149	58.94765	23.53529
+F. J. Wiedemanni tn 12	149	58.94795	23.53419
+F. J. Wiedemanni tn 12	609	58.80810	25.43674
+F. J. Wiedemanni tn 13	149	58.94680	23.53442
+F. J. Wiedemanni tn 13	49	59.43599	24.78091
+F. J. Wiedemanni tn 13	609	58.80823	25.43913
+F. J. Wiedemanni tn 13/1	149	58.94679	23.53473
+F. J. Wiedemanni tn 14	149	58.94729	23.53430
+F. J. Wiedemanni tn 14	609	58.80803	25.43712
+F. J. Wiedemanni tn 15	149	58.94649	23.53433
+F. J. Wiedemanni tn 15a	149	58.94615	23.53369
+F. J. Wiedemanni tn 16	149	58.94708	23.53388
+F. J. Wiedemanni tn 16	609	58.80731	25.43884
+F. J. Wiedemanni tn 16a	609	58.80710	25.43873
+F. J. Wiedemanni tn 17	149	58.94599	23.53300
+F. J. Wiedemanni tn 17	49	59.43562	24.78131
+F. J. Wiedemanni tn 17a	149	58.94615	23.53296
+F. J. Wiedemanni tn 18	149	58.94683	23.53368
+F. J. Wiedemanni tn 18a	149	58.94685	23.53329
+F. J. Wiedemanni tn 18b	149	58.94701	23.53302
+F. J. Wiedemanni tn 1a	149	58.94913	23.53617
+F. J. Wiedemanni tn 2	149	58.94955	23.53632
+F. J. Wiedemanni tn 2	609	58.80919	25.43020
+F. J. Wiedemanni tn 22	149	58.94657	23.53315
+F. J. Wiedemanni tn 22a	149	58.94685	23.53268
+F. J. Wiedemanni tn 2a	149	58.94942	23.53593
+F. J. Wiedemanni tn 2a	49	59.43625	24.77825
+F. J. Wiedemanni tn 2a	609	58.80904	25.43069
+F. J. Wiedemanni tn 2b	49	59.43610	24.77861
+F. J. Wiedemanni tn 2b	609	58.80930	25.43004
+F. J. Wiedemanni tn 2b/1	49	59.43615	24.77859
+F. J. Wiedemanni tn 2b/2	49	59.43602	24.77859
+F. J. Wiedemanni tn 2c	609	58.80876	25.43115
+F. J. Wiedemanni tn 3	149	58.94840	23.53512
+F. J. Wiedemanni tn 3	49	59.43648	24.77873
+F. J. Wiedemanni tn 3	609	58.80972	25.43149
+F. J. Wiedemanni tn 3a	49	59.43648	24.77873
+F. J. Wiedemanni tn 3a	609	58.81056	25.43148
+F. J. Wiedemanni tn 3a/1	609	58.81011	25.43304
+F. J. Wiedemanni tn 3b	609	58.81035	25.43204
+F. J. Wiedemanni tn 4	149	58.94956	23.53488
+F. J. Wiedemanni tn 4	49	59.43600	24.77894
+F. J. Wiedemanni tn 4	609	58.80829	25.43506
+F. J. Wiedemanni tn 4a	609	58.80848	25.43299
+F. J. Wiedemanni tn 5	149	58.94825	23.53508
+F. J. Wiedemanni tn 5	49	59.43634	24.77906
+F. J. Wiedemanni tn 5a	49	59.43646	24.77933
+F. J. Wiedemanni tn 5b	49	59.43624	24.77898
+F. J. Wiedemanni tn 6	149	58.94893	23.53524
+F. J. Wiedemanni tn 6	49	59.43582	24.77951
+F. J. Wiedemanni tn 7	149	58.94809	23.53500
+F. J. Wiedemanni tn 7	49	59.43624	24.77956
+F. J. Wiedemanni tn 7	609	58.80887	25.43564
+F. J. Wiedemanni tn 7a	49	59.43614	24.77943
+F. J. Wiedemanni tn 8	49	59.43564	24.78069
+F. J. Wiedemanni tn 8	609	58.80828	25.43564
+F. J. Wiedemanni tn 9	149	58.94793	23.53494
+F. J. Wiedemanni tn 9	49	59.43620	24.78002
+F. J. Wiedemanni tn 9	609	58.80842	25.43717
+F. J. Wiedemanni tn 9/1	149	58.94802	23.53512
+F. J. Wiedemanni tn 9a	149	58.94809	23.53554
+F. J. Wiedemanni tn 9a	49	59.43604	24.77990
+F. J. Wiedemanni tänav J1	149	58.94786	23.53540
+Ferdinand Johann Wiedemanni skväär	149	58.94549	23.53085
+Ferdinand Johann Wiedemanni tänav	49	59.43598	24.77996
+Ferdinand Johann Wiedemanni tänav	609	58.80865	25.43463
+Ferdinand Johann Wiedemanni tänava lõik 1	149	58.94931	23.53611
+Ferdinand Johann Wiedemanni tänava lõik 2	149	58.94789	23.53479
+Ferdinand Johann Wiedemanni tänava lõik 3	149	58.94656	23.53338
+Otto Wilhelm Masingu tänav	691	58.41008	26.75753
+Otto Wilhelm Masingu tänav L2	691	58.41036	26.75709
+Richard William Gendti jalgtee L1	695	59.41691	27.96725
+Richard William Gendti kergliiklustee L1	695	59.41662	27.97115
+Richard William Gendti kergliiklustee L2	695	59.41467	27.97248
+Richard William Gendti puurkaev	695	59.41361	27.97105
+Richard William Gendti põik	695	59.41575	27.97065
+Richard William Gendti tee L1	695	59.41565	27.96863
+Wickbergi	2693	59.54203	24.52692
+Wiitkari	3353	57.74119	27.22804
+Wilhelm Ostwaldi tänav	254	58.36577	26.69086
+Wilhelm Struve tänav T1	254	58.37625	26.72247
+Wismari tn 10	49	59.43233	24.73073
+Wismari tn 11	49	59.43270	24.73536
+Wismari tn 12	49	59.43230	24.73038
+Wismari tn 12a	49	59.43249	24.73027
+Wismari tn 13	49	59.43193	24.73400
+Wismari tn 13a	49	59.43166	24.73442
+Wismari tn 13b	49	59.43177	24.73440
+Wismari tn 13c	49	59.43221	24.73427
+Wismari tn 13d	49	59.43364	24.73177
+Wismari tn 14	49	59.43220	24.72995
+Wismari tn 15	49	59.43188	24.73186
+Wismari tn 15/1	49	59.43202	24.73181
+Wismari tn 15a	49	59.43215	24.73340
+Wismari tn 17	49	59.43210	24.73145
+Wismari tn 19	49	59.43209	24.73094
+Wismari tn 20	49	59.43202	24.72849
+Wismari tn 21	49	59.43207	24.73045
+Wismari tn 21a	49	59.43184	24.73051
+Wismari tn 22	49	59.43209	24.72812
+Wismari tn 23	49	59.43196	24.73000
+Wismari tn 24	49	59.43212	24.72781
+Wismari tn 24/1	49	59.43197	24.72772
+Wismari tn 24/2	49	59.43220	24.72757
+Wismari tn 26	49	59.43193	24.72729
+Wismari tn 27	49	59.43186	24.72950
+Wismari tn 28	49	59.43201	24.72686
+Wismari tn 28/1	49	59.43190	24.72689
+Wismari tn 28/2	49	59.43207	24.72676
+Wismari tn 29	49	59.43181	24.72901
+Wismari tn 29a	49	59.43193	24.72909
+Wismari tn 3	49	59.43300	24.73857
+Wismari tn 30	49	59.43184	24.72650
+Wismari tn 31	49	59.43173	24.72858
+Wismari tn 32	49	59.43191	24.72622
+Wismari tn 32a	49	59.43188	24.72582
+Wismari tn 33	49	59.43158	24.72810
+Wismari tn 33a	49	59.43143	24.72846
+Wismari tn 34	49	59.43184	24.72526
+Wismari tn 34/1	49	59.43174	24.72529
+Wismari tn 34/2	49	59.43190	24.72527
+Wismari tn 35	49	59.43174	24.72737
+Wismari tn 35a	49	59.43149	24.72744
+Wismari tn 35b	49	59.43130	24.72760
+Wismari tn 36	49	59.43183	24.72470
+Wismari tn 36/1	49	59.43170	24.72493
+Wismari tn 36/2	49	59.43187	24.72499
+Wismari tn 37	49	59.43154	24.72715
+Wismari tn 37/1	49	59.43170	24.72696
+Wismari tn 37/2	49	59.43154	24.72688
+Wismari tn 38	49	59.43174	24.72434
+Wismari tn 39	49	59.43166	24.72659
+Wismari tn 41	49	59.43156	24.72621
+Wismari tn 43	49	59.43143	24.72577
+Wismari tn 45	49	59.43130	24.72544
+Wismari tn 47	49	59.43148	24.72498
+Wismari tn 47a	49	59.43122	24.72509
+Wismari tn 49	49	59.43132	24.72457
+Wismari tn 49a	49	59.43128	24.72421
+Wismari tn 5	49	59.43284	24.73788
+Wismari tn 6	49	59.43265	24.73124
+Wismari tn 6a	49	59.43264	24.73202
+Wismari tn 7	49	59.43252	24.73640
+Wismari tn 7a	49	59.43243	24.73624
+Wismari tn 8	49	59.43249	24.73105
+Wismari tn 8a	49	59.43254	24.73112
+Wismari tn 9	49	59.43272	24.73581
+Wismari tänav T1	49	59.43305	24.73726
+Wismari tänav T2	49	59.43364	24.73177

@@ -1,0 +1,20 @@
+Jõepere-Kullaru	2866	59.30602	25.09487
+Peningi turbatootmisala	1023	59.31611	25.11641
+Paunküla metskond 10	1023	59.31991	25.11069
+Paunküla metskond 138	1906	59.30386	25.11528
+Paunküla metskond 139	1906	59.30096	25.11571
+Paunküla metskond 176	1023	59.30926	25.11414
+Paunküla metskond 36	2866	59.30848	25.08598
+Paunküla metskond 45	2866	59.30540	25.09788
+Paunküla metskond 73	2866	59.30427	25.08758
+Pille	1023	59.31375	25.08892
+Seljaküla tee L1	2866	59.30069	25.08587
+Laiasöödi	1023	59.31692	25.08194
+Saunametsa	1023	59.31908	25.08261
+Pöörapõllu	2866	59.30189	25.08163
+Sootaguse	2866	59.30458	25.08034
+Paraspõllu looduskaitseala 1	1906	59.30275	25.10524
+Paraspõllu looduskaitseala 5	2866	59.30212	25.08693
+Paraspõllu looduskaitseala 7	1906	59.30283	25.11804
+Vanakrassi	1023	59.31818	25.08425
+Nõgese	1023	59.31324	25.08552

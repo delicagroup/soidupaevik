@@ -1,0 +1,3 @@
+Permisküla metskond 161	974	59.22327	27.71970
+Vaivara metskond 75	716	59.22386	27.71651
+Settetiigi	974	59.22299	27.70681

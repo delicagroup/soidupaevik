@@ -1,0 +1,55 @@
+*Saare küla / Lyckholm	4681	59.01846	23.57759
+Lyckholmi	1653	59.02729	23.22817
+Lydia Koidula park	255	58.38335	24.50358
+Lydia Koidula parkla P1	695	59.43659	28.00559
+Lydia Koidula parkla P2	695	59.43598	28.00478
+Lydia Koidula parkla P3	695	59.43563	28.00405
+Lydia Koidula parkla P4	695	59.43508	28.00304
+Lydia Koidula skväär P1	117	59.40244	27.29385
+Lydia Koidula skväär P2	117	59.40208	27.29379
+Lydia Koidula sünnikoht	832	58.64842	25.06792
+Lydia Koidula tänav	117	59.40249	27.29222
+Lydia Koidula tänav	149	58.94475	23.54192
+Lydia Koidula tänav	163	58.25179	22.49089
+Lydia Koidula tänav L1	117	59.40230	27.29144
+Lydia Koidula tänav L1	161	59.34157	26.36230
+Lydia Koidula tänav L1	465	59.33781	25.31837
+Lydia Koidula tänav L1	695	59.44548	28.01877
+Lydia Koidula tänav L10	695	59.42892	27.99187
+Lydia Koidula tänav L11	695	59.43896	28.00842
+Lydia Koidula tänav L12	695	59.43766	28.00671
+Lydia Koidula tänav L13	695	59.43613	28.00410
+Lydia Koidula tänav L14	695	59.43430	28.00077
+Lydia Koidula tänav L15	695	59.43932	28.00731
+Lydia Koidula tänav L16	695	59.43848	28.00620
+Lydia Koidula tänav L17	695	59.43748	28.00466
+Lydia Koidula tänav L18	695	59.43692	28.00376
+Lydia Koidula tänav L19	695	59.43639	28.00289
+Lydia Koidula tänav L2	117	59.40189	27.29242
+Lydia Koidula tänav L2	161	59.34273	26.36270
+Lydia Koidula tänav L2	465	59.33810	25.32362
+Lydia Koidula tänav L2	695	59.44387	28.01654
+Lydia Koidula tänav L20	695	59.43516	28.00073
+Lydia Koidula tänav L21	695	59.43474	28.00000
+Lydia Koidula tänav L22	695	59.43425	27.99915
+Lydia Koidula tänav L23	695	59.42819	27.99135
+Lydia Koidula tänav L3	695	59.44154	28.01298
+Lydia Koidula tänav L4	695	59.43964	28.00987
+Lydia Koidula tänav L5	695	59.43795	28.00738
+Lydia Koidula tänav L6	695	59.43572	28.00370
+Lydia Koidula tänav L7	695	59.43364	28.00021
+Lydia Koidula tänav L8	695	59.43186	27.99685
+Lydia Koidula tänav L9	695	59.43073	27.99506
+Lydia Koidula tänav T1	2	58.36832	25.61213
+Lydia Koidula tänav T1	254	58.38372	26.70153
+Lydia Koidula tänav T1	311	57.84939	26.99586
+Lydia Koidula tänav T1	49	59.43901	24.77656
+Lydia Koidula tänav T2	2	58.37057	25.61254
+Lydia Koidula tänav T2	311	57.84759	26.99267
+Lydia Koidula tänav T2	49	59.43819	24.77993
+Lydia Koidula tänav T3	311	57.84617	26.99016
+Lydia Koidula tänav T3	49	59.43652	24.78781
+Lydia Koidula tänav T4	311	57.84937	26.99633
+Lydia Koidula tänav T4	49	59.43688	24.78618
+Lydia Koidula tänav T5	49	59.43640	24.78660
+Lydias	1399	59.21784	23.53157

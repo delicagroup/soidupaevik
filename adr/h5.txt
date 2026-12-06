@@ -1,0 +1,2 @@
+Joodi haljasala H5	850	58.88520	25.53297
+Tollimetsa haljasala H5	609	58.82084	25.41581

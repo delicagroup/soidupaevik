@@ -1,0 +1,32 @@
+Ahtme haljasala P4	1091	59.30878	27.45901
+Ahtme park P4	1091	59.32775	27.41648
+Aleviku haljasala P4	531	58.33568	23.98723
+Aru haljasala P4	1091	59.33893	27.40972
+Aruserva haljasala P4	198	59.34081	27.30026
+Betooni haljasala P4	198	59.34217	27.29120
+Harutee mets P4	255	58.39587	24.55323
+Kase haljasala P4	2622	59.37225	27.56835
+Käva haljasala P4	117	59.38285	27.28191
+Lehe haljasala P4	796	59.39215	27.34731
+Lydia Koidula parkla P4	695	59.43508	28.00304
+Marsi haljasala P4	117	59.37731	27.25651
+Metsapargi haljasala P4	117	59.41167	27.27976
+Mustvee jõepark P4	462	58.84640	26.94404
+Olevi haljasala P4	117	59.41134	27.29912
+Paate haljasala P4	796	59.40509	27.33893
+Puru haljasala P4	1091	59.34634	27.42213
+Päikese haljasala P4	117	59.37744	27.28499
+Põhja haljasala P4	796	59.39963	27.34994
+Põllu haljasala P4	117	59.39211	27.27134
+Rahvapark P4	117	59.39753	27.27039
+Rannapark P4	255	58.37914	24.49432
+Raudtee park P4	809	58.40630	24.66472
+Sõpruse park P4	640	59.15987	26.12442
+Tammiku haljasala P4	1091	59.33684	27.39527
+Tõrvandi haljasala P4	234	58.32436	26.70278
+Uhti haljasala P4	591	58.28668	26.71593
+Ujula park P4	850	58.89355	25.57255
+Uus-Tehase haljasala P4	117	59.41318	27.26137
+Valli haljasala P4	198	59.33723	27.27656
+Vallikääru park P4	255	58.38680	24.49377
+Ülase haljasala P4	198	59.33835	27.29957

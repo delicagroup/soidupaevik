@@ -1,0 +1,8 @@
+Joodi haljasala H3	850	58.88191	25.52415
+Kaevu haljasala H3	850	58.89152	25.57094
+Kooli haljasala H3	2032	59.23232	24.20409
+Lepakopli haljasala H3	920	59.00451	22.75067
+Mündi haljasala H3	850	58.87911	25.57276
+Rehetare H3	691	58.41313	26.73382
+Sõpruse park H3	3	59.50312	24.82526
+Tollimetsa haljasala H3	609	58.81770	25.41513

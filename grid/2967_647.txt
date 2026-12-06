@@ -1,0 +1,5 @@
+Aegviidu metskond 110	1784	59.35401	25.91076
+Aegviidu metskond 111	1784	59.35552	25.91599
+Aegviidu metskond 50	1784	59.35911	25.89863
+Metskonna tee	1784	59.35528	25.89863
+Männiku polügoon	1784	59.35785	25.88167

@@ -1,0 +1,3 @@
+Võiviku loodusreservaat 1	2446	58.48996	26.23766
+Pikknurme metskond 73	2397	58.49601	26.23354
+Pikknurme metskond 76	2397	58.48951	26.22031

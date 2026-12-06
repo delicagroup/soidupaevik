@@ -1,0 +1,8 @@
+Varbla metskond 64	1750	58.45069	23.93955
+Varbla metskond 65	1750	58.45875	23.93931
+Kaiste liivakarjäär 3	1750	58.45506	23.92826
+Kaiste-Kanamardi tee	1750	58.45522	23.94189
+Kannamardi	1750	58.45896	23.95824
+Kaiste	4140	58.45736	23.92469
+Kaiste kruusakarjäär	1750	58.45172	23.92575
+Kaiste kruusakarjäär 2	1750	58.45180	23.93041

@@ -1,0 +1,4 @@
+Kullamaa metskond 135	2539	58.77326	23.80596
+Matsalu rahvuspark 106	2539	58.76999	23.82229
+Matsalu rahvuspark 116	2539	58.77222	23.83196
+Matsalu rahvuspark 118	2539	58.76784	23.83202

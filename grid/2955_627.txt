@@ -1,0 +1,10 @@
+Mahtra looduskaitseala 82	58	59.10431	25.10314
+Siimu	58	59.11877	25.11403
+Paunküla metskond 425	58	59.11678	25.09636
+Paunküla metskond 426	58	59.10963	25.10484
+Paunküla metskond 650	1253	59.10702	25.11650
+Korvihansu	58	59.10254	25.09718
+Mikkuri-Tooma	58	59.11865	25.11050
+Mikkuri-Tõnu	58	59.10727	25.10397
+Erlenstegi põld	1253	59.11264	25.11998
+Vainuvälja	1253	59.10439	25.11779

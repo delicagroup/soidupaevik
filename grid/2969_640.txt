@@ -1,0 +1,13 @@
+Tankitee	684	59.39549	25.61828
+Aegviidu metskond 72	684	59.39630	25.60255
+Koitjärve metskond 12	684	59.39742	25.62440
+Koitjärve metskond 13	684	59.39421	25.60980
+Koitjärve metskond 56	684	59.39656	25.63529
+Pikajärve tee L1	684	59.39406	25.63990
+Laane	684	59.39501	25.62716
+Põhja-Kõrvemaa looduskaitseala 10	684	59.39220	25.62666
+Põhja-Kõrvemaa looduskaitseala 5	2327	59.39882	25.60726
+Põhja-Kõrvemaa looduskaitseala 7	2327	59.39626	25.61340
+Põhja-Kõrvemaa looduskaitseala 8	2327	59.39953	25.60150
+Saarepiiri	2327	59.39822	25.63502
+Vana-Saare	684	59.39421	25.63440

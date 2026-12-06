@@ -1,0 +1,8 @@
+Ländimetsa	2289	58.38825	26.37892
+Ländipoldri	2289	58.38176	26.37831
+Saare	2289	58.38301	26.36041
+Alam-Pedja looduskaitseala 100	2289	58.39180	26.37339
+Alam-Pedja looduskaitseala 104	2672	58.39677	26.39646
+Alam-Pedja looduskaitseala 123	2289	58.39982	26.38752
+Alam-Pedja looduskaitseala 96	2289	58.39446	26.38665
+Annuka	2289	58.38222	26.36060

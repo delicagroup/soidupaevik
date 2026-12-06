@@ -1,0 +1,20 @@
+Haruraudtee R3	82	59.29813	24.38245
+Hoidla tee raudteeharu R3	1228	59.50773	24.99671
+Kesklinna rand R3	255	58.36806	24.51835
+Laevaremonditehase harutee R3	51	59.46058	24.67618
+Majaka raudteeharu R3	119	59.34419	24.07435
+Naissaare raudtee R3	2693	59.55605	24.54674
+Paldiski raudteejaam R3	119	59.33671	24.09690
+Paljassaare raudtee R3	51	59.45578	24.69341
+Raudteeharu R3	4	59.45060	24.95451
+Sadama raudtee R3	4	59.48686	24.98291
+Supelrand R3	695	59.46543	28.03633
+Tallinna-Tapa raudtee R3	2758	59.25552	25.69824
+Tapa-Narva raudtee R3	1885	59.33652	26.11836
+Tapa-Tartu raudtee R3	480	58.63481	26.55416
+Tapa-Tartu raudtee R30	3196	58.50153	26.65055
+Tapa-Tartu raudtee R32	3196	58.50068	26.65082
+Tapa-Tartu raudtee R37	1798	58.49332	26.65432
+Tartu-Valga raudtee R3	4029	58.09939	26.29717
+Viimsi raudtee R3	21	59.48701	24.90861
+Ülemiste raudteejaam R3	48	59.42341	24.79842

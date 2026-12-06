@@ -1,0 +1,9 @@
+Mahtra looduskaitseala 26	58	59.12769	25.07206
+Mahtra looduskaitseala 27	58	59.13869	25.06551
+Siilumetsa	58	59.12657	25.07963
+Paunküla metskond 134	58	59.13140	25.06880
+Paunküla metskond 135	1532	59.13777	25.04103
+Paunküla metskond 551	58	59.13048	25.07622
+Veehoidla	58	59.12867	25.07835
+Kääri	58	59.13486	25.07873
+Karukäpa	58	59.12771	25.07635

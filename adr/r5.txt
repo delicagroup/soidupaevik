@@ -1,0 +1,12 @@
+Ahtme - Kohtla-Järve raudtee R5	1091	59.31277	27.43140
+Ahtme - Kohtla-Järve raudteeharu R5	1091	59.31242	27.42979
+Laevaremonditehase harutee R5	51	59.45866	24.68280
+Majaka raudteeharu R5	119	59.34917	24.06777
+Naissaare raudtee R5	2693	59.56142	24.54590
+Sadama raudtee R5	4	59.48540	24.96635
+Supelrand R5	695	59.46212	28.03326
+Tapa-Narva raudtee R5	3628	59.35899	27.06812
+Tapa-Tartu raudtee R5	480	58.63348	26.55566
+Tartu-Valga raudtee R5	1627	58.06869	26.24736
+Töökoja tee lõik R5	1938	58.93173	25.60742
+Viimsi raudtee R5	656	59.49624	24.83999

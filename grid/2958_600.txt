@@ -1,0 +1,6 @@
+Soo-Tammela	949	59.17991	24.02139
+Vihterpalu metskond 110	949	59.17255	24.03990
+Vihterpalu metskond 121	949	59.16533	24.03686
+Vihterpalu metskond 124	949	59.17501	24.02948
+Vihterpalu metskond 125	1577	59.17335	24.01279
+Vihterpalu metskond 126	1577	59.16322	24.01563

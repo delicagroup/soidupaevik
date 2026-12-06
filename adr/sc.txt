@@ -1,0 +1,24 @@
+B. Schulleri tee 2	299	58.78528	24.82058
+Bruno Schulleri tee	299	58.78546	24.82069
+G. H. Schüdlöffeli tee 2	676	59.50400	24.90399
+G. H. Schüdlöffeli tee 25	21	59.49813	24.88647
+G. H. Schüdlöffeli tee 8	676	59.50347	24.89906
+G. H. Schüdlöffeli tee 8/1	676	59.50401	24.89985
+Gustav Heinrich Schüdlöffeli tee L1	676	59.50265	24.89710
+Gustav Heinrich Schüdlöffeli tee L2	21	59.49877	24.88798
+Gustav Heinrich Schüdlöffeli tee L4	12	59.49825	24.88549
+Gustav Heinrich Schüdlöffeli tee L5	12	59.49773	24.88332
+Gustav Heinrich Schüdlöffeli tee L6	12	59.49740	24.87860
+Schmidti	2693	59.54097	24.53174
+Schultsi	224	58.16493	26.31248
+Schultsi	422	59.40548	27.09821
+Schweinhofi	1267	59.35529	26.00673
+Schönbergi jalgtee L1	148	59.43228	26.26818
+Schönbergi tee 1	148	59.43268	26.26957
+Schönbergi tee 3	148	59.43207	26.27060
+Schönbergi tee 4	148	59.43203	26.26886
+Schönbergi tee 6	148	59.43141	26.27076
+Schönbergi tee 8	148	59.43170	26.27421
+Schönbergi tee L2	148	59.43209	26.26805
+Schönbrunni	1399	59.22445	23.52301
+Schönkulla	1399	59.22354	23.52516

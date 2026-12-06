@@ -1,0 +1,5 @@
+Väätsa metskond 32	2328	59.10519	25.48049
+Väätsa metskond 47	2328	59.10414	25.50371
+Kõrvemaa maastikukaitseala 46	2328	59.11658	25.51382
+Matsimäe-Kõrgemäe tee	2328	59.11496	25.49381
+Kandelini	2328	59.11320	25.49591

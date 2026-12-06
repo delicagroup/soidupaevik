@@ -1,0 +1,20 @@
+Aasa tänav J5	234	58.31423	26.69931
+Aleksander Puškini tänav J5	178	59.38194	28.19004
+Graniidi tänav J5	307	59.34136	27.01242
+Hariduse tänav J5	178	59.37994	28.18322
+Jaama tänav J5	287	58.06941	27.08149
+Jõesuu tänav J5	178	59.41028	28.16032
+Kangelaste prospekt J5	178	59.38354	28.17405
+Kasemetsa tee J5	1289	59.24177	24.66385
+Kivilinna tänav J5	178	59.38748	28.18092
+Metsa põik J5	778	57.83278	26.52627
+Mõisniku tänav J5	233	58.31624	26.73204
+Paruni tänav J5	233	58.31053	26.72926
+Pihlaka tänav J5	2290	58.42725	26.02512
+Põllu tänav J51	778	57.83249	26.54272
+Ringtee J5	234	58.32170	26.70061
+Sompa tänav J5	879	59.35657	27.38305
+Tartu maantee J5	233	58.32173	26.72043
+Tartu maantee J5	879	59.34787	27.40753
+Veski tänav J5	778	57.83719	26.52981
+Ülase tänav J5	198	59.33714	27.29301

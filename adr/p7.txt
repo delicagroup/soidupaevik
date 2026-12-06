@@ -1,0 +1,10 @@
+Ahtme haljasala P7	1091	59.30681	27.46731
+Ahtme park P7	1091	59.32243	27.42360
+Aleviku haljasala P7	531	58.33195	23.99807
+Betooni haljasala P7	198	59.34063	27.27794
+Põhja haljasala P7	796	59.40338	27.35174
+Rahvapark P7	117	59.39728	27.26384
+Raudtee park P7	809	58.40437	24.66165
+Tõrvandi haljasala P7	234	58.32335	26.70445
+Uhti haljasala P7	591	58.28658	26.71645
+Ülase haljasala P7	198	59.33124	27.27891

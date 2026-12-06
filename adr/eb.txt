@@ -1,0 +1,76 @@
+*Ebavere küla	4751	59.11603	26.24009
+15127 Järva-Jaani - Pikevere - Ebavere tee	114	59.03870	25.89097
+15127 Järva-Jaani - Pikevere - Ebavere tee	1701	59.09877	26.22596
+15127 Järva-Jaani - Pikevere - Ebavere tee	2009	59.09387	26.20659
+15127 Järva-Jaani - Pikevere - Ebavere tee	2130	59.07787	26.14213
+15127 Järva-Jaani - Pikevere - Ebavere tee	2923	59.04224	25.98614
+15127 Järva-Jaani - Pikevere - Ebavere tee	3231	59.04053	26.01478
+15127 Järva-Jaani - Pikevere - Ebavere tee	384	59.05173	26.08401
+15127 Järva-Jaani - Pikevere - Ebavere tee	550	59.03763	25.91235
+15127 Järva-Jaani - Pikevere - Ebavere tee T1	2130	59.08910	26.17057
+15127 Järva-Jaani - Pikevere - Ebavere tee T2	2130	59.09072	26.17925
+15127 Järva-Jaani - Pikevere - Ebavere tee T3	2130	59.08942	26.17233
+17109 Ebavere-Simuna tee	2558	59.08669	26.26902
+17109 Ebavere-Simuna tee	395	59.05809	26.33796
+6080066 Ebumäe-Kibena tee T1	2630	58.04308	26.25163
+6080066 Ebumäe-Kibena tee T2	2630	58.04608	26.24263
+6080125 Ebumäe tänav	267	58.05214	26.24194
+Ebandsoo	3240	58.16658	22.15588
+Ebansoo	1045	58.19856	22.21024
+Ebariku	3888	58.68758	23.54702
+Ebasoo	1675	57.98248	26.64114
+Ebatsuuga	2969	59.22555	24.05476
+Ebatsuuga	3848	59.14781	25.33528
+Ebatsuuga	434	58.65329	26.60472
+Ebatsuuga	440	58.86524	26.49026
+Ebavere kergtee T1	1701	59.11525	26.24451
+Ebavere kergtee T10	2009	59.09461	26.21144
+Ebavere kergtee T11	2009	59.09363	26.20049
+Ebavere kergtee T12	2009	59.09336	26.19125
+Ebavere kergtee T13	2009	59.09402	26.20714
+Ebavere kergtee T14	2009	59.09524	26.21531
+Ebavere kergtee T15	2009	59.09668	26.22204
+Ebavere kergtee T2	1701	59.11324	26.24054
+Ebavere kergtee T3	1701	59.11183	26.23826
+Ebavere kergtee T4	1701	59.11089	26.23718
+Ebavere kergtee T5	1701	59.11026	26.23644
+Ebavere kergtee T6	1701	59.10863	26.23451
+Ebavere kergtee T7	1701	59.10661	26.23252
+Ebavere kergtee T8	1701	59.10497	26.23043
+Ebavere kergtee T9	2009	59.09567	26.21772
+Ebavere talu	1701	59.09811	26.22690
+Ebavere-Sandimetsa-Äntu tee	4180	59.09636	26.24474
+Ebavere-Vao tee	2009	59.10373	26.21082
+Ebbesta	1167	58.98468	23.26761
+Ebe	1917	59.15985	25.70913
+Ebeli	1328	58.01060	24.45179
+Ebeme	3554	58.94496	22.77229
+Eberi	1616	58.53148	27.07166
+Eberi	1702	58.47999	27.13225
+Eberi	1944	58.60903	27.00792
+Eberlingi	1979	57.96408	26.31718
+Eberlingi	3014	57.98337	26.18986
+Eberlingi	808	57.98421	26.18274
+Ebola	4257	58.70874	26.60520
+Ebru	1109	58.26563	26.66497
+Ebru	1261	58.57204	26.01644
+Ebru	544	58.65659	25.99821
+Ebru/1	1109	58.26577	26.66581
+Ebumäe	2630	58.05263	26.24517
+Ebumäe tn 1	267	58.05246	26.24113
+Ebumäe tn 2	267	58.05227	26.24241
+Ebumäe tn 4	267	58.05287	26.24266
+Ebumäe-Kibena tee	2630	58.04223	26.24345
+Järva-Jaani - Pikevere - Ebavere tee L1	550	59.03810	25.90213
+Järva-Jaani - Pikevere - Ebavere tee L10	2923	59.03864	25.95034
+Järva-Jaani - Pikevere - Ebavere tee L11	2923	59.03805	25.95318
+Järva-Jaani - Pikevere - Ebavere tee L12	550	59.03724	25.92681
+Järva-Jaani - Pikevere - Ebavere tee L2	550	59.03784	25.90573
+Järva-Jaani - Pikevere - Ebavere tee L3	550	59.03767	25.90916
+Järva-Jaani - Pikevere - Ebavere tee L4	550	59.03750	25.91236
+Järva-Jaani - Pikevere - Ebavere tee L5	550	59.03694	25.91875
+Järva-Jaani - Pikevere - Ebavere tee L6	2923	59.03855	25.93552
+Järva-Jaani - Pikevere - Ebavere tee L7	2923	59.04055	25.94124
+Järva-Jaani - Pikevere - Ebavere tee L8	2923	59.03999	25.94666
+Järva-Jaani - Pikevere - Ebavere tee L9	2923	59.03919	25.94870
+Labi-Ebru tee	1109	58.25685	26.66300

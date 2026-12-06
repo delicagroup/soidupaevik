@@ -1,0 +1,3 @@
+Vastemõisa metskond 26	2286	58.45206	25.27939
+Vastemõisa metskond 77	2286	58.45877	25.27625
+Soomaa rahvuspark 105	2286	58.45032	25.24095

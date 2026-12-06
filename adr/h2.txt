@@ -1,0 +1,27 @@
+Aidamehe H2	691	58.41244	26.73689
+Hanerohu H2	691	58.41240	26.73055
+Joodi haljasala H2	850	58.88089	25.52769
+Jõesuu haljasala H2	178	59.41004	28.16305
+Kaevu haljasala H2	850	58.89176	25.57359
+Kalamaja haljasala H2	920	59.00345	22.74247
+Kalda haljasala H2	178	59.36247	28.20038
+Karu haljak H2	3	59.52107	24.83443
+Kooli haljasala H2	2032	59.23188	24.20470
+Lepakopli haljasala H2	920	59.00444	22.74983
+Linnaku haljak H2	3	59.50463	24.81688
+Lubja haljak H2	12	59.51334	24.85017
+Nuutri haljasala H2	920	58.99516	22.75583
+Pirnipuu haljak H2	4	59.46578	24.96048
+Rabalille haljak H2	656	59.49782	24.85359
+Raudrohu H2	691	58.41065	26.73078
+Rehetare H2	691	58.41113	26.72857
+Ristiku haljasala H2	850	58.88278	25.53364
+Ruubassaare haljasala H2	850	58.87344	25.54659
+Silla roheala H2	809	58.41557	24.67166
+Sindi kalmistu H2	809	58.39622	24.64046
+Sojamaa H2	3196	58.49694	26.67624
+Soo haljasala H2	850	58.89349	25.56290
+Sõpruse park H2	3	59.50316	24.82565
+Tollimetsa haljasala H2	609	58.81931	25.41569
+Uus haljasala H2	850	58.88400	25.54892
+Viigi haljak H2	62	59.54563	24.79713

@@ -1,0 +1,7 @@
+Heigiselja	3554	58.91325	22.69463
+Kapasto metsaonn	3554	58.90827	22.68707
+Metsa	3554	58.91203	22.69272
+Määvli-Kapasto	242	58.90901	22.71565
+Kapasto kruusakarjäär	242	58.90958	22.71855
+Kapasto kruusakarjäär 4	242	58.90613	22.71404
+Kuitsimetsa	3554	58.91422	22.69608

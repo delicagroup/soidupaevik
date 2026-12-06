@@ -1,0 +1,8 @@
+Kusta	227	58.38410	27.47521
+Peipsiveere looduskaitseala 18	227	58.38061	27.47790
+Peipsiveere looduskaitseala 19	227	58.38166	27.47791
+Peipsiveere looduskaitseala 20	227	58.38263	27.47758
+Peipsiveere looduskaitseala 21	227	58.38340	27.47605
+Peipsiveere looduskaitseala 37	227	58.38537	27.46818
+Peipsiveere looduskaitseala 38	227	58.38068	27.46176
+Oru	227	58.38381	27.47538

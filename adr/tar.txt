@@ -1,0 +1,4274 @@
+*Tarakuse küla	4763	59.25466	27.42678
+*Tarakvere küla	4755	58.79124	26.83280
+*Tarbja küla	4726	58.93115	25.59629
+*Tareste küla	3844	58.52585	22.75739
+*Tareste küla	4591	59.00840	22.70554
+*Taritu küla	3844	58.20723	22.10514
+*Tartu linn	3512	58.37196	26.70971
+*Tartu linn	4720	58.36969	26.72452
+*Tartu vald	3512	58.48065	26.70761
+*Tarumaa küla	4777	59.22129	27.12182
+*Tarva küla	4448	58.62209	24.03335
+*Tarva küla	4770	58.56637	24.50287
+*Tarvastu küla	4768	58.23626	25.92113
+*Tärivere küla	4763	59.12040	27.31619
+*Tärkma küla	4591	58.69780	22.60436
+13155 Tärivere-Iisaku tee	401	59.09371	27.31459
+13155 Tärivere-Iisaku tee	710	59.11556	27.31225
+13155 Tärivere-Iisaku tee T6	401	59.09377	27.31478
+15159 Tarbja-Eivere-Korba tee	2225	58.97454	25.59833
+15159 Tarbja-Eivere-Korba tee	3617	58.95207	25.57163
+15159 Tarbja-Eivere-Korba tee L1	1938	58.93197	25.58097
+15159 Tarbja-Eivere-Korba tee L2	1938	58.93030	25.60497
+15159 Tarbja-Eivere-Korba tee L3	1938	58.93015	25.60685
+15159 Tarbja-Eivere-Korba tee L4	1938	58.92949	25.58568
+15159 Tarbja-Eivere-Korba tee L5	1938	58.92951	25.60884
+15159 Tarbja-Eivere-Korba tee L6	1938	58.93013	25.60501
+15180 Sillaotsa-Tarbja tee	1938	58.92894	25.58433
+15180 Sillaotsa-Tarbja tee	2887	58.90739	25.58035
+15217 Tarbja-Kükita tee	1938	58.93604	25.60922
+15219 Korba-Tarbja tee	1570	58.95281	25.60633
+15219 Korba-Tarbja tee	1938	58.94831	25.60790
+1590 Tarbja-Lasputre tee	1938	58.93161	25.61302
+1880002 Tarva-Tõrdu tee L1	3360	58.57913	24.50706
+1880002 Tarva-Tõrdu tee L10	4187	58.59122	24.49459
+1880002 Tarva-Tõrdu tee L11	1476	58.59393	24.49497
+1880002 Tarva-Tõrdu tee L12	3360	58.57904	24.51190
+1880002 Tarva-Tõrdu tee L3	3360	58.58125	24.50177
+1880002 Tarva-Tõrdu tee L4	3360	58.58207	24.49980
+1880002 Tarva-Tõrdu tee L5	3360	58.58156	24.50054
+1880002 Tarva-Tõrdu tee L6	3360	58.58500	24.49649
+1880002 Tarva-Tõrdu tee L7	4187	58.58806	24.49419
+1880002 Tarva-Tõrdu tee L8	3360	58.58628	24.49520
+1880002 Tarva-Tõrdu tee L9	4187	58.58588	24.49553
+2 Tallinn-Tartu tee	8	59.28935	24.96427
+2 Tallinn-Tartu-Võru-Luhamaa tee	1109	58.25702	26.68301
+2 Tallinn-Tartu-Võru-Luhamaa tee	1185	58.02386	26.74109
+2 Tallinn-Tartu-Võru-Luhamaa tee	1233	58.64205	26.06552
+2 Tallinn-Tartu-Võru-Luhamaa tee	1240	58.67049	25.96619
+2 Tallinn-Tartu-Võru-Luhamaa tee	1291	57.86010	26.99847
+2 Tallinn-Tartu-Võru-Luhamaa tee	1292	59.33386	24.91010
+2 Tallinn-Tartu-Võru-Luhamaa tee	1295	58.24104	26.68707
+2 Tallinn-Tartu-Võru-Luhamaa tee	1300	58.21865	26.70309
+2 Tallinn-Tartu-Võru-Luhamaa tee	1363	59.29111	24.96700
+2 Tallinn-Tartu-Võru-Luhamaa tee	1382	59.04186	25.43290
+2 Tallinn-Tartu-Võru-Luhamaa tee	1402	58.19523	26.69997
+2 Tallinn-Tartu-Võru-Luhamaa tee	1481	58.89650	25.65492
+2 Tallinn-Tartu-Võru-Luhamaa tee	1509	58.74055	25.80590
+2 Tallinn-Tartu-Võru-Luhamaa tee	1529	59.28012	24.97769
+2 Tallinn-Tartu-Võru-Luhamaa tee	1530	59.06943	25.35786
+2 Tallinn-Tartu-Võru-Luhamaa tee	156	58.85725	25.71068
+2 Tallinn-Tartu-Võru-Luhamaa tee	1570	58.96470	25.60607
+2 Tallinn-Tartu-Võru-Luhamaa tee	1679	58.05310	26.72902
+2 Tallinn-Tartu-Võru-Luhamaa tee	1682	58.16767	26.69210
+2 Tallinn-Tartu-Võru-Luhamaa tee	1699	57.78060	27.11058
+2 Tallinn-Tartu-Võru-Luhamaa tee	1705	58.63055	26.14418
+2 Tallinn-Tartu-Võru-Luhamaa tee	1741	58.79037	25.75709
+2 Tallinn-Tartu-Võru-Luhamaa tee	1854	59.03212	25.51148
+2 Tallinn-Tartu-Võru-Luhamaa tee	1918	58.75361	25.76507
+2 Tallinn-Tartu-Võru-Luhamaa tee	1938	58.94124	25.61080
+2 Tallinn-Tartu-Võru-Luhamaa tee	2014	57.75173	27.22889
+2 Tallinn-Tartu-Võru-Luhamaa tee	2086	57.89067	26.85062
+2 Tallinn-Tartu-Võru-Luhamaa tee	2134	58.64406	26.05654
+2 Tallinn-Tartu-Võru-Luhamaa tee	2144	59.09369	25.31936
+2 Tallinn-Tartu-Võru-Luhamaa tee	2225	58.99960	25.57745
+2 Tallinn-Tartu-Võru-Luhamaa tee	2240	58.59401	26.24561
+2 Tallinn-Tartu-Võru-Luhamaa tee	2243	59.18095	25.13466
+2 Tallinn-Tartu-Võru-Luhamaa tee	233	58.31985	26.71780
+2 Tallinn-Tartu-Võru-Luhamaa tee	2339	59.01525	25.55297
+2 Tallinn-Tartu-Võru-Luhamaa tee	2397	58.56993	26.28686
+2 Tallinn-Tartu-Võru-Luhamaa tee	2403	58.58451	26.26480
+2 Tallinn-Tartu-Võru-Luhamaa tee	2417	59.13509	25.25966
+2 Tallinn-Tartu-Võru-Luhamaa tee	2446	58.46433	26.38083
+2 Tallinn-Tartu-Võru-Luhamaa tee	2686	58.90003	25.63925
+2 Tallinn-Tartu-Võru-Luhamaa tee	27	59.17516	25.14736
+2 Tallinn-Tartu-Võru-Luhamaa tee	2704	58.01330	26.75103
+2 Tallinn-Tartu-Võru-Luhamaa tee	2785	59.15759	25.19113
+2 Tallinn-Tartu-Võru-Luhamaa tee	2836	58.09347	26.73709
+2 Tallinn-Tartu-Võru-Luhamaa tee	29	59.35486	24.88014
+2 Tallinn-Tartu-Võru-Luhamaa tee	2985	57.76957	27.15837
+2 Tallinn-Tartu-Võru-Luhamaa tee	3004	58.41266	26.59038
+2 Tallinn-Tartu-Võru-Luhamaa tee	3012	59.18324	25.08559
+2 Tallinn-Tartu-Võru-Luhamaa tee	3037	59.02014	25.54846
+2 Tallinn-Tartu-Võru-Luhamaa tee	313	57.84953	27.03975
+2 Tallinn-Tartu-Võru-Luhamaa tee	3325	59.15271	25.21614
+2 Tallinn-Tartu-Võru-Luhamaa tee	3344	58.44985	26.42627
+2 Tallinn-Tartu-Võru-Luhamaa tee	3449	58.11859	26.73332
+2 Tallinn-Tartu-Võru-Luhamaa tee	348	58.12151	26.73195
+2 Tallinn-Tartu-Võru-Luhamaa tee	3497	58.50692	26.32715
+2 Tallinn-Tartu-Võru-Luhamaa tee	35	59.21128	25.03738
+2 Tallinn-Tartu-Võru-Luhamaa tee	353	57.99818	26.76271
+2 Tallinn-Tartu-Võru-Luhamaa tee	355	58.06609	26.73102
+2 Tallinn-Tartu-Võru-Luhamaa tee	3609	59.10375	25.30787
+2 Tallinn-Tartu-Võru-Luhamaa tee	3722	58.89011	25.67211
+2 Tallinn-Tartu-Võru-Luhamaa tee	3744	57.65036	27.33596
+2 Tallinn-Tartu-Võru-Luhamaa tee	3753	59.13948	25.24985
+2 Tallinn-Tartu-Võru-Luhamaa tee	3846	58.27556	26.70252
+2 Tallinn-Tartu-Võru-Luhamaa tee	3946	58.70441	25.90020
+2 Tallinn-Tartu-Võru-Luhamaa tee	4048	59.35506	24.88061
+2 Tallinn-Tartu-Võru-Luhamaa tee	4171	59.10228	25.30639
+2 Tallinn-Tartu-Võru-Luhamaa tee	420	57.80702	27.07305
+2 Tallinn-Tartu-Võru-Luhamaa tee	426	57.72053	27.31668
+2 Tallinn-Tartu-Võru-Luhamaa tee	4279	57.93413	26.79792
+2 Tallinn-Tartu-Võru-Luhamaa tee	4358	58.56821	26.28969
+2 Tallinn-Tartu-Võru-Luhamaa tee	4365	59.09436	25.31874
+2 Tallinn-Tartu-Võru-Luhamaa tee	44	59.23913	25.02891
+2 Tallinn-Tartu-Võru-Luhamaa tee	450	58.63569	26.10813
+2 Tallinn-Tartu-Võru-Luhamaa tee	4510	57.63696	27.34102
+2 Tallinn-Tartu-Võru-Luhamaa tee	4522	59.15786	25.19240
+2 Tallinn-Tartu-Võru-Luhamaa tee	4538	58.73968	25.81446
+2 Tallinn-Tartu-Võru-Luhamaa tee	459	59.18339	25.11880
+2 Tallinn-Tartu-Võru-Luhamaa tee	464	58.66266	25.99096
+2 Tallinn-Tartu-Võru-Luhamaa tee	468	58.14670	26.70011
+2 Tallinn-Tartu-Võru-Luhamaa tee	518	59.10278	25.35400
+2 Tallinn-Tartu-Võru-Luhamaa tee	544	58.65483	26.01436
+2 Tallinn-Tartu-Võru-Luhamaa tee	551	58.22840	26.69824
+2 Tallinn-Tartu-Võru-Luhamaa tee	556	57.87042	26.92932
+2 Tallinn-Tartu-Võru-Luhamaa tee	569	59.19955	25.04210
+2 Tallinn-Tartu-Võru-Luhamaa tee	625	57.97843	26.77652
+2 Tallinn-Tartu-Võru-Luhamaa tee	685	59.00961	25.56107
+2 Tallinn-Tartu-Võru-Luhamaa tee	717	58.46628	26.37589
+2 Tallinn-Tartu-Võru-Luhamaa tee	8	59.29321	24.96116
+2 Tallinn-Tartu-Võru-Luhamaa tee	825	59.17095	25.15748
+2 Tallinn-Tartu-Võru-Luhamaa tee	853	59.05905	25.39667
+2 Tallinn-Tartu-Võru-Luhamaa tee	859	58.23730	26.69036
+2 Tallinn-Tartu-Võru-Luhamaa tee	88	58.76093	25.76328
+2 Tallinn-Tartu-Võru-Luhamaa tee	89	58.81869	25.75544
+2 Tallinn-Tartu-Võru-Luhamaa tee	932	58.56901	26.29016
+2 Tallinn-Tartu-Võru-Luhamaa tee	977	58.98676	25.59645
+2 Tallinn-Tartu-Võru-Luhamaa tee	992	59.35397	24.88355
+2 Tallinn-Tartu-Võru-Luhamaa tee	998	59.18180	25.11459
+2 Tallinn-Tartu-Võru-Luhamaa tee J1	233	58.31226	26.71711
+2 Tallinn-Tartu-Võru-Luhamaa tee J2	591	58.29492	26.72007
+2 Tallinn-Tartu-Võru-Luhamaa tee L1	2446	58.47811	26.34717
+2 Tallinn-Tartu-Võru-Luhamaa tee L1	311	57.85890	26.97324
+2 Tallinn-Tartu-Võru-Luhamaa tee L1	3344	58.42311	26.49911
+2 Tallinn-Tartu-Võru-Luhamaa tee L1	3722	58.88073	25.69031
+2 Tallinn-Tartu-Võru-Luhamaa tee L1	464	58.66336	25.98834
+2 Tallinn-Tartu-Võru-Luhamaa tee L1	717	58.46891	26.36842
+2 Tallinn-Tartu-Võru-Luhamaa tee L2	311	57.86073	26.98713
+2 Tallinn-Tartu-Võru-Luhamaa tee L2	3722	58.87981	25.69191
+2 Tallinn-Tartu-Võru-Luhamaa tee L2	932	58.57658	26.27425
+2 Tallinn-Tartu-Võru-Luhamaa tee L3	3722	58.87903	25.69305
+2 Tallinn-Tartu-Võru-Luhamaa tee T1	1025	59.38334	24.83645
+2 Tallinn-Tartu-Võru-Luhamaa tee T1	229	58.33512	26.71336
+2 Tallinn-Tartu-Võru-Luhamaa tee T1	3834	58.70841	25.89701
+2 Tallinn-Tartu-Võru-Luhamaa tee T1	859	58.23980	26.68862
+2 Tallinn-Tartu-Võru-Luhamaa tee T1	89	58.84149	25.74111
+2 Tallinn-Tartu-Võru-Luhamaa tee T10	233	58.30718	26.71803
+2 Tallinn-Tartu-Võru-Luhamaa tee T10	3834	58.70591	25.89865
+2 Tallinn-Tartu-Võru-Luhamaa tee T11	229	58.33949	26.71252
+2 Tallinn-Tartu-Võru-Luhamaa tee T11	859	58.23412	26.69372
+2 Tallinn-Tartu-Võru-Luhamaa tee T12	229	58.33412	26.71342
+2 Tallinn-Tartu-Võru-Luhamaa tee T12	859	58.23523	26.69375
+2 Tallinn-Tartu-Võru-Luhamaa tee T13	233	58.32752	26.71597
+2 Tallinn-Tartu-Võru-Luhamaa tee T13	859	58.23573	26.69306
+2 Tallinn-Tartu-Võru-Luhamaa tee T130	44	59.25235	25.01460
+2 Tallinn-Tartu-Võru-Luhamaa tee T14	229	58.33346	26.71426
+2 Tallinn-Tartu-Võru-Luhamaa tee T14	859	58.23267	26.69430
+2 Tallinn-Tartu-Võru-Luhamaa tee T15	859	58.23195	26.69466
+2 Tallinn-Tartu-Võru-Luhamaa tee T16	229	58.34340	26.71043
+2 Tallinn-Tartu-Võru-Luhamaa tee T16	859	58.23127	26.69511
+2 Tallinn-Tartu-Võru-Luhamaa tee T17	229	58.34460	26.70610
+2 Tallinn-Tartu-Võru-Luhamaa tee T17	859	58.23062	26.69550
+2 Tallinn-Tartu-Võru-Luhamaa tee T18	229	58.34438	26.69960
+2 Tallinn-Tartu-Võru-Luhamaa tee T18	859	58.22940	26.69681
+2 Tallinn-Tartu-Võru-Luhamaa tee T19	234	58.31598	26.71834
+2 Tallinn-Tartu-Võru-Luhamaa tee T19	859	58.22993	26.69727
+2 Tallinn-Tartu-Võru-Luhamaa tee T2	1025	59.36987	24.85670
+2 Tallinn-Tartu-Võru-Luhamaa tee T2	229	58.33564	26.71326
+2 Tallinn-Tartu-Võru-Luhamaa tee T2	3834	58.70877	25.89652
+2 Tallinn-Tartu-Võru-Luhamaa tee T2	859	58.23957	26.68899
+2 Tallinn-Tartu-Võru-Luhamaa tee T2	89	58.83547	25.74223
+2 Tallinn-Tartu-Võru-Luhamaa tee T20	54	59.40189	24.81494
+2 Tallinn-Tartu-Võru-Luhamaa tee T20	551	58.22977	26.69726
+2 Tallinn-Tartu-Võru-Luhamaa tee T21	54	59.40116	24.81622
+2 Tallinn-Tartu-Võru-Luhamaa tee T21	859	58.23150	26.69541
+2 Tallinn-Tartu-Võru-Luhamaa tee T22	54	59.40081	24.81582
+2 Tallinn-Tartu-Võru-Luhamaa tee T23	229	58.33428	26.71300
+2 Tallinn-Tartu-Võru-Luhamaa tee T23	54	59.40141	24.81511
+2 Tallinn-Tartu-Võru-Luhamaa tee T24	229	58.34515	26.70756
+2 Tallinn-Tartu-Võru-Luhamaa tee T24	54	59.40087	24.81622
+2 Tallinn-Tartu-Võru-Luhamaa tee T25	229	58.34396	26.70804
+2 Tallinn-Tartu-Võru-Luhamaa tee T26	234	58.32412	26.71441
+2 Tallinn-Tartu-Võru-Luhamaa tee T27	234	58.32337	26.71021
+2 Tallinn-Tartu-Võru-Luhamaa tee T28	233	58.31083	26.71939
+2 Tallinn-Tartu-Võru-Luhamaa tee T29	229	58.34457	26.70609
+2 Tallinn-Tartu-Võru-Luhamaa tee T3	1025	59.36392	24.86593
+2 Tallinn-Tartu-Võru-Luhamaa tee T3	229	58.33636	26.71311
+2 Tallinn-Tartu-Võru-Luhamaa tee T3	3834	58.70828	25.89744
+2 Tallinn-Tartu-Võru-Luhamaa tee T3	859	58.23908	26.68931
+2 Tallinn-Tartu-Võru-Luhamaa tee T30	234	58.32406	26.71465
+2 Tallinn-Tartu-Võru-Luhamaa tee T31	229	58.33193	26.71418
+2 Tallinn-Tartu-Võru-Luhamaa tee T32	973	58.36373	26.67749
+2 Tallinn-Tartu-Võru-Luhamaa tee T33	1116	58.37424	26.67770
+2 Tallinn-Tartu-Võru-Luhamaa tee T34	1116	58.37524	26.67746
+2 Tallinn-Tartu-Võru-Luhamaa tee T35	1116	58.37279	26.67789
+2 Tallinn-Tartu-Võru-Luhamaa tee T36	1116	58.36949	26.67786
+2 Tallinn-Tartu-Võru-Luhamaa tee T37	233	58.31279	26.71911
+2 Tallinn-Tartu-Võru-Luhamaa tee T38	233	58.30975	26.71868
+2 Tallinn-Tartu-Võru-Luhamaa tee T39	233	58.30929	26.71845
+2 Tallinn-Tartu-Võru-Luhamaa tee T4	229	58.33720	26.71296
+2 Tallinn-Tartu-Võru-Luhamaa tee T4	3834	58.70643	25.89828
+2 Tallinn-Tartu-Võru-Luhamaa tee T4	859	58.23849	26.69000
+2 Tallinn-Tartu-Võru-Luhamaa tee T40	233	58.30859	26.71820
+2 Tallinn-Tartu-Võru-Luhamaa tee T41	233	58.30859	26.71763
+2 Tallinn-Tartu-Võru-Luhamaa tee T42	233	58.30741	26.71745
+2 Tallinn-Tartu-Võru-Luhamaa tee T43	233	58.30775	26.71804
+2 Tallinn-Tartu-Võru-Luhamaa tee T44	233	58.30787	26.71748
+2 Tallinn-Tartu-Võru-Luhamaa tee T45	1116	58.37043	26.67788
+2 Tallinn-Tartu-Võru-Luhamaa tee T46	1116	58.37126	26.67787
+2 Tallinn-Tartu-Võru-Luhamaa tee T47	1603	58.29344	26.71818
+2 Tallinn-Tartu-Võru-Luhamaa tee T48	229	58.33006	26.71474
+2 Tallinn-Tartu-Võru-Luhamaa tee T49	229	58.32895	26.71507
+2 Tallinn-Tartu-Võru-Luhamaa tee T5	3834	58.70645	25.89882
+2 Tallinn-Tartu-Võru-Luhamaa tee T5	859	58.23799	26.69066
+2 Tallinn-Tartu-Võru-Luhamaa tee T50	229	58.32787	26.71536
+2 Tallinn-Tartu-Võru-Luhamaa tee T51	973	58.36252	26.67715
+2 Tallinn-Tartu-Võru-Luhamaa tee T6	229	58.34439	26.69903
+2 Tallinn-Tartu-Võru-Luhamaa tee T6	3834	58.70554	25.89895
+2 Tallinn-Tartu-Võru-Luhamaa tee T6	859	58.23735	26.69133
+2 Tallinn-Tartu-Võru-Luhamaa tee T7	229	58.33804	26.71282
+2 Tallinn-Tartu-Võru-Luhamaa tee T7	3834	58.70955	25.89691
+2 Tallinn-Tartu-Võru-Luhamaa tee T7	859	58.23660	26.69229
+2 Tallinn-Tartu-Võru-Luhamaa tee T8	233	58.31235	26.71999
+2 Tallinn-Tartu-Võru-Luhamaa tee T8	3834	58.70767	25.89800
+2 Tallinn-Tartu-Võru-Luhamaa tee T9	233	58.30943	26.71790
+2 Tallinn-Tartu-Võru-Luhamaa tee T9	3834	58.70544	25.89896
+2 Tallinn-Tartu-Võru-Luhamaa tee T9	859	58.23865	26.68907
+2 Tallinn-Tartu-Võru-Luhamaa tee lõik 1	932	58.57267	26.28265
+2 Tallinn-Tartu-Võru-Luhamaa tee lõik 1	973	58.37281	26.67808
+2 Tallinn-Tartu-Võru-Luhamaa tee lõik 2	932	58.57187	26.28522
+2 Tallinn-Tartu-Võru-Luhamaa tee lõik 3	932	58.57127	26.28691
+2 Tallinna - Tartu - Võru - Luhamaa tee	229	58.34466	26.70990
+2 Tallinna - Tartu - Võru - Luhamaa tee T15	229	58.34532	26.69864
+2 Tallinna - Tartu - Võru - Luhamaa tee T5	229	58.34580	26.69645
+2 Tallinna - Tartu - Võru - Luhamaa tee T52	1603	58.29992	26.71945
+2 Tallinna - Tartu - Võru - Luhamaa tee T53	3846	58.27193	26.69911
+2 Tallinna-Tartu-Võru-Luhamaa tee	1292	59.33278	24.91067
+2 Tallinna-Tartu-Võru-Luhamaa tee	1481	58.89738	25.65326
+2 Tallinna-Tartu-Võru-Luhamaa tee	156	58.85881	25.70870
+2 Tallinna-Tartu-Võru-Luhamaa tee	1636	58.40984	26.61387
+2 Tallinna-Tartu-Võru-Luhamaa tee	1741	58.79014	25.75895
+2 Tallinna-Tartu-Võru-Luhamaa tee	1918	58.75241	25.76766
+2 Tallinna-Tartu-Võru-Luhamaa tee	2108	58.37689	26.67702
+2 Tallinna-Tartu-Võru-Luhamaa tee	2116	58.40593	26.64939
+2 Tallinna-Tartu-Võru-Luhamaa tee	2686	58.90160	25.64474
+2 Tallinna-Tartu-Võru-Luhamaa tee	272	58.41338	26.57769
+2 Tallinna-Tartu-Võru-Luhamaa tee	2735	58.41961	26.51773
+2 Tallinna-Tartu-Võru-Luhamaa tee	3004	58.42058	26.51669
+2 Tallinna-Tartu-Võru-Luhamaa tee	3344	58.43074	26.48300
+2 Tallinna-Tartu-Võru-Luhamaa tee	3722	58.89550	25.65886
+2 Tallinna-Tartu-Võru-Luhamaa tee	4063	58.84766	25.72837
+2 Tallinna-Tartu-Võru-Luhamaa tee	88	58.78589	25.75954
+2 Tallinna-Tartu-Võru-Luhamaa tee	895	58.41087	26.63276
+2. Tartu põik 21	879	59.35024	27.41094
+2. Tartu põik 2a	879	59.35183	27.41269
+2. Tartu põik 2b	879	59.35123	27.41188
+2. Tartu põik 2c	879	59.35063	27.41115
+2. Tartu põik 2d	879	59.35231	27.41251
+2. Tartu põik 2e	879	59.35224	27.41186
+2. Tartu põik 2f	879	59.35102	27.41065
+2. Tartu põik 2g	879	59.35171	27.41185
+2. Tartu põik 2h	879	59.35116	27.41115
+2. Tartu põik 2j	879	59.35054	27.41043
+2. Tartu põik 2k	879	59.35063	27.40992
+2. Tartu põik 2p	879	59.35069	27.40926
+2. Tartu põik 2t	879	59.35207	27.41226
+2. Tartu põik 5	879	59.35269	27.41319
+2. Tartu põik 5b	879	59.34853	27.40870
+2. Tartu põik 5c	879	59.35309	27.41317
+2. Tartu põik T1	879	59.35277	27.41203
+22103 Tartu-Ilmatsalu-Rõhu tee	1636	58.38199	26.61775
+22103 Tartu-Ilmatsalu-Rõhu tee	2108	58.37916	26.67196
+22103 Tartu-Ilmatsalu-Rõhu tee	2517	58.38762	26.56239
+22103 Tartu-Ilmatsalu-Rõhu tee	270	58.37483	26.53978
+22103 Tartu-Ilmatsalu-Rõhu tee	272	58.38818	26.57193
+22103 Tartu-Ilmatsalu-Rõhu tee	2735	58.37914	26.54926
+22103 Tartu-Ilmatsalu-Rõhu tee T1	2517	58.38507	26.56225
+22103 Tartu-Ilmatsalu-Rõhu tee T10	2517	58.38354	26.56269
+22103 Tartu-Ilmatsalu-Rõhu tee T2	2517	58.38604	26.56203
+22103 Tartu-Ilmatsalu-Rõhu tee T3	1636	58.38023	26.64383
+22103 Tartu-Ilmatsalu-Rõhu tee T3	2517	58.38665	26.56187
+22103 Tartu-Ilmatsalu-Rõhu tee T4	2517	58.38700	26.56175
+22103 Tartu-Ilmatsalu-Rõhu tee T5	2517	58.38730	26.56166
+22103 Tartu-Ilmatsalu-Rõhu tee T6	2517	58.38774	26.56153
+22103 Tartu-Ilmatsalu-Rõhu tee T7	2517	58.38761	26.56297
+22103 Tartu-Ilmatsalu-Rõhu tee T8	2517	58.38772	26.56459
+22103 Tartu-Ilmatsalu-Rõhu tee T9	2517	58.38785	26.56792
+22130 Tartu - Ülenurme tee L1	233	58.32695	26.72034
+22130 Tartu-Ülenurme tee	229	58.33449	26.71674
+22130 Tartu-Ülenurme tee	233	58.32242	26.72120
+22130 Tartu-Ülenurme tee T1	229	58.34016	26.71483
+22130 Tartu-Ülenurme tee T1	233	58.31696	26.72072
+22130 Tartu-Ülenurme tee T2	233	58.32229	26.72168
+2921024 Vainu-Tarsi tee	293	58.94090	24.95276
+3 Jõhvi - Tartu - Valga tee T13	973	58.35121	26.67430
+3 Jõhvi-Tartu-Valga tee	1148	58.10595	26.23592
+3 Jõhvi-Tartu-Valga tee	1224	59.23725	27.35086
+3 Jõhvi-Tartu-Valga tee	1229	58.24922	26.43907
+3 Jõhvi-Tartu-Valga tee	1230	58.32544	26.63901
+3 Jõhvi-Tartu-Valga tee	1235	58.78737	26.94032
+3 Jõhvi-Tartu-Valga tee	1237	58.89248	26.97033
+3 Jõhvi-Tartu-Valga tee	1259	58.70525	26.81751
+3 Jõhvi-Tartu-Valga tee	1306	58.29347	26.57801
+3 Jõhvi-Tartu-Valga tee	1376	58.54099	26.76250
+3 Jõhvi-Tartu-Valga tee	1431	57.81952	26.09626
+3 Jõhvi-Tartu-Valga tee	1519	57.86905	26.14922
+3 Jõhvi-Tartu-Valga tee	1626	58.06893	26.20339
+3 Jõhvi-Tartu-Valga tee	1664	59.27341	27.38740
+3 Jõhvi-Tartu-Valga tee	1688	59.25121	27.37741
+3 Jõhvi-Tartu-Valga tee	1692	58.99555	27.21146
+3 Jõhvi-Tartu-Valga tee	1757	58.23268	26.37945
+3 Jõhvi-Tartu-Valga tee	1807	58.64120	26.79132
+3 Jõhvi-Tartu-Valga tee	1809	58.44719	26.80856
+3 Jõhvi-Tartu-Valga tee	1853	58.79466	26.94586
+3 Jõhvi-Tartu-Valga tee	1867	59.31086	27.39273
+3 Jõhvi-Tartu-Valga tee	1872	58.87722	26.94852
+3 Jõhvi-Tartu-Valga tee	1878	58.03233	26.17648
+3 Jõhvi-Tartu-Valga tee	2089	58.78698	26.93918
+3 Jõhvi-Tartu-Valga tee	2092	58.46211	26.78619
+3 Jõhvi-Tartu-Valga tee	2116	58.41049	26.68720
+3 Jõhvi-Tartu-Valga tee	2217	58.97985	27.15294
+3 Jõhvi-Tartu-Valga tee	223	58.14594	26.25380
+3 Jõhvi-Tartu-Valga tee	224	58.16975	26.32221
+3 Jõhvi-Tartu-Valga tee	251	58.09036	26.22321
+3 Jõhvi-Tartu-Valga tee	254	58.41036	26.69454
+3 Jõhvi-Tartu-Valga tee	2583	58.41964	26.77271
+3 Jõhvi-Tartu-Valga tee	2601	59.31076	27.38864
+3 Jõhvi-Tartu-Valga tee	266	58.01856	26.16263
+3 Jõhvi-Tartu-Valga tee	2734	58.24234	26.40501
+3 Jõhvi-Tartu-Valga tee	2754	58.59062	26.76737
+3 Jõhvi-Tartu-Valga tee	2816	58.07298	26.20520
+3 Jõhvi-Tartu-Valga tee	2929	58.65424	26.79487
+3 Jõhvi-Tartu-Valga tee	2953	58.74910	26.86259
+3 Jõhvi-Tartu-Valga tee	3014	57.99301	26.17123
+3 Jõhvi-Tartu-Valga tee	3059	59.20974	27.34243
+3 Jõhvi-Tartu-Valga tee	308	58.30718	26.59714
+3 Jõhvi-Tartu-Valga tee	3159	58.20000	26.35470
+3 Jõhvi-Tartu-Valga tee	3183	59.18051	27.34856
+3 Jõhvi-Tartu-Valga tee	3208	59.09951	27.31629
+3 Jõhvi-Tartu-Valga tee	3255	58.12244	26.24244
+3 Jõhvi-Tartu-Valga tee	3305	58.91724	27.00692
+3 Jõhvi-Tartu-Valga tee	3479	58.80106	26.94113
+3 Jõhvi-Tartu-Valga tee	3635	59.15670	27.35737
+3 Jõhvi-Tartu-Valga tee	380	58.28857	26.55232
+3 Jõhvi-Tartu-Valga tee	3907	57.97836	26.17084
+3 Jõhvi-Tartu-Valga tee	3926	58.00059	26.16586
+3 Jõhvi-Tartu-Valga tee	401	59.06791	27.31160
+3 Jõhvi-Tartu-Valga tee	4051	58.05734	26.19479
+3 Jõhvi-Tartu-Valga tee	4057	57.84567	26.12890
+3 Jõhvi-Tartu-Valga tee	414	59.04336	27.25796
+3 Jõhvi-Tartu-Valga tee	4280	58.97448	27.13086
+3 Jõhvi-Tartu-Valga tee	446	58.86644	26.93693
+3 Jõhvi-Tartu-Valga tee	462	58.84762	26.91319
+3 Jõhvi-Tartu-Valga tee	481	58.71413	26.82368
+3 Jõhvi-Tartu-Valga tee	482	58.80951	26.93636
+3 Jõhvi-Tartu-Valga tee	485	58.89691	26.97810
+3 Jõhvi-Tartu-Valga tee	513	58.01147	26.16441
+3 Jõhvi-Tartu-Valga tee	527	58.28098	26.52363
+3 Jõhvi-Tartu-Valga tee	637	58.26237	26.48098
+3 Jõhvi-Tartu-Valga tee	674	58.00617	26.16216
+3 Jõhvi-Tartu-Valga tee	687	58.41178	26.71984
+3 Jõhvi-Tartu-Valga tee	691	58.41434	26.74250
+3 Jõhvi-Tartu-Valga tee	692	58.42629	26.78237
+3 Jõhvi-Tartu-Valga tee	693	58.81376	26.93590
+3 Jõhvi-Tartu-Valga tee	706	58.47382	26.78667
+3 Jõhvi-Tartu-Valga tee	708	58.48319	26.77809
+3 Jõhvi-Tartu-Valga tee	710	59.13239	27.33480
+3 Jõhvi-Tartu-Valga tee	746	58.73184	26.84285
+3 Jõhvi-Tartu-Valga tee	781	57.92650	26.17595
+3 Jõhvi-Tartu-Valga tee	785	57.79149	26.04455
+3 Jõhvi-Tartu-Valga tee	789	57.94770	26.16833
+3 Jõhvi-Tartu-Valga tee	792	57.80824	26.08106
+3 Jõhvi-Tartu-Valga tee	807	57.90446	26.17469
+3 Jõhvi-Tartu-Valga tee	808	57.98116	26.17324
+3 Jõhvi-Tartu-Valga tee	895	58.41128	26.67644
+3 Jõhvi-Tartu-Valga tee	926	58.15420	26.28103
+3 Jõhvi-Tartu-Valga tee	973	58.34528	26.66352
+3 Jõhvi-Tartu-Valga tee L1	1091	59.34551	27.40528
+3 Jõhvi-Tartu-Valga tee L1	1235	58.78853	26.94176
+3 Jõhvi-Tartu-Valga tee L1	2089	58.77681	26.91762
+3 Jõhvi-Tartu-Valga tee L1	2960	59.36493	27.39149
+3 Jõhvi-Tartu-Valga tee L1	3252	58.55651	26.75425
+3 Jõhvi-Tartu-Valga tee L1	4280	58.95965	27.08515
+3 Jõhvi-Tartu-Valga tee L1	462	58.84987	26.91291
+3 Jõhvi-Tartu-Valga tee L1	692	58.41749	26.76197
+3 Jõhvi-Tartu-Valga tee L1	693	58.82630	26.94009
+3 Jõhvi-Tartu-Valga tee L1	708	58.49389	26.77604
+3 Jõhvi-Tartu-Valga tee L1	711	58.52866	26.77064
+3 Jõhvi-Tartu-Valga tee L10	692	58.41824	26.76706
+3 Jõhvi-Tartu-Valga tee L10	729	58.95394	27.06650
+3 Jõhvi-Tartu-Valga tee L10	879	59.35488	27.41553
+3 Jõhvi-Tartu-Valga tee L11	692	58.41849	26.76827
+3 Jõhvi-Tartu-Valga tee L11	729	58.95369	27.06547
+3 Jõhvi-Tartu-Valga tee L12	692	58.42669	26.78197
+3 Jõhvi-Tartu-Valga tee L12	729	58.95340	27.06472
+3 Jõhvi-Tartu-Valga tee L13	692	58.42048	26.77397
+3 Jõhvi-Tartu-Valga tee L13	729	58.95317	27.06403
+3 Jõhvi-Tartu-Valga tee L14	692	58.42096	26.77479
+3 Jõhvi-Tartu-Valga tee L14	729	58.95301	27.06356
+3 Jõhvi-Tartu-Valga tee L15	692	58.42156	26.77569
+3 Jõhvi-Tartu-Valga tee L15	729	58.94820	27.05610
+3 Jõhvi-Tartu-Valga tee L16	692	58.42258	26.77701
+3 Jõhvi-Tartu-Valga tee L16	729	58.94189	27.04732
+3 Jõhvi-Tartu-Valga tee L17	692	58.42738	26.78308
+3 Jõhvi-Tartu-Valga tee L17	729	58.94087	27.04590
+3 Jõhvi-Tartu-Valga tee L18	2583	58.43318	26.79020
+3 Jõhvi-Tartu-Valga tee L18	729	58.93997	27.04458
+3 Jõhvi-Tartu-Valga tee L19	2583	58.43429	26.79160
+3 Jõhvi-Tartu-Valga tee L19	729	58.93920	27.04338
+3 Jõhvi-Tartu-Valga tee L2	1091	59.33717	27.40293
+3 Jõhvi-Tartu-Valga tee L2	2960	59.36714	27.39149
+3 Jõhvi-Tartu-Valga tee L2	462	58.85146	26.91410
+3 Jõhvi-Tartu-Valga tee L2	691	58.41479	26.74515
+3 Jõhvi-Tartu-Valga tee L2	692	58.42150	26.77569
+3 Jõhvi-Tartu-Valga tee L2	729	58.94882	27.05728
+3 Jõhvi-Tartu-Valga tee L20	692	58.42668	26.78214
+3 Jõhvi-Tartu-Valga tee L20	729	58.93905	27.04304
+3 Jõhvi-Tartu-Valga tee L21	729	58.93878	27.04262
+3 Jõhvi-Tartu-Valga tee L22	729	58.93721	27.03829
+3 Jõhvi-Tartu-Valga tee L23	729	58.93624	27.03559
+3 Jõhvi-Tartu-Valga tee L24	729	58.93598	27.03484
+3 Jõhvi-Tartu-Valga tee L25	729	58.93541	27.03334
+3 Jõhvi-Tartu-Valga tee L26	729	58.93451	27.03126
+3 Jõhvi-Tartu-Valga tee L27	729	58.93260	27.02694
+3 Jõhvi-Tartu-Valga tee L28	729	58.93220	27.02597
+3 Jõhvi-Tartu-Valga tee L29	691	58.41674	26.75902
+3 Jõhvi-Tartu-Valga tee L3	1091	59.33018	27.40231
+3 Jõhvi-Tartu-Valga tee L3	462	58.84891	26.91392
+3 Jõhvi-Tartu-Valga tee L3	692	58.41887	26.77009
+3 Jõhvi-Tartu-Valga tee L3	729	58.93978	27.04463
+3 Jõhvi-Tartu-Valga tee L4	1091	59.33785	27.40213
+3 Jõhvi-Tartu-Valga tee L4	3305	58.93183	27.02575
+3 Jõhvi-Tartu-Valga tee L4	462	58.85043	26.91319
+3 Jõhvi-Tartu-Valga tee L4	692	58.42110	26.77410
+3 Jõhvi-Tartu-Valga tee L40	729	58.95611	27.07499
+3 Jõhvi-Tartu-Valga tee L41	729	58.95329	27.06545
+3 Jõhvi-Tartu-Valga tee L42	729	58.95191	27.06212
+3 Jõhvi-Tartu-Valga tee L43	729	58.95112	27.06085
+3 Jõhvi-Tartu-Valga tee L44	729	58.95083	27.06042
+3 Jõhvi-Tartu-Valga tee L45	729	58.94650	27.05445
+3 Jõhvi-Tartu-Valga tee L46	729	58.94032	27.04573
+3 Jõhvi-Tartu-Valga tee L47	729	58.93835	27.04243
+3 Jõhvi-Tartu-Valga tee L48	729	58.93706	27.03880
+3 Jõhvi-Tartu-Valga tee L49	729	58.93331	27.02934
+3 Jõhvi-Tartu-Valga tee L5	1091	59.33935	27.40332
+3 Jõhvi-Tartu-Valga tee L5	691	58.41529	26.74887
+3 Jõhvi-Tartu-Valga tee L5	692	58.42320	26.77788
+3 Jõhvi-Tartu-Valga tee L6	1091	59.33647	27.40358
+3 Jõhvi-Tartu-Valga tee L6	692	58.42301	26.77819
+3 Jõhvi-Tartu-Valga tee L7	1091	59.32985	27.40177
+3 Jõhvi-Tartu-Valga tee L7	692	58.42010	26.77339
+3 Jõhvi-Tartu-Valga tee L8	691	58.41602	26.75422
+3 Jõhvi-Tartu-Valga tee L8	692	58.41792	26.76418
+3 Jõhvi-Tartu-Valga tee L9	692	58.41804	26.76558
+3 Jõhvi-Tartu-Valga tee L9	879	59.35710	27.41179
+3 Jõhvi-Tartu-Valga tee T1	1230	58.32155	26.62610
+3 Jõhvi-Tartu-Valga tee T10	1230	58.31763	26.61320
+3 Jõhvi-Tartu-Valga tee T11	1230	58.31485	26.60699
+3 Jõhvi-Tartu-Valga tee T12	1230	58.31467	26.60674
+3 Jõhvi-Tartu-Valga tee T2	1230	58.32098	26.62405
+3 Jõhvi-Tartu-Valga tee T3	973	58.34418	26.66173
+3 Jõhvi-Tartu-Valga tee T4	1230	58.31868	26.61765
+3 Jõhvi-Tartu-Valga tee T6	1230	58.32017	26.62111
+3 Jõhvi-Tartu-Valga tee T8	557	58.33084	26.64610
+3 Jõhvi-Tartu-Valga tee T9	1230	58.32885	26.64468
+3890057 Mõduoja-Tarro tee L1	3637	57.86547	27.19668
+3890057 Mõduoja-Tarro tee L2	412	57.86072	27.20109
+39 Tartu-Jõgeva-Aravete tee	1037	59.08092	25.84407
+39 Tartu-Jõgeva-Aravete tee	114	59.05014	25.88105
+39 Tartu-Jõgeva-Aravete tee	1175	58.93917	26.20322
+39 Tartu-Jõgeva-Aravete tee	1377	58.44525	26.67920
+39 Tartu-Jõgeva-Aravete tee	1601	58.56580	26.58902
+39 Tartu-Jõgeva-Aravete tee	1790	58.89918	26.28289
+39 Tartu-Jõgeva-Aravete tee	1799	58.52649	26.64361
+39 Tartu-Jõgeva-Aravete tee	1839	58.73050	26.38159
+39 Tartu-Jõgeva-Aravete tee	2023	58.88757	26.28741
+39 Tartu-Jõgeva-Aravete tee	2025	58.77370	26.32590
+39 Tartu-Jõgeva-Aravete tee	2255	58.99244	25.96148
+39 Tartu-Jõgeva-Aravete tee	2277	58.48724	26.68215
+39 Tartu-Jõgeva-Aravete tee	2278	58.55634	26.59668
+39 Tartu-Jõgeva-Aravete tee	2285	58.46746	26.67745
+39 Tartu-Jõgeva-Aravete tee	2395	58.67497	26.49065
+39 Tartu-Jõgeva-Aravete tee	2406	58.87213	26.29517
+39 Tartu-Jõgeva-Aravete tee	2424	59.09544	25.82280
+39 Tartu-Jõgeva-Aravete tee	2591	58.51333	26.66895
+39 Tartu-Jõgeva-Aravete tee	2660	58.86007	26.29297
+39 Tartu-Jõgeva-Aravete tee	2691	58.62024	26.57365
+39 Tartu-Jõgeva-Aravete tee	3029	59.10955	25.79983
+39 Tartu-Jõgeva-Aravete tee	3345	58.49250	26.68366
+39 Tartu-Jõgeva-Aravete tee	3641	58.75110	26.34903
+39 Tartu-Jõgeva-Aravete tee	3792	58.98498	26.02999
+39 Tartu-Jõgeva-Aravete tee	4104	59.06152	25.87265
+39 Tartu-Jõgeva-Aravete tee	428	58.47929	26.68262
+39 Tartu-Jõgeva-Aravete tee	444	58.65618	26.52503
+39 Tartu-Jõgeva-Aravete tee	454	58.75858	26.33538
+39 Tartu-Jõgeva-Aravete tee	456	58.80601	26.29978
+39 Tartu-Jõgeva-Aravete tee	463	58.74134	26.36846
+39 Tartu-Jõgeva-Aravete tee	480	58.65171	26.53772
+39 Tartu-Jõgeva-Aravete tee	550	59.02671	25.89634
+39 Tartu-Jõgeva-Aravete tee	564	59.13482	25.77489
+39 Tartu-Jõgeva-Aravete tee	681	58.61949	26.57422
+39 Tartu-Jõgeva-Aravete tee	687	58.42664	26.69069
+39 Tartu-Jõgeva-Aravete tee	713	58.58112	26.58844
+39 Tartu-Jõgeva-Aravete tee	91	58.97773	26.09849
+39 Tartu-Jõgeva-Aravete tee	943	58.70735	26.42186
+39 Tartu-Jõgeva-Aravete tee L1	1801	58.54983	26.60698
+39 Tartu-Jõgeva-Aravete tee L1	3345	58.50024	26.68164
+39 Tartu-Jõgeva-Aravete tee L1	444	58.65857	26.52073
+39 Tartu-Jõgeva-Aravete tee L1	456	58.81514	26.28630
+39 Tartu-Jõgeva-Aravete tee L10	1601	58.55991	26.59117
+39 Tartu-Jõgeva-Aravete tee L11	1601	58.56116	26.59040
+39 Tartu-Jõgeva-Aravete tee L2	1801	58.55283	26.60226
+39 Tartu-Jõgeva-Aravete tee L2	3345	58.49758	26.68342
+39 Tartu-Jõgeva-Aravete tee L2	456	58.81447	26.28658
+39 Tartu-Jõgeva-Aravete tee L2	687	58.42020	26.70003
+39 Tartu-Jõgeva-Aravete tee L3	1801	58.55233	26.60310
+39 Tartu-Jõgeva-Aravete tee L3	3345	58.49863	26.68275
+39 Tartu-Jõgeva-Aravete tee L3	456	58.81388	26.28667
+39 Tartu-Jõgeva-Aravete tee L3	687	58.41880	26.70181
+39 Tartu-Jõgeva-Aravete tee L4	1801	58.55870	26.59127
+39 Tartu-Jõgeva-Aravete tee L4	3345	58.50155	26.68085
+39 Tartu-Jõgeva-Aravete tee L4	456	58.81455	26.28519
+39 Tartu-Jõgeva-Aravete tee L5	1601	58.56184	26.59006
+39 Tartu-Jõgeva-Aravete tee L5	3345	58.49377	26.68404
+39 Tartu-Jõgeva-Aravete tee L6	1801	58.55109	26.60501
+39 Tartu-Jõgeva-Aravete tee L6	3345	58.49939	26.68224
+39 Tartu-Jõgeva-Aravete tee L7	1801	58.55374	26.60082
+39 Tartu-Jõgeva-Aravete tee L7	3345	58.49591	26.68411
+39 Tartu-Jõgeva-Aravete tee L8	1601	58.56427	26.58939
+39 Tartu-Jõgeva-Aravete tee L8	3345	58.49997	26.68139
+39 Tartu-Jõgeva-Aravete tee L8	428	58.46500	26.67590
+39 Tartu-Jõgeva-Aravete tee L9	1601	58.56322	26.58968
+39 Tartu-Jõgeva-Aravete tee lõik 1	114	59.04023	25.88058
+39 Tartu-Jõgeva-Aravete tee lõik 2	114	59.03314	25.88436
+39 Tartu-Jõgeva-Aravete tee lõik 3	114	59.03323	25.87908
+39 Tartu-Jõgeva-Aravete tee lõik 4	114	59.04615	25.88190
+40 Tartu-Tiksoja tee	2116	58.40587	26.66667
+40 Tartu-Tiksoja tee T1	2116	58.39892	26.68513
+40 Tartu-Tiksoja tee T2	2116	58.39787	26.68648
+40 Tartu-Tiksoja tee T3	2116	58.39759	26.68678
+40 Tartu-Tiksoja tee T4	2116	58.39807	26.68614
+40 Tartu-Tiksoja tee T5	2116	58.39840	26.68578
+40 Tartu-Tiksoja tee T6	2116	58.39984	26.68381
+4400018 Taritu-Kotlandi tee	3866	58.21420	22.09485
+45 Tartu-Räpina-Värska kergliiklustee L2	1201	58.37473	26.78949
+45 Tartu-Räpina-Värska tee	1180	58.35118	26.92606
+45 Tartu-Räpina-Värska tee	1196	58.24283	27.00936
+45 Tartu-Räpina-Värska tee	1201	58.37268	26.81286
+45 Tartu-Räpina-Värska tee	1297	58.36217	26.89033
+45 Tartu-Räpina-Värska tee	1356	58.37104	26.87532
+45 Tartu-Räpina-Värska tee	1408	58.01986	27.55314
+45 Tartu-Räpina-Värska tee	1412	58.10107	27.45870
+45 Tartu-Räpina-Värska tee	1483	58.09691	27.40849
+45 Tartu-Räpina-Värska tee	1834	58.10193	27.36597
+45 Tartu-Räpina-Värska tee	2085	58.13918	27.24199
+45 Tartu-Räpina-Värska tee	2274	58.32490	26.98202
+45 Tartu-Räpina-Värska tee	2371	58.13306	27.26879
+45 Tartu-Räpina-Värska tee	2378	58.15618	27.17860
+45 Tartu-Räpina-Värska tee	2638	58.28083	27.00239
+45 Tartu-Räpina-Värska tee	2690	58.05434	27.55363
+45 Tartu-Räpina-Värska tee	282	58.08104	27.53029
+45 Tartu-Räpina-Värska tee	2831	58.14740	27.23088
+45 Tartu-Räpina-Värska tee	284	58.09482	27.42746
+45 Tartu-Räpina-Värska tee	3191	57.95719	27.62748
+45 Tartu-Räpina-Värska tee	3385	58.02814	27.56111
+45 Tartu-Räpina-Värska tee	340	58.33945	26.96209
+45 Tartu-Räpina-Värska tee	3579	58.09227	27.33650
+45 Tartu-Räpina-Värska tee	366	58.22476	27.03625
+45 Tartu-Räpina-Värska tee	3861	58.09997	27.35867
+45 Tartu-Räpina-Värska tee	471	58.18842	27.09189
+45 Tartu-Räpina-Värska tee	750	58.04518	27.55620
+45 Tartu-Räpina-Värska tee	765	58.00575	27.54266
+45 Tartu-Räpina-Värska tee	768	57.97649	27.57424
+45 Tartu-Räpina-Värska tee	918	58.20747	27.07499
+45 Tartu-Räpina-Värska tee	961	58.08378	27.49706
+45 Tartu-Räpina-Värska tee J1	3191	57.95785	27.62106
+45 Tartu-Räpina-Värska tee L1	928	58.15838	27.16949
+45 Tartu-Räpina-Värska tee L2	928	58.15801	27.17117
+45 Tartu-Räpina-Värska tee L3	928	58.15760	27.17313
+45 Tartu-Räpina-Värska tee L4	928	58.15647	27.17847
+45 Tartu-Räpina-Värska tee T1	1412	58.10047	27.44585
+45 Tartu-Räpina-Värska tee T1	2274	58.32489	26.98167
+45 Tartu-Räpina-Värska tee T1	2692	57.95732	27.62917
+45 Tartu-Räpina-Värska tee T1	3191	57.95693	27.62515
+45 Tartu-Räpina-Värska tee T10	1201	58.37464	26.78962
+45 Tartu-Räpina-Värska tee T10	1412	58.09947	27.46137
+45 Tartu-Räpina-Värska tee T10	282	58.08124	27.53844
+45 Tartu-Räpina-Värska tee T11	1201	58.37412	26.79217
+45 Tartu-Räpina-Värska tee T11	282	58.07982	27.54193
+45 Tartu-Räpina-Värska tee T12	1201	58.37400	26.79277
+45 Tartu-Räpina-Värska tee T12	282	58.08024	27.54021
+45 Tartu-Räpina-Värska tee T13	1201	58.37394	26.79307
+45 Tartu-Räpina-Värska tee T13	282	58.08079	27.53977
+45 Tartu-Räpina-Värska tee T14	1201	58.37381	26.79370
+45 Tartu-Räpina-Värska tee T15	1201	58.37363	26.79456
+45 Tartu-Räpina-Värska tee T17	1201	58.37307	26.79853
+45 Tartu-Räpina-Värska tee T18	1201	58.37265	26.79965
+45 Tartu-Räpina-Värska tee T2	1201	58.37519	26.78541
+45 Tartu-Räpina-Värska tee T2	1412	58.10058	27.44623
+45 Tartu-Räpina-Värska tee T2	2692	57.95766	27.63294
+45 Tartu-Räpina-Värska tee T2	3191	57.95709	27.62502
+45 Tartu-Räpina-Värska tee T21	1201	58.37206	26.80492
+45 Tartu-Räpina-Värska tee T22	1201	58.37219	26.80709
+45 Tartu-Räpina-Värska tee T23	795	58.37308	26.82477
+45 Tartu-Räpina-Värska tee T24	1201	58.37239	26.80331
+45 Tartu-Räpina-Värska tee T25	1201	58.37471	26.78703
+45 Tartu-Räpina-Värska tee T26	1297	58.36047	26.89233
+45 Tartu-Räpina-Värska tee T27	1297	58.36087	26.89338
+45 Tartu-Räpina-Värska tee T3	1201	58.37374	26.79214
+45 Tartu-Räpina-Värska tee T3	1412	58.10193	27.44985
+45 Tartu-Räpina-Värska tee T3	3191	57.95757	27.62184
+45 Tartu-Räpina-Värska tee T31	1201	58.37638	26.78336
+45 Tartu-Räpina-Värska tee T32	1201	58.37618	26.78420
+45 Tartu-Räpina-Värska tee T4	1412	58.10338	27.45247
+45 Tartu-Räpina-Värska tee T4	3191	57.95751	27.62269
+45 Tartu-Räpina-Värska tee T5	1201	58.37326	26.79441
+45 Tartu-Räpina-Värska tee T5	1412	58.10263	27.45495
+45 Tartu-Räpina-Värska tee T5	3191	57.95837	27.62005
+45 Tartu-Räpina-Värska tee T6	1201	58.37303	26.79544
+45 Tartu-Räpina-Värska tee T6	1412	58.10120	27.45811
+45 Tartu-Räpina-Värska tee T7	1201	58.37274	26.79700
+45 Tartu-Räpina-Värska tee T7	1412	58.09647	27.46709
+45 Tartu-Räpina-Värska tee T8	1201	58.37218	26.79872
+45 Tartu-Räpina-Värska tee T8	1412	58.10264	27.45068
+45 Tartu-Räpina-Värska tee T8	282	58.08125	27.52792
+45 Tartu-Räpina-Värska tee T9	1201	58.37510	26.78756
+45 Tartu-Räpina-Värska tee T9	1412	58.09348	27.47296
+45 Tartu-Räpina-Värska tee T9	282	58.08092	27.52854
+45 Tartu-Räpina-Värska tee lõik 1	2690	58.07909	27.54362
+45 Tartu-Räpina-Värska tee lõik 10	2690	58.07804	27.54481
+45 Tartu-Räpina-Värska tee lõik 11	2690	58.07716	27.54465
+45 Tartu-Räpina-Värska tee lõik 12	2690	58.07779	27.54472
+45 Tartu-Räpina-Värska tee lõik 13	2690	58.07740	27.54451
+45 Tartu-Räpina-Värska tee lõik 14	2690	58.07690	27.54410
+45 Tartu-Räpina-Värska tee lõik 15	2690	58.07595	27.54340
+45 Tartu-Räpina-Värska tee lõik 16	2690	58.07644	27.54406
+45 Tartu-Räpina-Värska tee lõik 17	2690	58.07472	27.54181
+45 Tartu-Räpina-Värska tee lõik 18	2690	58.07557	27.54336
+45 Tartu-Räpina-Värska tee lõik 19	2690	58.07479	27.54073
+45 Tartu-Räpina-Värska tee lõik 2	2690	58.07886	27.54417
+45 Tartu-Räpina-Värska tee lõik 20	2690	58.07456	27.54246
+45 Tartu-Räpina-Värska tee lõik 21	2690	58.07471	27.54292
+45 Tartu-Räpina-Värska tee lõik 22	2690	58.07399	27.54301
+45 Tartu-Räpina-Värska tee lõik 23	2690	58.07377	27.54282
+45 Tartu-Räpina-Värska tee lõik 24	2690	58.07338	27.54291
+45 Tartu-Räpina-Värska tee lõik 25	2690	58.07306	27.54324
+45 Tartu-Räpina-Värska tee lõik 26	2690	58.07277	27.54303
+45 Tartu-Räpina-Värska tee lõik 27	2690	58.07184	27.54348
+45 Tartu-Räpina-Värska tee lõik 28	2690	58.07174	27.54319
+45 Tartu-Räpina-Värska tee lõik 29	2690	58.07114	27.54361
+45 Tartu-Räpina-Värska tee lõik 3	2690	58.07857	27.54456
+45 Tartu-Räpina-Värska tee lõik 30	2690	58.07051	27.54380
+45 Tartu-Räpina-Värska tee lõik 31	2690	58.07923	27.54364
+45 Tartu-Räpina-Värska tee lõik 32	2690	58.07758	27.54462
+45 Tartu-Räpina-Värska tee lõik 33	2690	58.07710	27.54427
+45 Tartu-Räpina-Värska tee lõik 34	2690	58.06990	27.54397
+45 Tartu-Räpina-Värska tee lõik 4	2690	58.07820	27.54477
+45 Tartu-Räpina-Värska tee lõik 5	2690	58.07927	27.54288
+45 Tartu-Räpina-Värska tee lõik 6	2690	58.07882	27.54464
+45 Tartu-Räpina-Värska tee lõik 7	2690	58.07864	27.54489
+45 Tartu-Räpina-Värska tee lõik 8	2690	58.07838	27.54508
+45 Tartu-Räpina-Värska tee lõik 9	2690	58.07813	27.54514
+4650033 Tarkuse-Kolbergi tee	1244	58.00999	27.58519
+4650033 Tarkuse-Kolbergi tee L1	765	58.00628	27.55101
+4650033 Tarkuse-Kolbergi tee L2	765	58.00560	27.56633
+5650026 Tarbja-Pikaküla tee	1938	58.93363	25.58140
+5650026 Tarbja-Pikaküla tee	3617	58.95254	25.58869
+5650341 Taru tee	1451	58.91638	25.52414
+6540446 Tärklisevabriku tee	1730	58.93452	24.75220
+6690610 Taru tänav	2238	59.03825	24.67341
+92 Tartu - Viljandi - Kilingi-Nõmme tee	1116	58.36399	26.66718
+92 Tartu - Viljandi - Kilingi-Nõmme tee	1183	58.39158	25.83596
+92 Tartu - Viljandi - Kilingi-Nõmme tee	1192	58.40219	26.09322
+92 Tartu - Viljandi - Kilingi-Nõmme tee	1197	58.35137	25.37582
+92 Tartu - Viljandi - Kilingi-Nõmme tee	1620	58.17038	25.02860
+92 Tartu - Viljandi - Kilingi-Nõmme tee	1681	58.35685	25.42876
+92 Tartu - Viljandi - Kilingi-Nõmme tee	1683	58.34795	25.52466
+92 Tartu - Viljandi - Kilingi-Nõmme tee	1700	58.33480	25.32201
+92 Tartu - Viljandi - Kilingi-Nõmme tee	1881	58.39278	25.80476
+92 Tartu - Viljandi - Kilingi-Nõmme tee	1945	58.34104	26.17943
+92 Tartu - Viljandi - Kilingi-Nõmme tee	2087	58.39550	25.90711
+92 Tartu - Viljandi - Kilingi-Nõmme tee	2290	58.41618	26.02382
+92 Tartu - Viljandi - Kilingi-Nõmme tee	2380	58.39217	25.75901
+92 Tartu - Viljandi - Kilingi-Nõmme tee	2437	58.32546	25.30565
+92 Tartu - Viljandi - Kilingi-Nõmme tee	2516	58.34614	26.41316
+92 Tartu - Viljandi - Kilingi-Nõmme tee	2518	58.35377	26.60424
+92 Tartu - Viljandi - Kilingi-Nõmme tee	2544	58.34697	26.45375
+92 Tartu - Viljandi - Kilingi-Nõmme tee	256	58.33489	26.18485
+92 Tartu - Viljandi - Kilingi-Nõmme tee	2644	58.40689	25.99787
+92 Tartu - Viljandi - Kilingi-Nõmme tee	2672	58.34676	26.46054
+92 Tartu - Viljandi - Kilingi-Nõmme tee	270	58.35250	26.53863
+92 Tartu - Viljandi - Kilingi-Nõmme tee	2755	58.34708	26.42689
+92 Tartu - Viljandi - Kilingi-Nõmme tee	2827	58.38424	26.13756
+92 Tartu - Viljandi - Kilingi-Nõmme tee	2854	58.35527	26.61474
+92 Tartu - Viljandi - Kilingi-Nõmme tee	2864	58.34331	26.34477
+92 Tartu - Viljandi - Kilingi-Nõmme tee	2868	58.19823	25.06368
+92 Tartu - Viljandi - Kilingi-Nõmme tee	3286	58.34603	25.36072
+92 Tartu - Viljandi - Kilingi-Nõmme tee	344	58.38657	25.93674
+92 Tartu - Viljandi - Kilingi-Nõmme tee	3489	58.24396	25.13566
+92 Tartu - Viljandi - Kilingi-Nõmme tee	3629	58.39461	25.91488
+92 Tartu - Viljandi - Kilingi-Nõmme tee	3631	58.34642	25.46544
+92 Tartu - Viljandi - Kilingi-Nõmme tee	3847	58.39126	25.77008
+92 Tartu - Viljandi - Kilingi-Nõmme tee	4224	58.32828	26.28231
+92 Tartu - Viljandi - Kilingi-Nõmme tee	427	58.33861	26.31328
+92 Tartu - Viljandi - Kilingi-Nõmme tee	4376	58.35494	25.43880
+92 Tartu - Viljandi - Kilingi-Nõmme tee	617	58.38396	25.67374
+92 Tartu - Viljandi - Kilingi-Nõmme tee	670	58.34089	25.48626
+92 Tartu - Viljandi - Kilingi-Nõmme tee	682	58.38655	25.93840
+92 Tartu - Viljandi - Kilingi-Nõmme tee	931	58.32999	25.31228
+92 Tartu - Viljandi - Kilingi-Nõmme tee L1	427	58.34102	26.32137
+92 Tartu - Viljandi - Kilingi-Nõmme tee L1	931	58.32697	25.30707
+92 Tartu - Viljandi - Kilingi-Nõmme tee L10	4224	58.32873	26.29495
+92 Tartu - Viljandi - Kilingi-Nõmme tee L10	931	58.32833	25.30989
+92 Tartu - Viljandi - Kilingi-Nõmme tee L11	4224	58.32917	26.29797
+92 Tartu - Viljandi - Kilingi-Nõmme tee L11	931	58.32857	25.31105
+92 Tartu - Viljandi - Kilingi-Nõmme tee L12	4224	58.33035	26.30152
+92 Tartu - Viljandi - Kilingi-Nõmme tee L12	931	58.32715	25.30767
+92 Tartu - Viljandi - Kilingi-Nõmme tee L13	931	58.32722	25.30736
+92 Tartu - Viljandi - Kilingi-Nõmme tee L14	931	58.32675	25.30717
+92 Tartu - Viljandi - Kilingi-Nõmme tee L15	931	58.32669	25.30673
+92 Tartu - Viljandi - Kilingi-Nõmme tee L16	931	58.32624	25.30612
+92 Tartu - Viljandi - Kilingi-Nõmme tee L17	931	58.32324	25.30517
+92 Tartu - Viljandi - Kilingi-Nõmme tee L18	931	58.33323	25.31819
+92 Tartu - Viljandi - Kilingi-Nõmme tee L19	931	58.33430	25.32101
+92 Tartu - Viljandi - Kilingi-Nõmme tee L2	1700	58.33203	25.31457
+92 Tartu - Viljandi - Kilingi-Nõmme tee L2	427	58.33971	26.31520
+92 Tartu - Viljandi - Kilingi-Nõmme tee L3	1700	58.33150	25.31300
+92 Tartu - Viljandi - Kilingi-Nõmme tee L3	427	58.33892	26.31367
+92 Tartu - Viljandi - Kilingi-Nõmme tee L4	427	58.34073	26.31824
+92 Tartu - Viljandi - Kilingi-Nõmme tee L4	931	58.33100	25.31268
+92 Tartu - Viljandi - Kilingi-Nõmme tee L5	427	58.34115	26.32371
+92 Tartu - Viljandi - Kilingi-Nõmme tee L5	931	58.33052	25.31237
+92 Tartu - Viljandi - Kilingi-Nõmme tee L6	427	58.34097	26.32412
+92 Tartu - Viljandi - Kilingi-Nõmme tee L7	4224	58.33133	26.30224
+92 Tartu - Viljandi - Kilingi-Nõmme tee L7	931	58.32921	25.31163
+92 Tartu - Viljandi - Kilingi-Nõmme tee L8	4224	58.33087	26.30188
+92 Tartu - Viljandi - Kilingi-Nõmme tee L9	4224	58.32940	26.29792
+92 Tartu - Viljandi - Kilingi-Nõmme tee L9	931	58.32885	25.31109
+92 Tartu - Viljandi - Kilingi-Nõmme tee T1	1674	58.36330	25.63974
+92 Tartu - Viljandi - Kilingi-Nõmme tee T1	2	58.36298	25.63289
+92 Tartu - Viljandi - Kilingi-Nõmme tee T1	973	58.36360	26.66827
+92 Tartu - Viljandi - Kilingi-Nõmme tee T10	2854	58.35778	26.62319
+92 Tartu - Viljandi - Kilingi-Nõmme tee T11	2854	58.35722	26.62133
+92 Tartu - Viljandi - Kilingi-Nõmme tee T12	973	58.36293	26.66313
+92 Tartu - Viljandi - Kilingi-Nõmme tee T13	973	58.36167	26.65763
+92 Tartu - Viljandi - Kilingi-Nõmme tee T14	2854	58.35618	26.61730
+92 Tartu - Viljandi - Kilingi-Nõmme tee T15	2518	58.35399	26.59321
+92 Tartu - Viljandi - Kilingi-Nõmme tee T16	2854	58.35874	26.63628
+92 Tartu - Viljandi - Kilingi-Nõmme tee T17	2854	58.35519	26.61309
+92 Tartu - Viljandi - Kilingi-Nõmme tee T18	2518	58.35411	26.59682
+92 Tartu - Viljandi - Kilingi-Nõmme tee T19	973	58.36043	26.65241
+92 Tartu - Viljandi - Kilingi-Nõmme tee T2	1116	58.36561	26.67241
+92 Tartu - Viljandi - Kilingi-Nõmme tee T2	1674	58.36270	25.63588
+92 Tartu - Viljandi - Kilingi-Nõmme tee T2	2	58.36333	25.63105
+92 Tartu - Viljandi - Kilingi-Nõmme tee T2	973	58.36536	26.67284
+92 Tartu - Viljandi - Kilingi-Nõmme tee T20	916	58.35997	26.64816
+92 Tartu - Viljandi - Kilingi-Nõmme tee T21	973	58.35924	26.64431
+92 Tartu - Viljandi - Kilingi-Nõmme tee T22	973	58.35891	26.64106
+92 Tartu - Viljandi - Kilingi-Nõmme tee T23	1116	58.36259	26.66045
+92 Tartu - Viljandi - Kilingi-Nõmme tee T24	1116	58.36249	26.65987
+92 Tartu - Viljandi - Kilingi-Nõmme tee T3	1674	58.36305	25.63817
+92 Tartu - Viljandi - Kilingi-Nõmme tee T3	2	58.35550	25.55796
+92 Tartu - Viljandi - Kilingi-Nõmme tee T3	973	58.35975	26.64854
+92 Tartu - Viljandi - Kilingi-Nõmme tee T4	1674	58.36551	25.64427
+92 Tartu - Viljandi - Kilingi-Nõmme tee T5	1674	58.36575	25.64461
+92 Tartu - Viljandi - Kilingi-Nõmme tee T5	916	58.36082	26.65279
+92 Tartu - Viljandi - Kilingi-Nõmme tee T6	617	58.36591	25.64482
+92 Tartu - Viljandi - Kilingi-Nõmme tee T7	1674	58.36580	25.64476
+92 Tartu - Viljandi - Kilingi-Nõmme tee T7	916	58.35950	26.64420
+92 Tartu - Viljandi - Kilingi-Nõmme tee T8	2854	58.35788	26.62708
+92 Tartu - Viljandi - Kilingi-Nõmme tee T9	2854	58.35769	26.62505
+92 Tartu-Viljandi-Kilingi-Nõmme tee	1183	58.39247	25.80390
+92 Tartu-Viljandi-Kilingi-Nõmme tee	1192	58.38875	26.13090
+92 Tartu-Viljandi-Kilingi-Nõmme tee	2290	58.41944	26.03255
+92 Tartu-Viljandi-Kilingi-Nõmme tee	2644	58.40083	25.97711
+92 Tartu-Viljandi-Killingi-Nõmme tee	1681	58.35977	25.40942
+95 Kõrveküla-Tartu tee	691	58.40877	26.74920
+Ala-Tare	2538	57.65810	26.53783
+Ees-Tarja	2910	58.32348	25.54448
+Juhani-Tarva	3360	58.58558	24.50603
+Kriiska-Tare	1588	58.08649	26.37497
+Kõrveküla-Tartu kergtee L1	692	58.41797	26.76384
+Kõrveküla-Tartu kergtee L10	691	58.40234	26.74252
+Kõrveküla-Tartu kergtee L2	1804	58.41716	26.76279
+Kõrveküla-Tartu kergtee L3	691	58.41650	26.75893
+Kõrveküla-Tartu kergtee L4	692	58.41797	26.76440
+Kõrveküla-Tartu kergtee L5	691	58.41367	26.75439
+Kõrveküla-Tartu kergtee L6	691	58.41286	26.75354
+Kõrveküla-Tartu kergtee L7	691	58.41107	26.75182
+Kõrveküla-Tartu kergtee L8	691	58.40891	26.74978
+Kõrveküla-Tartu kergtee L9	691	58.40699	26.74832
+Laasi-Tare	1551	58.29711	22.34055
+Laatsi-Taraski	1317	58.15214	26.99860
+Lea-Tartu	1236	58.69564	26.92175
+Lutsu-Tare	152	58.79931	23.65917
+Mäe-Tare	2538	57.65734	26.53564
+Mäe-Tare/1	2538	57.65714	26.53495
+Mäe-Tare/3	2538	57.65667	26.53609
+Mäelt-Tare	3999	58.33998	25.88066
+Pagari-Tarakuse tee	1688	59.25594	27.39548
+Pagari-Tarakuse tee	2383	59.25295	27.42572
+Pagari-Tarakuse-Illuka tee	1171	59.24961	27.45801
+Põhja-Tartu	1137	58.86620	23.95721
+Reola-Tare	2281	59.17958	25.22511
+Ristikivi-Tare tee	969	59.19616	24.32804
+Sillaotsa-Tarbja kergliiklustee L1	1938	58.91440	25.57598
+Sillaotsa-Tarbja kergliiklustee L2	1938	58.91655	25.57654
+Sillaotsa-Tarbja kergliiklustee L3	1938	58.92879	25.58438
+Sillaotsa-Tarbja kergliiklustee L4	1938	58.92981	25.59135
+Suure-Tarto	1508	58.11585	25.65933
+Sõeru-Tarna	655	58.96337	24.11936
+Sõeru-Tarnametsa	655	58.95943	24.12173
+Taga-Tarja	2910	58.32353	25.54555
+Tallinn-Tartu raudtee R1	697	59.27207	25.64919
+Tallinna-Tartu raudtee R4	2777	58.91487	26.27343
+Tapa-Tartu 317,6-322,9 km	3733	59.23424	26.01572
+Tapa-Tartu 324,8-325,2 km	118	59.19451	26.05569
+Tapa-Tartu 325,2-328,5 km	4110	59.18108	26.07573
+Tapa-Tartu 330,8-334,1 km	2171	59.14736	26.13392
+Tapa-Tartu 334,1-338,0 km	2009	59.10910	26.15797
+Tapa-Tartu 340,4-346,4 km	338	59.05659	26.21221
+Tapa-Tartu 346,4-350,0 km	2307	59.01468	26.23963
+Tapa-Tartu 352,0-359,8 km	417	58.92889	26.25820
+Tapa-Tartu 361,5-367,3 km	2023	58.86738	26.30322
+Tapa-Tartu 367,3-369,2 km	754	58.84238	26.32783
+Tapa-Tartu 371,1-374,3 km	754	58.80852	26.36290
+Tapa-Tartu 374,3-379,2 km	3571	58.77911	26.38596
+Tapa-Tartu 380,8-390,6 km	2395	58.69259	26.45434
+Tapa-Tartu 392,5-395,3 km	480	58.64709	26.53903
+Tapa-Tartu 393,3 km	444	58.65249	26.53162
+Tapa-Tartu 393,4 km	480	58.65171	26.53408
+Tapa-Tartu 395,3-401,8 km	681	58.61775	26.56450
+Tapa-Tartu 401,8-404,5 km	1601	58.57414	26.57941
+Tapa-Tartu 406,5-409,5 km	1799	58.52838	26.60615
+Tapa-Tartu 409,5-415,1 km	3196	58.50954	26.63750
+Tapa-Tartu 417,3-419,9 km	1377	58.45111	26.66113
+Tapa-Tartu 418,6-418,8 km	1377	58.44571	26.66204
+Tapa-Tartu 418,7-419,2 km	1377	58.44339	26.66144
+Tapa-Tartu 418,9-419,2 km	1377	58.44152	26.66080
+Tapa-Tartu 419,25 km	1377	58.44064	26.66079
+Tapa-Tartu 419,33 km	1377	58.44004	26.66048
+Tapa-Tartu 419,4-419,8 km	1377	58.43917	26.65944
+Tapa-Tartu 419,5-419,8 km	1377	58.43772	26.65862
+Tapa-Tartu 419,85 km	1377	58.43565	26.65687
+Tapa-Tartu 419,9-421,6 km	895	58.42648	26.65766
+Tapa-Tartu 421,6-424,7 km	2116	58.40870	26.67090
+Tapa-Tartu 424,7-426,1 km	254	58.38982	26.68571
+Tapa-Tartu 426,1 km	254	58.38397	26.69014
+Tapa-Tartu 426,1-427,1 km	254	58.38058	26.69545
+Tapa-Tartu 427,1 km	254	58.37711	26.70064
+Tapa-Tartu raudtee R1	480	58.63962	26.54778
+Tapa-Tartu raudtee R10	2691	58.62361	26.56234
+Tapa-Tartu raudtee R12	2691	58.62560	26.56205
+Tapa-Tartu raudtee R14	681	58.61544	26.56495
+Tapa-Tartu raudtee R15	681	58.61413	26.56519
+Tapa-Tartu raudtee R16	681	58.61123	26.56538
+Tapa-Tartu raudtee R17	681	58.60672	26.56668
+Tapa-Tartu raudtee R18	2024	58.59898	26.56677
+Tapa-Tartu raudtee R19	2024	58.59854	26.56601
+Tapa-Tartu raudtee R2	480	58.63567	26.55282
+Tapa-Tartu raudtee R20	2024	58.59847	26.56704
+Tapa-Tartu raudtee R21	2024	58.59390	26.56829
+Tapa-Tartu raudtee R22	2024	58.59759	26.56760
+Tapa-Tartu raudtee R23	2024	58.59235	26.56917
+Tapa-Tartu raudtee R24	2024	58.58676	26.56978
+Tapa-Tartu raudtee R25	1799	58.53417	26.60019
+Tapa-Tartu raudtee R26	1799	58.53204	26.60175
+Tapa-Tartu raudtee R27	1799	58.52966	26.60535
+Tapa-Tartu raudtee R28	1799	58.52946	26.60544
+Tapa-Tartu raudtee R3	480	58.63481	26.55416
+Tapa-Tartu raudtee R30	3196	58.50153	26.65055
+Tapa-Tartu raudtee R32	3196	58.50068	26.65082
+Tapa-Tartu raudtee R37	1798	58.49332	26.65432
+Tapa-Tartu raudtee R4	480	58.63408	26.55501
+Tapa-Tartu raudtee R5	480	58.63348	26.55566
+Tapa-Tartu raudtee R6	480	58.63295	26.55619
+Tapa-Tartu raudtee R7	480	58.63228	26.55691
+Tapa-Tartu raudtee R8	2691	58.63083	26.55854
+Tapa-Tartu raudtee R9	2691	58.62633	26.56122
+Tara	1083	58.88692	22.85808
+Tara	1119	58.83797	22.92989
+Tara	1133	58.83647	23.12327
+Tara	1635	58.39602	24.05747
+Tara	1837	58.87177	26.59105
+Tara	242	58.90521	22.78410
+Tara	2562	58.71807	24.34372
+Tara	2709	58.40176	23.99984
+Tara	3266	58.79262	22.63291
+Tara	3276	57.92997	27.09186
+Tara	3553	58.80590	22.68971
+Tara	382	58.13182	23.97045
+Tara	3918	57.91588	27.07780
+Tara	4089	58.26491	24.11917
+Tara	438	58.72363	25.93927
+Tara	439	58.69104	26.07059
+Tara	4487	59.41025	28.03518
+Tara	871	58.84568	23.00862
+Tara põik	1572	58.92194	23.43790
+Tara põik 1	1572	58.92196	23.43826
+Tara põik 2	1572	58.92201	23.43759
+Tara põik 3	1572	58.92166	23.43825
+Tara põik 4	1572	58.92184	23.43744
+Tara põik L1	1572	58.92213	23.43819
+Tara tee	1119	58.83875	22.93449
+Tara tee	1572	58.92238	23.43806
+Tara tee 1	1572	58.92197	23.43929
+Tara tee 10	1572	58.92284	23.43830
+Tara tee 11	1572	58.92196	23.43673
+Tara tee 12	1572	58.92290	23.43789
+Tara tee 14	1572	58.92293	23.43751
+Tara tee 15	1572	58.92163	23.43894
+Tara tee 15a	1572	58.92158	23.43937
+Tara tee 16	1572	58.92281	23.43716
+Tara tee 18	1572	58.92274	23.43680
+Tara tee 1a	1572	58.92194	23.43959
+Tara tee 2	1572	58.92255	23.43980
+Tara tee 20	1572	58.92250	23.43660
+Tara tee 22	1572	58.92219	23.43647
+Tara tee 24	1572	58.92198	23.43623
+Tara tee 26	1572	58.92172	23.43608
+Tara tee 28	1572	58.92146	23.43624
+Tara tee 2a	1572	58.92243	23.43986
+Tara tee 3	1572	58.92198	23.43879
+Tara tee 30	1572	58.92147	23.43660
+Tara tee 32	1572	58.92141	23.43713
+Tara tee 34	1572	58.92136	23.43764
+Tara tee 36	1572	58.92141	23.43801
+Tara tee 38	1572	58.92124	23.43885
+Tara tee 4	1572	58.92253	23.43930
+Tara tee 5	1572	58.92229	23.43771
+Tara tee 5a	1572	58.92252	23.43733
+Tara tee 7	1572	58.92228	23.43718
+Tara tee 8	1572	58.92233	23.43842
+Tara tee 8/1	1572	58.92270	23.43850
+Tara tee 8/2	1572	58.92252	23.43825
+Tara tee 9	1572	58.92204	23.43704
+Tara-Ala	3918	57.90903	27.09645
+Taraja	1538	58.15805	22.19319
+Tarajõe	1712	58.79100	26.75635
+Tarakalda 1	310	59.40918	27.01345
+Tarakalda 2	310	59.40879	27.01490
+Tarakani	2306	58.84840	26.32372
+Tarakani	754	58.84614	26.32130
+Tarakivi	723	59.39253	27.94356
+Tarakmetsa	2027	58.78148	26.87214
+Tarakopli	2437	58.31835	25.32328
+Tarakuse	1171	59.25853	27.44293
+Tarakuse	2383	59.24118	27.44225
+Tarakvere tee	1712	58.79741	26.76141
+Tarakvere viljapuuaed	2027	58.78159	26.78126
+Taralepa	3124	58.82871	24.31943
+Taralõuka	4220	58.69472	24.10950
+Taramaa tee	14	59.39053	24.31591
+Taramaa tee 1	14	59.38995	24.31932
+Taramaa tee 10	14	59.39044	24.31775
+Taramaa tee 11	14	59.39022	24.31685
+Taramaa tee 12	14	59.39050	24.31733
+Taramaa tee 13	14	59.39024	24.31630
+Taramaa tee 14	14	59.39058	24.31687
+Taramaa tee 15	14	59.39020	24.31584
+Taramaa tee 16	14	59.39066	24.31657
+Taramaa tee 17	14	59.39036	24.31533
+Taramaa tee 18	14	59.39071	24.31592
+Taramaa tee 20	14	59.39080	24.31531
+Taramaa tee 22	14	59.39086	24.31468
+Taramaa tee 3	14	59.38996	24.31884
+Taramaa tee 5	14	59.39001	24.31839
+Taramaa tee 6	14	59.39035	24.31861
+Taramaa tee 7	14	59.39012	24.31800
+Taramaa tee 8	14	59.39040	24.31818
+Taramaa tee 9	14	59.39018	24.31752
+Taramäe	2729	58.50140	23.89765
+Taramäe	4371	58.52352	23.86351
+Taranurga	4089	58.26402	24.13953
+Tarapella	1755	59.05783	25.23174
+Tarapita	3899	59.05542	24.45221
+Taraselja-Kalmeri	845	58.58262	24.97622
+Tarasella	845	58.58121	24.97140
+Taraski	2735	58.41841	26.52377
+Taraski	3090	58.01280	25.98049
+Tarasoo tn 1	4	59.48112	24.93833
+Tarasoo tn 10	4	59.48104	24.94037
+Tarasoo tn 10a	4	59.48085	24.94039
+Tarasoo tn 10c	4	59.48077	24.93951
+Tarasoo tn 11	4	59.48107	24.94195
+Tarasoo tn 12	4	59.48108	24.94118
+Tarasoo tn 1a	4	59.48137	24.93940
+Tarasoo tn 1b	4	59.48126	24.93978
+Tarasoo tn 2	4	59.48080	24.93856
+Tarasoo tn 2a	4	59.48077	24.94144
+Tarasoo tn 3	4	59.48137	24.94008
+Tarasoo tn 3a	4	59.48152	24.93979
+Tarasoo tn 4	4	59.48098	24.93906
+Tarasoo tn 5	4	59.48139	24.94060
+Tarasoo tn 5a	4	59.48183	24.94058
+Tarasoo tn 6	4	59.48106	24.93952
+Tarasoo tn 7	4	59.48148	24.94136
+Tarasoo tn 8	4	59.48106	24.93993
+Tarasoo tn 9	4	59.48119	24.94240
+Tarasoo tn 9/1	4	59.48125	24.94198
+Tarasoo tn 9a	4	59.48095	24.94168
+Tarasoo tänav	4	59.48109	24.93881
+Tarassaare	3210	58.56354	25.77578
+Taratuule	2601	59.31906	27.38785
+Taravara	661	59.44307	26.65183
+Tarbe	3166	58.28617	25.89056
+Tarbja alajaam	1938	58.93038	25.60113
+Tarbja biopuhasti 1	1938	58.92827	25.59771
+Tarbja farmi tee	1938	58.92668	25.60175
+Tarbja mänguväljak	1938	58.93140	25.58901
+Tarbja tehisjärv	1938	58.92556	25.57865
+Tardi	1459	58.34257	23.76107
+Tardnahkise	1037	59.07265	25.82619
+Tare	1026	59.05145	25.85327
+Tare	1084	58.58105	24.16070
+Tare	1329	58.15081	26.67285
+Tare	1578	59.29351	26.24737
+Tare	2513	59.04433	22.68371
+Tare	263	58.06697	26.49882
+Tare	2631	57.96309	26.55311
+Tare	2740	59.26159	27.50361
+Tare	2900	58.88551	22.99331
+Tare	3360	58.54886	24.51600
+Tare	3408	59.10906	25.65722
+Tare AÜ	969	59.19514	24.32854
+Tare AÜ 1	969	59.19599	24.32902
+Tare AÜ 10	969	59.19506	24.32883
+Tare AÜ 10a	969	59.19474	24.32805
+Tare AÜ 11	969	59.19479	24.32945
+Tare AÜ 11a	969	59.19464	24.32808
+Tare AÜ 11b	969	59.19501	24.32921
+Tare AÜ 12	969	59.19484	24.32880
+Tare AÜ 12a	969	59.19454	24.32809
+Tare AÜ 13	969	59.19467	24.32929
+Tare AÜ 13a	969	59.19444	24.32809
+Tare AÜ 14	969	59.19464	24.32897
+Tare AÜ 14a	969	59.19434	24.32810
+Tare AÜ 15	969	59.19442	24.32906
+Tare AÜ 15a	969	59.19424	24.32812
+Tare AÜ 16	969	59.19438	24.32871
+Tare AÜ 16a	969	59.19404	24.32779
+Tare AÜ 16b	969	59.19427	24.32874
+Tare AÜ 1a	969	59.19579	24.32794
+Tare AÜ 2	969	59.19592	24.32867
+Tare AÜ 2a	969	59.19571	24.32794
+Tare AÜ 3	969	59.19576	24.32928
+Tare AÜ 3a	969	59.19562	24.32794
+Tare AÜ 3b	969	59.19595	24.32941
+Tare AÜ 4	969	59.19575	24.32887
+Tare AÜ 4a	969	59.19554	24.32795
+Tare AÜ 5	969	59.19554	24.32935
+Tare AÜ 5a	969	59.19545	24.32796
+Tare AÜ 6	969	59.19553	24.32905
+Tare AÜ 6a	969	59.19537	24.32797
+Tare AÜ 7	969	59.19534	24.32897
+Tare AÜ 7a	969	59.19528	24.32798
+Tare AÜ 8	969	59.19530	24.32868
+Tare AÜ 8a	969	59.19508	24.32825
+Tare AÜ 9	969	59.19514	24.32918
+Tare AÜ 9a	969	59.19488	24.32803
+Tare alajaam	809	58.40516	24.65978
+Tare haljasala	822	59.12911	26.25829
+Tare plats 11	802	57.78505	26.12220
+Tare plats 12	802	57.78530	26.12218
+Tare plats 2	802	57.78560	26.12145
+Tare plats 3	802	57.78546	26.12101
+Tare plats 4	802	57.78539	26.12053
+Tare plats 5	802	57.78515	26.12055
+Tare plats 6	802	57.78483	26.12087
+Tare plats 7	802	57.78444	26.12096
+Tare plats 8	802	57.78453	26.12147
+Tare plats 8a	802	57.78460	26.12195
+Tare pumbamaja	389	58.11331	25.55379
+Tare põik	822	59.12774	26.25890
+Tare põik 1	822	59.12800	26.25900
+Tare põik 2	822	59.12723	26.25895
+Tare tee	1417	57.85488	26.37394
+Tare tee	229	58.33710	26.70373
+Tare tee	2544	58.35363	26.43952
+Tare tee	2796	57.79633	26.53713
+Tare tee	656	59.49582	24.84813
+Tare tee	802	57.78510	26.12150
+Tare tee 1	229	58.33711	26.70440
+Tare tee 2	229	58.33685	26.70348
+Tare tee 2/1	656	59.49736	24.84658
+Tare tee 2/2	656	59.49722	24.84664
+Tare tee 2/3	656	59.49709	24.84672
+Tare tee 2/4	656	59.49696	24.84677
+Tare tee 2/5	656	59.49683	24.84691
+Tare tee 2/6	656	59.49665	24.84699
+Tare tee 3	229	58.33736	26.70410
+Tare tee 4	229	58.33739	26.70340
+Tare tee 4	656	59.49629	24.84726
+Tare tn 1	178	59.39687	28.15959
+Tare tn 1	1830	57.84196	26.47395
+Tare tn 1	2	58.37424	25.58223
+Tare tn 1	255	58.34800	24.57451
+Tare tn 1	328	58.11299	25.58053
+Tare tn 1	822	59.12850	26.25861
+Tare tn 10	2	58.37603	25.58378
+Tare tn 10	255	58.34758	24.57595
+Tare tn 10	49	59.42327	24.75287
+Tare tn 10	822	59.12634	26.25754
+Tare tn 11	178	59.39739	28.15783
+Tare tn 11	255	58.34755	24.57350
+Tare tn 11	822	59.12603	26.25804
+Tare tn 11a	822	59.12569	26.25788
+Tare tn 12	255	58.34752	24.57535
+Tare tn 12	822	59.12560	26.25735
+Tare tn 13	178	59.39756	28.15726
+Tare tn 13	255	58.34749	24.57319
+Tare tn 13	822	59.12542	26.25824
+Tare tn 13/1	822	59.12549	26.25825
+Tare tn 13/2	822	59.12533	26.25820
+Tare tn 13a	822	59.12499	26.25761
+Tare tn 14	255	58.34752	24.57504
+Tare tn 14	49	59.42306	24.75089
+Tare tn 14	822	59.12489	26.25713
+Tare tn 15	178	59.39772	28.15699
+Tare tn 15	822	59.12443	26.25763
+Tare tn 16	255	58.34746	24.57478
+Tare tn 16	822	59.12340	26.25612
+Tare tn 17	178	59.39777	28.15656
+Tare tn 17	822	59.12403	26.25787
+Tare tn 17a	822	59.12385	26.25783
+Tare tn 18	255	58.34738	24.57459
+Tare tn 19	178	59.39789	28.15642
+Tare tn 19	822	59.12355	26.25735
+Tare tn 2	1830	57.84201	26.47530
+Tare tn 2	255	58.34832	24.57491
+Tare tn 2	328	58.11338	25.58026
+Tare tn 2	822	59.12867	26.25782
+Tare tn 20	255	58.34721	24.57444
+Tare tn 21	178	59.39806	28.15587
+Tare tn 21	822	59.12303	26.25719
+Tare tn 21a	178	59.39804	28.15566
+Tare tn 22	255	58.34724	24.57416
+Tare tn 23	822	59.12264	26.25711
+Tare tn 24	255	58.34716	24.57392
+Tare tn 26	255	58.34677	24.57383
+Tare tn 28	255	58.34687	24.57367
+Tare tn 3	178	59.39697	28.15924
+Tare tn 3	1830	57.84238	26.47412
+Tare tn 3	255	58.34787	24.57438
+Tare tn 3	328	58.11294	25.57992
+Tare tn 3	49	59.42291	24.75216
+Tare tn 3	822	59.12795	26.25848
+Tare tn 30	255	58.34692	24.57331
+Tare tn 32	255	58.34704	24.57323
+Tare tn 34	255	58.34712	24.57303
+Tare tn 36	255	58.34718	24.57270
+Tare tn 38	255	58.34731	24.57253
+Tare tn 4	1830	57.84217	26.47595
+Tare tn 4	255	58.34815	24.57515
+Tare tn 4	328	58.11336	25.57957
+Tare tn 4	49	59.42343	24.75399
+Tare tn 4	822	59.12836	26.25773
+Tare tn 5	178	59.39714	28.15897
+Tare tn 5	1830	57.84241	26.47511
+Tare tn 5	255	58.34779	24.57416
+Tare tn 5	328	58.11282	25.57925
+Tare tn 5	49	59.42284	24.75168
+Tare tn 5	822	59.12758	26.25835
+Tare tn 6	255	58.34792	24.57554
+Tare tn 6	328	58.11326	25.57893
+Tare tn 6	49	59.42334	24.75364
+Tare tn 6	822	59.12801	26.25762
+Tare tn 7	178	59.39718	28.15853
+Tare tn 7	1830	57.84267	26.47462
+Tare tn 7	255	58.34772	24.57390
+Tare tn 7	328	58.11281	25.57850
+Tare tn 7	49	59.42280	24.75130
+Tare tn 7	822	59.12668	26.25851
+Tare tn 7a	49	59.42240	24.75148
+Tare tn 8	2	58.37569	25.58344
+Tare tn 8	255	58.34772	24.57595
+Tare tn 8	49	59.42335	24.75323
+Tare tn 8	822	59.12766	26.25750
+Tare tn 9	178	59.39728	28.15818
+Tare tn 9	2	58.37555	25.58266
+Tare tn 9	255	58.34763	24.57370
+Tare tn 9	328	58.11297	25.57701
+Tare tn 9	822	59.12637	26.25839
+Tare tänav	178	59.39750	28.15810
+Tare tänav	1830	57.84176	26.47504
+Tare tänav	328	58.11314	25.58003
+Tare tänav 11 juurdelõige	822	59.12582	26.25803
+Tare tänav T1	2	58.37478	25.58272
+Tare tänav T1	255	58.34792	24.57502
+Tare tänav T2	2	58.37570	25.58318
+Tare tänav T2	255	58.34752	24.57436
+Tare tänav T3	255	58.34727	24.57317
+Tare tänava lõik 1	822	59.12789	26.25804
+Tare tänava lõik 2	822	59.12576	26.25755
+Tare tänava lõik 3	822	59.12319	26.25678
+Tare üldmaa 1	969	59.19481	24.32851
+Tare-Juhani	937	57.75984	26.29993
+Tare-Juhani/1	937	57.76009	26.29875
+Tare-Siksali	3963	57.58534	27.23522
+Tare/1	2513	59.04395	22.68287
+Tare/2	2513	59.04390	22.68303
+Tare/3	2513	59.04385	22.68294
+Tareaia tee 1	849	58.38242	24.59934
+Tareaia tee 2	849	58.38271	24.60018
+Tareesise	3259	59.42809	26.71247
+Tarekese	1259	58.70125	26.85102
+Tarekese	1485	59.28242	26.07885
+Tarekese	2209	57.97893	26.89559
+Tarekese	2217	58.98677	27.16844
+Tarekese	265	58.26967	26.30360
+Tarekese	3964	57.85437	27.54046
+Tarekese	497	57.82703	26.98424
+Tarekese tee	660	58.29619	26.94044
+Tarekese tee 1	849	58.38213	24.59766
+Tarekese tee 11	849	58.38297	24.60045
+Tarekese tee 13	849	58.38312	24.60088
+Tarekese tee 15	849	58.38336	24.60156
+Tarekese tee 3	849	58.38232	24.59812
+Tarekese tee 5	849	58.38240	24.59846
+Tarekese tee 7	849	58.38255	24.59892
+Tarekese tee 9	849	58.38280	24.59974
+Tarekese tee L1	660	58.29508	26.93913
+Tarekese tee L1	849	58.38232	24.59719
+Tarekese tee L2	660	58.29362	26.94015
+Tarekese tee L2	849	58.38249	24.59782
+Tarekese tee L3	849	58.38265	24.59837
+Tarekese tee L4	849	58.38281	24.59894
+Tarekese tee L5	849	58.38298	24.59955
+Tarekese tee L6	849	58.38314	24.60014
+Tarekese tee L7	849	58.38330	24.60070
+Tarekese teelõik	660	58.29601	26.93873
+Tarekese tupik	660	58.29653	26.93962
+Tarekese tänav L1	660	58.29522	26.94130
+Tarekese vkt	3983	58.29516	26.93963
+Tarekese vkt	660	58.29516	26.93963
+Tarekese vkt 1	660	58.29320	26.93992
+Tarekese vkt 10	660	58.29569	26.94124
+Tarekese vkt 11	660	58.29537	26.94101
+Tarekese vkt 12	660	58.29512	26.94090
+Tarekese vkt 13	660	58.29500	26.94147
+Tarekese vkt 14	660	58.29453	26.94037
+Tarekese vkt 15	660	58.29442	26.93979
+Tarekese vkt 16	660	58.29425	26.93950
+Tarekese vkt 17	660	58.29406	26.93926
+Tarekese vkt 18	660	58.29377	26.93947
+Tarekese vkt 19	660	58.29354	26.93971
+Tarekese vkt 2	660	58.29340	26.94061
+Tarekese vkt 20	660	58.29484	26.93958
+Tarekese vkt 21	660	58.29468	26.93900
+Tarekese vkt 22	660	58.29465	26.93844
+Tarekese vkt 23	660	58.29523	26.93781
+Tarekese vkt 24	660	58.29535	26.93887
+Tarekese vkt 25	660	58.29525	26.93941
+Tarekese vkt 26	660	58.29557	26.93999
+Tarekese vkt 27	660	58.29576	26.93960
+Tarekese vkt 28	660	58.29614	26.93983
+Tarekese vkt 29	660	58.29608	26.94018
+Tarekese vkt 3	660	58.29361	26.94063
+Tarekese vkt 30	660	58.29593	26.94056
+Tarekese vkt 31	660	58.29562	26.94073
+Tarekese vkt 31/1	660	58.29594	26.94089
+Tarekese vkt 32	660	58.29622	26.94150
+Tarekese vkt 33	660	58.29634	26.94076
+Tarekese vkt 34	660	58.29649	26.94042
+Tarekese vkt 35	660	58.29665	26.94007
+Tarekese vkt 36	660	58.29679	26.93972
+Tarekese vkt 37	660	58.29700	26.93969
+Tarekese vkt 38	660	58.29648	26.93927
+Tarekese vkt 39	660	58.29642	26.93898
+Tarekese vkt 4	660	58.29397	26.94078
+Tarekese vkt 40	660	58.29620	26.93862
+Tarekese vkt 41	660	58.29555	26.94188
+Tarekese vkt 42	660	58.29491	26.94053
+Tarekese vkt 43	660	58.29518	26.94022
+Tarekese vkt 44	660	58.29566	26.93916
+Tarekese vkt 5	660	58.29419	26.94061
+Tarekese vkt 6	660	58.29440	26.94092
+Tarekese vkt 7	660	58.29475	26.94114
+Tarekese vkt 8	660	58.29488	26.94136
+Tarekese vkt 9	660	58.29520	26.94163
+Tareki	3479	58.79411	26.90586
+Tarekuivati	108	58.87496	25.87112
+Tarekuivati	1882	59.18817	24.98842
+Tarekuivati	3871	58.78057	25.47974
+Tarema	3526	59.40884	24.39617
+Taremaa	320	58.06726	25.51866
+Taremaa tee 1	849	58.38222	24.59866
+Taremaa tee 2	849	58.38211	24.59820
+Taremetsa	1145	58.04416	25.84775
+Taremetsa	1368	59.22890	24.28884
+Taremetsa	2908	58.46836	24.31841
+Taremetsa	3197	57.94307	26.01283
+Taremetsa	320	58.06743	25.51905
+Taremetsa	4074	58.58756	27.18140
+Taremetsa	4685	57.91940	26.74754
+Taremetsa	772	58.18092	26.14787
+Taremetsa põld	772	58.18084	26.15319
+Taremetsa/1	4074	58.58865	27.18835
+Taremurru	2087	58.36659	25.91588
+Taremäe	1006	59.35067	25.13365
+Taremäe	1069	59.28433	26.32668
+Taremäe	2973	59.38053	26.13023
+Taremäe	4352	57.60894	27.29718
+Tarendo	2575	57.86233	26.83514
+Tarendo/1	2575	57.86340	26.83536
+Tarepere tee 1	849	58.38289	24.60104
+Tarepere tee 2	849	58.38278	24.60067
+Tarepuu	742	59.41018	27.15956
+Tarepõllu	1063	59.22361	24.13050
+Tarepõllu	272	58.39899	26.56956
+Tarepõllu	2796	57.79578	26.53765
+Tarepõllu	3197	57.94164	26.01544
+Tarepõllu	3408	59.10739	25.65756
+Tarepõllu	527	58.28379	26.50726
+Taresaare	2002	58.54911	25.98637
+Taresaare	303	58.00294	27.25055
+Taresaare	3288	58.51614	25.94084
+Taresaare	478	58.56649	26.08532
+Taresauna	3408	59.10906	25.65674
+Tareserva	674	58.00706	26.09303
+Taresiilu	2796	57.79636	26.53660
+Taressaare	1268	58.44491	26.11808
+Tareste	2513	59.01740	22.68109
+Tareste maastikukaitseala 1	2513	59.02818	22.69660
+Tareste maastikukaitseala 2	920	59.00354	22.73158
+Tareste maastikukaitseala 3	2513	59.02553	22.69174
+Taretaguse	3004	58.41456	26.57856
+Taretaguse	3259	59.43433	26.71763
+Taretaguse	3272	58.31805	26.31804
+Tareti	722	59.43222	28.07486
+Taretoa	2618	59.33683	26.64301
+Tarevälja	1805	59.37227	28.08660
+Tarevälja	2862	59.46904	26.82120
+Tarevälja	4207	58.26618	22.69022
+Tarfaneli	2062	58.36429	27.08005
+Targa	2426	59.22627	24.45037
+Targa	2812	58.06358	22.18490
+Targa tee	1384	59.36367	27.89104
+Targa tee	1484	58.61448	23.25282
+Targa-Jüri	3072	58.61794	23.25333
+Targa-Peetri	3072	58.61594	23.25721
+Targa-Peetri	911	58.61753	23.24581
+Targa-Tähvena	3072	58.61563	23.25507
+Targama	2105	59.19806	23.65581
+Targamaa	1482	59.22403	24.02703
+Targametsa	251	58.10348	26.26432
+Targametsa	3126	59.22675	24.45534
+Targanurme	251	58.10708	26.26101
+Targapää	251	58.10731	26.25840
+Targapõllu	251	58.11048	26.25433
+Targema	1484	58.60477	23.23011
+Tari	3502	57.88489	27.79581
+Tari	363	58.07257	26.87674
+Tari	498	58.10071	24.93006
+Tari-Endriku	1430	57.84245	26.24167
+Tari-Endrikumetsa	1430	57.83717	26.23972
+Tari-Endrikupõllu	1430	57.83889	26.24244
+Tari-Peetri	1430	57.83902	26.23405
+Tari-Peetriniidu	1430	57.83758	26.23688
+Tari-Peetripõllu	1430	57.83890	26.23821
+Tarikase	1600	59.02896	26.63910
+Tarikase	2760	59.05046	26.63175
+Tarikase	3736	59.04354	26.61366
+Tariku	3107	58.01915	26.22964
+Tariku	3606	59.27641	27.04885
+Tariku haljak	799	59.30901	24.65730
+Tariku tn 1	799	59.30628	24.65326
+Tariku tn 10	799	59.30678	24.65498
+Tariku tn 11	799	59.30728	24.65390
+Tariku tn 12	799	59.30707	24.65483
+Tariku tn 14	799	59.30726	24.65501
+Tariku tn 16	799	59.30743	24.65518
+Tariku tn 17	799	59.30744	24.65417
+Tariku tn 18	799	59.30762	24.65571
+Tariku tn 19	799	59.30855	24.65478
+Tariku tn 1a	799	59.30655	24.65312
+Tariku tn 2	799	59.30603	24.65398
+Tariku tn 20	799	59.30798	24.65554
+Tariku tn 21	799	59.30844	24.65385
+Tariku tn 22	799	59.30819	24.65541
+Tariku tn 23	799	59.30934	24.65390
+Tariku tn 24	799	59.30852	24.65545
+Tariku tn 25	799	59.30904	24.65458
+Tariku tn 26	799	59.30879	24.65533
+Tariku tn 27	799	59.30904	24.65505
+Tariku tn 28	799	59.30910	24.65604
+Tariku tn 29	799	59.30940	24.65478
+Tariku tn 3	799	59.30671	24.65331
+Tariku tn 30	799	59.30950	24.65557
+Tariku tn 4	799	59.30629	24.65432
+Tariku tn 5	799	59.30676	24.65359
+Tariku tn 7	799	59.30692	24.65372
+Tariku tn 8	799	59.30650	24.65501
+Tariku tn 9	799	59.30708	24.65385
+Tariku tänav	799	59.30695	24.65445
+Tariku tänav L1	799	59.30642	24.65361
+Tariku tänav L2	799	59.30809	24.65522
+Tariku tänav L3	799	59.30807	24.65500
+Tarikõnnu	1843	58.72264	24.89792
+Tarikõnnu mets	1843	58.73622	24.90629
+Tarimetsa	363	58.07620	26.86679
+Tarimi	3125	58.76983	25.41745
+Tarina	2046	58.49340	25.63045
+Tarina	4318	58.48540	25.67820
+Tarindi tee	476	59.42990	24.39880
+Tarindi tee 10	476	59.43018	24.40059
+Tarindi tee 11	476	59.42984	24.40020
+Tarindi tee 12	476	59.43038	24.40018
+Tarindi tee 13	476	59.42997	24.39977
+Tarindi tee 14	476	59.43051	24.39974
+Tarindi tee 15	476	59.43010	24.39929
+Tarindi tee 16	476	59.43035	24.39883
+Tarindi tee 17	476	59.42971	24.39912
+Tarindi tee 18	476	59.43010	24.39843
+Tarindi tee 19	476	59.42951	24.39999
+Tarindi tee 2	476	59.42975	24.40245
+Tarindi tee 20	476	59.42980	24.39851
+Tarindi tee 22	476	59.42955	24.39839
+Tarindi tee 3	476	59.42929	24.40203
+Tarindi tee 4	476	59.42982	24.40189
+Tarindi tee 5	476	59.42952	24.40165
+Tarindi tee 6	476	59.42982	24.40156
+Tarindi tee 7	476	59.42966	24.40118
+Tarindi tee 8	476	59.43005	24.40099
+Tarindi tee 9	476	59.42972	24.40065
+Taripõllu	363	58.07471	26.86759
+Tarisemäe	4003	57.88703	27.10169
+Tarissaare	3564	57.89402	27.33340
+Taritu	3866	58.20876	22.09064
+Taritu-Tooma	3866	58.20852	22.08996
+Tarivo	3081	59.10370	24.80352
+Tarja	1341	59.23685	24.49581
+Tarja	1908	58.44895	21.92208
+Tarja	2910	58.32942	25.53096
+Tarja	4496	58.72243	24.05040
+Tarja	679	59.41430	25.09411
+Tarja tn 2/1	50	59.45475	24.83476
+Tarja tn 2/2	50	59.45475	24.83494
+Tarja tn 2/3	50	59.45474	24.83509
+Tarja tn 2/4	50	59.45477	24.83523
+Tarja tn 2a	50	59.45475	24.83456
+Tarja tn 4	50	59.45473	24.83565
+Tarja tn 6	50	59.45470	24.83621
+Tarja tn 8	50	59.45466	24.83682
+Tarja tänav	50	59.45488	24.83593
+Tarja-Hansu	2910	58.32562	25.54241
+Tarja-Tamme	2910	58.32982	25.53735
+Tarjahansu tee	2910	58.32801	25.54520
+Tarkna	1367	58.89628	25.75387
+Tarko	651	57.89979	26.95209
+Tarkomäe	2857	59.16716	27.56512
+Tarkpea	1462	58.35577	24.28362
+Tarkuse	3982	58.17973	25.53231
+Tarkuse puiestee	809	58.40424	24.65503
+Tarkuse tee T1	3982	58.18934	25.52178
+Tarkuse tee T10	3982	58.17702	25.53712
+Tarkuse tee T4	3982	58.18274	25.53002
+Tarlapi	1447	58.61081	24.91930
+Tarma	2486	59.00046	25.93371
+Tarme	2463	59.42087	26.52131
+Tarmeku	1025	59.36411	24.85583
+Tarmeli tn 1	554	59.20563	24.72993
+Tarmeli tn 10	554	59.20627	24.73082
+Tarmeli tn 12	554	59.20649	24.73105
+Tarmeli tn 14	554	59.20672	24.73091
+Tarmeli tn 16	554	59.20702	24.73110
+Tarmeli tn 18	554	59.20717	24.73102
+Tarmeli tn 2	554	59.20502	24.73075
+Tarmeli tn 20	554	59.20739	24.73107
+Tarmeli tn 22	554	59.20778	24.73090
+Tarmeli tn 3	554	59.20630	24.73007
+Tarmeli tn 4	554	59.20556	24.73043
+Tarmeli tn 5	554	59.20700	24.73025
+Tarmeli tn 6	554	59.20583	24.73072
+Tarmeli tn 8	554	59.20612	24.73062
+Tarmeli tn 9	554	59.20772	24.73043
+Tarmeli tn 9/1	554	59.20767	24.73023
+Tarmeli tänav	554	59.20544	24.72975
+Tarmi puutöökeskus	1976	58.20774	26.39171
+Tarmiku	3274	58.05682	27.31576
+Tarmo	1094	58.91423	22.90367
+Tarmo	1125	59.17471	26.61820
+Tarmo	1126	59.06912	26.44847
+Tarmo	1133	58.82379	23.07300
+Tarmo	1142	58.24480	24.54008
+Tarmo	1447	58.60943	24.90731
+Tarmo	1470	57.89403	26.98498
+Tarmo	1478	58.49491	24.33682
+Tarmo	1494	59.26977	26.99591
+Tarmo	1598	59.20716	23.61966
+Tarmo	1693	57.90863	26.77449
+Tarmo	1742	58.52688	23.67758
+Tarmo	1767	58.84325	24.50085
+Tarmo	1822	57.85235	27.57606
+Tarmo	1859	58.73750	26.62601
+Tarmo	1929	58.44072	22.50694
+Tarmo	204	58.25748	24.51427
+Tarmo	2064	58.88155	22.79576
+Tarmo	2304	58.91778	24.43688
+Tarmo	2328	59.13305	25.48280
+Tarmo	2347	58.96806	22.82178
+Tarmo	2603	57.83753	27.56620
+Tarmo	274	58.37333	24.63920
+Tarmo	279	58.44420	24.33445
+Tarmo	2796	57.81341	26.51595
+Tarmo	2880	59.34866	24.68385
+Tarmo	3081	59.10423	24.80343
+Tarmo	3632	58.15690	25.81031
+Tarmo	3767	58.45042	25.58418
+Tarmo	4025	58.94606	22.31401
+Tarmo	4190	58.69760	26.59974
+Tarmo	506	59.55535	26.29712
+Tarmo	641	58.49125	23.10480
+Tarmo	651	57.90617	26.96562
+Tarmo	653	58.27428	22.57597
+Tarmo	671	58.87185	23.50021
+Tarmo	712	58.53188	26.63842
+Tarmo	739	59.16018	24.44942
+Tarmo	834	58.32585	27.28699
+Tarmo	840	58.52045	24.71002
+Tarmo	970	58.58569	22.61054
+Tarmo-Triinu	2363	58.88184	24.06150
+Tarmojüri	3507	59.23169	25.89340
+Tarmola	2698	58.52715	26.71412
+Tarmomäe	3518	58.61756	27.14555
+Tarmopõllu	3442	57.92994	26.98757
+Tarmu	2155	59.18317	25.85776
+Tarmu	3178	58.18296	26.18533
+Tarna	1087	59.03360	23.72427
+Tarna	1137	58.83894	23.96899
+Tarna	1162	58.22390	27.46211
+Tarna	1192	58.40794	26.06065
+Tarna	1261	58.59773	25.95372
+Tarna	1358	59.05199	24.39951
+Tarna	137	58.22711	22.26613
+Tarna	1406	57.61221	27.32290
+Tarna	1501	57.78785	26.30660
+Tarna	156	58.85977	25.71448
+Tarna	1562	58.56199	22.39924
+Tarna	1837	58.85547	26.54109
+Tarna	191	58.94935	24.06239
+Tarna	2008	59.03910	23.16778
+Tarna	201	59.50483	26.45210
+Tarna	2038	58.00695	27.03503
+Tarna	2070	59.28941	24.48604
+Tarna	2097	58.85638	24.83796
+Tarna	2164	58.33196	22.70364
+Tarna	2183	58.23907	26.75206
+Tarna	2192	58.14191	26.54984
+Tarna	220	59.02745	23.99871
+Tarna	2287	58.29901	27.02550
+Tarna	229	58.31600	26.68434
+Tarna	2331	58.40745	23.01608
+Tarna	2364	58.72841	22.55011
+Tarna	2404	57.93195	26.03794
+Tarna	2410	58.50632	22.79607
+Tarna	242	58.91497	22.78774
+Tarna	2424	59.12963	25.83487
+Tarna	2435	58.25672	25.77684
+Tarna	2449	59.18232	25.64450
+Tarna	2450	58.05676	27.20075
+Tarna	2456	57.70296	26.33988
+Tarna	2492	58.38805	22.35390
+Tarna	2511	59.06951	23.57507
+Tarna	2615	58.20522	22.25877
+Tarna	2718	59.40301	26.21652
+Tarna	2894	58.37010	22.74570
+Tarna	3055	58.36410	25.85577
+Tarna	3066	58.05912	27.19649
+Tarna	3107	58.00500	26.20451
+Tarna	3249	58.89970	23.63046
+Tarna	3270	58.87637	22.99396
+Tarna	3398	58.62340	23.14090
+Tarna	3407	58.42457	22.14318
+Tarna	3472	59.43508	25.93636
+Tarna	3487	59.29291	25.78861
+Tarna	3568	58.48551	25.68487
+Tarna	3657	57.63707	27.36354
+Tarna	3725	58.45224	23.07269
+Tarna	3747	58.82466	22.76777
+Tarna	3878	59.33438	24.99170
+Tarna	427	58.33450	26.31877
+Tarna	4369	58.39034	27.35118
+Tarna	4398	58.16188	27.23404
+Tarna	4487	59.40889	28.04049
+Tarna	461	58.54788	22.52432
+Tarna	558	58.12232	27.52317
+Tarna	564	59.16081	25.74536
+Tarna	61	59.41600	25.46043
+Tarna	617	58.36798	25.64413
+Tarna	739	59.16210	24.45982
+Tarna	75	58.33323	22.26872
+Tarna	775	59.01821	24.08416
+Tarna	864	58.88644	23.64339
+Tarna	880	59.36576	27.16444
+Tarna	89	58.82923	25.74918
+Tarna	921	58.93901	22.85555
+Tarna park 1	198	59.33669	27.28814
+Tarna tee	2543	59.43519	24.47631
+Tarna tee 1	2543	59.43488	24.47660
+Tarna tee 1a	2543	59.43446	24.47653
+Tarna tee 1b	2543	59.43445	24.47579
+Tarna tee 1c	2543	59.43493	24.47574
+Tarna tee 2	2543	59.43571	24.47650
+Tarna tee 3	2543	59.43453	24.47525
+Tarna tee 5	2543	59.43456	24.47440
+Tarna tee 6	2543	59.43536	24.47531
+Tarna tee L1	2543	59.43507	24.47615
+Tarna tee L2	2543	59.43497	24.47515
+Tarna tn 1	198	59.33756	27.28795
+Tarna tn 1	40	59.42796	24.68243
+Tarna tn 10	198	59.33525	27.28908
+Tarna tn 2	198	59.33729	27.28731
+Tarna tn 2	40	59.42779	24.68164
+Tarna tn 3	198	59.33721	27.28842
+Tarna tn 3	40	59.42772	24.68255
+Tarna tn 4	198	59.33696	27.28645
+Tarna tn 4	40	59.42748	24.68182
+Tarna tn 5	198	59.33594	27.28982
+Tarna tn 6	198	59.33680	27.28710
+Tarna tn 7	198	59.33563	27.29019
+Tarna tn 7a	198	59.33560	27.29054
+Tarna tn 8	198	59.33546	27.28851
+Tarna tn 9	198	59.33540	27.28967
+Tarna tänav 2 juurdelõige	198	59.33714	27.28745
+Tarna tänav L1	198	59.33660	27.28761
+Tarna tänav L2	198	59.33538	27.28924
+Tarnakase	1845	59.26577	25.40369
+Tarnalombi	1074	58.24349	26.30082
+Tarnalombi	3271	58.22015	26.28844
+Tarnalombi	348	58.12608	26.73084
+Tarnalombi/1	348	58.12571	26.73144
+Tarnametsa	2404	57.92476	26.02853
+Tarnamäe	3657	57.63528	27.36166
+Tarnamätta	210	58.14477	24.94053
+Tarnaniidu	4106	57.84222	27.22409
+Tarnapõllu	1074	58.24153	26.30069
+Tarnapõllu	156	58.86033	25.71580
+Tarnapõllu	480	58.65125	26.55255
+Tarnasoo	1791	58.37248	25.63309
+Tarnaste	3406	58.43213	22.84009
+Tarnheina	2818	58.65911	23.76794
+Tarni	1137	58.83266	23.97339
+Taro	1230	58.34621	26.61375
+Taro	2404	57.88603	26.03259
+Tarokuuse	4632	57.74349	27.02427
+Taropedaja	3224	57.70791	26.45029
+Tarovälja	1375	58.44254	26.89614
+Tarrase	904	57.91268	26.73883
+Tarre	1876	58.16446	25.59045
+Tarri	1876	58.16145	25.59027
+Tarriksi	1086	58.31228	24.60647
+Tarro	1876	58.17432	25.59310
+Tarro	2012	58.17118	25.55019
+Tarro	2914	58.27390	25.36196
+Tarro	3010	57.80854	27.43387
+Tarro	3079	57.83223	27.44502
+Tarro	3369	58.24803	25.38980
+Tarro talu	2914	58.24290	25.38693
+Tarsani	1328	58.01236	24.44836
+Tarsani	2676	59.07304	24.14977
+Tarsi	1439	58.63480	24.55041
+Tarsi	293	58.93385	24.96267
+Tarsi	3720	57.60908	26.45269
+Tarsi	494	59.43242	26.97163
+Tarsi	506	59.55207	26.32797
+Tarsi/1	293	58.93431	24.96271
+Tarsikatku	1534	59.46874	25.57760
+Tarsilla	1501	57.79289	26.33955
+Tarsilla	3083	57.78354	26.34517
+Tarsipõllu	1439	58.63359	24.54987
+Tart-Hansu	1186	58.38920	25.52644
+Tart-Hansu	3562	58.38471	25.49775
+Tartase	1657	59.19196	24.82550
+Tartla	1939	58.78404	23.54941
+Tartmetsa	3562	58.38466	25.49617
+Tarto	4168	58.65682	26.67749
+Tartometsa	1508	58.11323	25.65942
+Tartopõllu	1508	58.10925	25.65165
+Tartsi	1129	59.28584	26.53240
+Tartso	4227	58.45794	22.18092
+Tartu	1137	58.85935	23.95899
+Tartu	1995	58.24218	27.22577
+Tartu	2687	58.13822	25.47035
+Tartu	3150	59.31843	26.52559
+Tartu	3453	58.90012	24.87779
+Tartu	4093	58.99024	25.83999
+Tartu	4461	59.49375	26.12061
+Tartu - Viljandi - Kilingi-Nõmme kergtee L1	1116	58.36489	26.67009
+Tartu alajaam	464	58.65079	25.98734
+Tartu gaasijaotusjaam	1201	58.38020	26.78448
+Tartu haljasala	639	58.62779	25.56398
+Tartu kraanisõlm	1201	58.37484	26.81095
+Tartu kõnnitee L1	462	58.84755	26.94633
+Tartu kõnnitee L2	462	58.84853	26.93970
+Tartu kõnnitee L3	462	58.84790	26.93332
+Tartu kõnnitee L4	462	58.84816	26.93037
+Tartu kõnnitee L5	462	58.84739	26.94629
+Tartu kõnnitee L6	462	58.84786	26.93440
+Tartu kõnnitee L7	462	58.84838	26.92937
+Tartu maakond, Elva linn, Tartu-Valga 449,8-451,8 km	379	58.23685	26.44623
+Tartu maantee	1725	58.59931	27.13309
+Tartu maantee	233	58.31618	26.72110
+Tartu maantee	379	58.24310	26.42959
+Tartu maantee	464	58.65168	25.98593
+Tartu maantee 2 juurdelõige	729	58.93810	27.04233
+Tartu maantee 43a juurdelõige	1091	59.33387	27.40355
+Tartu maantee 4a juurdelõige	693	58.82147	26.94110
+Tartu maantee J1	1412	58.10267	27.44961
+Tartu maantee J1	229	58.33343	26.71827
+Tartu maantee J1	879	59.35094	27.40959
+Tartu maantee J2	229	58.33243	26.71906
+Tartu maantee J3	233	58.32043	26.72009
+Tartu maantee J4	233	58.32875	26.71861
+Tartu maantee J5	233	58.32173	26.72043
+Tartu maantee J5	879	59.34787	27.40753
+Tartu maantee J6	233	58.31848	26.72171
+Tartu maantee J6	879	59.35347	27.41230
+Tartu maantee J7	233	58.32311	26.72004
+Tartu maantee J7	879	59.34839	27.40662
+Tartu maantee J8	233	58.32281	26.71853
+Tartu maantee J8	879	59.35101	27.40919
+Tartu maantee L1	463	58.73902	26.37359
+Tartu maantee L1	464	58.65371	25.98030
+Tartu maantee L1	879	59.34756	27.40631
+Tartu maantee L1	932	58.57582	26.28911
+Tartu maantee L2	2128	59.34495	27.40449
+Tartu maantee L2	464	58.64991	25.99200
+Tartu maantee L2	932	58.57546	26.28875
+Tartu maantee L3	2128	59.34048	27.40266
+Tartu maantee L3	879	59.35442	27.41149
+Tartu maantee L3	932	58.57516	26.28845
+Tartu maantee L4	879	59.35178	27.40917
+Tartu maantee L4	932	58.57457	26.28776
+Tartu maantee L5	879	59.34907	27.40766
+Tartu maantee L6	926	58.15258	26.27041
+Tartu maantee L7	926	58.15342	26.27602
+Tartu maantee T1	379	58.24147	26.42037
+Tartu maantee T1	49	59.42271	24.78718
+Tartu maantee T10	49	59.43427	24.76103
+Tartu maantee T11	49	59.43209	24.76608
+Tartu maantee T12	49	59.42978	24.77302
+Tartu maantee T13	49	59.42611	24.78073
+Tartu maantee T2	379	58.23808	26.41378
+Tartu maantee T2	49	59.41927	24.79246
+Tartu maantee T2	879	59.35534	27.41361
+Tartu maantee T23	49	59.42960	24.77289
+Tartu maantee T24	49	59.43008	24.77164
+Tartu maantee T25	49	59.42804	24.77781
+Tartu maantee T26	49	59.42938	24.77346
+Tartu maantee T3	379	58.23369	26.40970
+Tartu maantee T3	49	59.41472	24.79832
+Tartu maantee T30	49	59.42932	24.77379
+Tartu maantee T31	49	59.42926	24.77369
+Tartu maantee T4	379	58.23178	26.40790
+Tartu maantee T4	49	59.41016	24.80372
+Tartu maantee T5	379	58.22630	26.40723
+Tartu maantee T5	49	59.40509	24.80993
+Tartu maantee T6	379	58.22339	26.40718
+Tartu maantee T6	49	59.41723	24.79469
+Tartu maantee T7	379	58.22460	26.40808
+Tartu maantee T8	379	58.23211	26.40948
+Tartu maantee lõik 1	1839	58.73782	26.37340
+Tartu maantee lõik 2	1839	58.73702	26.37413
+Tartu maantee lõik 3	1839	58.73615	26.37497
+Tartu maantee lõik 4	1839	58.73532	26.37582
+Tartu maantee lõik 5	1839	58.73457	26.37669
+Tartu maantee lõik 6	1839	58.73376	26.37769
+Tartu maantee raudteeviadukt	49	59.42335	24.78685
+Tartu mnt 1	1303	58.97956	26.83062
+Tartu mnt 1	1412	58.10245	27.45209
+Tartu mnt 1	1815	59.28805	26.41002
+Tartu mnt 1	2031	58.82027	26.74160
+Tartu mnt 1	223	58.14322	26.24942
+Tartu mnt 1	2274	58.33253	26.97751
+Tartu mnt 1	233	58.31788	26.72177
+Tartu mnt 1	263	58.05937	26.49695
+Tartu mnt 1	267	58.05814	26.22731
+Tartu mnt 1	2692	57.95810	27.63152
+Tartu mnt 1	3344	58.43043	26.48599
+Tartu mnt 1	336	58.10495	25.54773
+Tartu mnt 1	379	58.22214	26.40757
+Tartu mnt 1	401	59.10906	27.30531
+Tartu mnt 1	463	58.73869	26.37334
+Tartu mnt 1	464	58.65184	25.98452
+Tartu mnt 1	49	59.43501	24.75869
+Tartu mnt 1	566	58.05917	27.04659
+Tartu mnt 1	867	59.15621	26.58706
+Tartu mnt 1	932	58.57475	26.28964
+Tartu mnt 1/1	1412	58.10254	27.45295
+Tartu mnt 1/2	1412	58.10193	27.45280
+Tartu mnt 10	1412	58.10292	27.45095
+Tartu mnt 10	1815	59.28357	26.41240
+Tartu mnt 10	2031	58.81831	26.74074
+Tartu mnt 10	223	58.14512	26.25083
+Tartu mnt 10	233	58.31863	26.71975
+Tartu mnt 10	3344	58.42993	26.48308
+Tartu mnt 10	336	58.10368	25.55072
+Tartu mnt 10	379	58.22369	26.40642
+Tartu mnt 10	401	59.10841	27.30329
+Tartu mnt 10	464	58.65360	25.98152
+Tartu mnt 10	49	59.43423	24.76033
+Tartu mnt 10	566	58.06738	27.04939
+Tartu mnt 10	693	58.81998	26.94143
+Tartu mnt 10	729	58.94337	27.05103
+Tartu mnt 10	825	59.16607	25.17605
+Tartu mnt 10	867	59.16002	26.58768
+Tartu mnt 10	918	58.20392	27.07672
+Tartu mnt 10	932	58.57337	26.28528
+Tartu mnt 101	48	59.41638	24.80119
+Tartu mnt 101/1	48	59.41430	24.79969
+Tartu mnt 102	49	59.40701	24.80725
+Tartu mnt 103	48	59.41357	24.83149
+Tartu mnt 104	49	59.40653	24.80710
+Tartu mnt 106	49	59.40629	24.80760
+Tartu mnt 107	48	59.41156	24.83851
+Tartu mnt 108	49	59.40615	24.80802
+Tartu mnt 10a	1412	58.10322	27.45060
+Tartu mnt 10a	1815	59.28335	26.41278
+Tartu mnt 10a	223	58.14522	26.25152
+Tartu mnt 10a	401	59.10851	27.30257
+Tartu mnt 10a	49	59.43429	24.75994
+Tartu mnt 10a	825	59.16641	25.17627
+Tartu mnt 10a	932	58.57379	26.28664
+Tartu mnt 10c	918	58.20657	27.07696
+Tartu mnt 11	1412	58.10062	27.44730
+Tartu mnt 11	1725	58.60110	27.13670
+Tartu mnt 11	1815	59.28383	26.41486
+Tartu mnt 11	2031	58.81583	26.74637
+Tartu mnt 11	223	58.14540	26.25332
+Tartu mnt 11	233	58.32492	26.72182
+Tartu mnt 11	336	58.10459	25.55037
+Tartu mnt 11	379	58.22517	26.40842
+Tartu mnt 11	401	59.10480	27.30812
+Tartu mnt 11	464	58.64760	25.99185
+Tartu mnt 11	566	58.07173	27.04643
+Tartu mnt 11	729	58.95351	27.06367
+Tartu mnt 11	867	59.16510	26.58576
+Tartu mnt 11	879	59.35375	27.41258
+Tartu mnt 11	918	58.20255	27.07357
+Tartu mnt 11	932	58.57144	26.28783
+Tartu mnt 11/1	223	58.14496	26.25393
+Tartu mnt 110	49	59.40593	24.80827
+Tartu mnt 110a	54	59.40571	24.80775
+Tartu mnt 110b	49	59.40573	24.80824
+Tartu mnt 112	49	59.40553	24.80833
+Tartu mnt 113	49	59.41144	24.80320
+Tartu mnt 114	49	59.40538	24.80868
+Tartu mnt 116	49	59.40526	24.80870
+Tartu mnt 118	49	59.40514	24.80923
+Tartu mnt 118a	54	59.40516	24.80843
+Tartu mnt 119	49	59.40867	24.80643
+Tartu mnt 11a	1412	58.10027	27.44581
+Tartu mnt 11a	223	58.14550	26.25398
+Tartu mnt 11a	379	58.22596	26.40859
+Tartu mnt 11a	867	59.16490	26.58600
+Tartu mnt 11a	879	59.35416	27.41384
+Tartu mnt 11b	1412	58.10051	27.44664
+Tartu mnt 11b	867	59.16520	26.58533
+Tartu mnt 11b	879	59.35347	27.41379
+Tartu mnt 11c	867	59.16550	26.58550
+Tartu mnt 11d	867	59.16534	26.58526
+Tartu mnt 11e	867	59.16543	26.58532
+Tartu mnt 11h	879	59.35409	27.41447
+Tartu mnt 12	1412	58.10284	27.45028
+Tartu mnt 12	1725	58.60577	27.13861
+Tartu mnt 12	1815	59.28323	26.41332
+Tartu mnt 12	2031	58.81794	26.74086
+Tartu mnt 12	223	58.14528	26.25210
+Tartu mnt 12	233	58.31899	26.72053
+Tartu mnt 12	3344	58.42990	26.48382
+Tartu mnt 12	336	58.10321	25.55169
+Tartu mnt 12	379	58.22568	26.40581
+Tartu mnt 12	401	59.10823	27.30287
+Tartu mnt 12	464	58.65332	25.98231
+Tartu mnt 12	566	58.07050	27.04826
+Tartu mnt 12	693	58.81947	26.94181
+Tartu mnt 12	729	58.94454	27.05313
+Tartu mnt 12	867	59.16061	26.58783
+Tartu mnt 12	918	58.20634	27.07535
+Tartu mnt 12	932	58.57337	26.28619
+Tartu mnt 12/1	336	58.10316	25.55180
+Tartu mnt 120	49	59.40476	24.80934
+Tartu mnt 121	49	59.40790	24.80776
+Tartu mnt 123	49	59.40744	24.80787
+Tartu mnt 125	49	59.40718	24.80817
+Tartu mnt 127	49	59.40705	24.80835
+Tartu mnt 129	49	59.40674	24.80853
+Tartu mnt 12a	1815	59.28290	26.41511
+Tartu mnt 12a	401	59.10824	27.30274
+Tartu mnt 12a	693	58.81919	26.94208
+Tartu mnt 12b	693	58.81895	26.94299
+Tartu mnt 13	1412	58.09986	27.44511
+Tartu mnt 13	1725	58.60144	27.13675
+Tartu mnt 13	1815	59.28274	26.41746
+Tartu mnt 13	2031	58.81510	26.74468
+Tartu mnt 13	223	58.14602	26.25420
+Tartu mnt 13	233	58.32486	26.72282
+Tartu mnt 13	336	58.10433	25.55105
+Tartu mnt 13	379	58.22766	26.40770
+Tartu mnt 13	401	59.10435	27.30860
+Tartu mnt 13	464	58.64693	25.99115
+Tartu mnt 13	49	59.43447	24.76130
+Tartu mnt 13	566	58.07245	27.04436
+Tartu mnt 13	729	58.95369	27.06443
+Tartu mnt 13	867	59.16611	26.58513
+Tartu mnt 13	918	58.20310	27.07323
+Tartu mnt 13/1	1815	59.28280	26.41765
+Tartu mnt 13/1	379	58.22756	26.40762
+Tartu mnt 13/2	1815	59.28290	26.41784
+Tartu mnt 13/3	1815	59.28295	26.41778
+Tartu mnt 131	49	59.40666	24.80919
+Tartu mnt 133	49	59.40601	24.80948
+Tartu mnt 135	49	59.40578	24.81003
+Tartu mnt 137	49	59.40552	24.81032
+Tartu mnt 13a	1412	58.09984	27.44620
+Tartu mnt 13a	233	58.32463	26.72303
+Tartu mnt 13a	918	58.20368	27.07401
+Tartu mnt 13e	49	59.43477	24.76093
+Tartu mnt 14	1412	58.10267	27.44992
+Tartu mnt 14	1725	58.60593	27.13825
+Tartu mnt 14	2031	58.81502	26.74176
+Tartu mnt 14	223	58.14543	26.25246
+Tartu mnt 14	233	58.31914	26.72002
+Tartu mnt 14	3344	58.42928	26.48459
+Tartu mnt 14	336	58.10320	25.55274
+Tartu mnt 14	379	58.22723	26.40421
+Tartu mnt 14	401	59.10311	27.30870
+Tartu mnt 14	464	58.65368	25.98233
+Tartu mnt 14	49	59.43392	24.76135
+Tartu mnt 14	566	58.08127	27.03730
+Tartu mnt 14	693	58.81894	26.94195
+Tartu mnt 14	867	59.16092	26.58737
+Tartu mnt 14	879	59.35356	27.40888
+Tartu mnt 14	918	58.20747	27.07859
+Tartu mnt 141	49	59.40492	24.81093
+Tartu mnt 143	49	59.40455	24.81121
+Tartu mnt 145	49	59.40420	24.81167
+Tartu mnt 147	49	59.40393	24.81239
+Tartu mnt 149	49	59.40360	24.81268
+Tartu mnt 14a	1412	58.10367	27.44860
+Tartu mnt 14a	336	58.10311	25.55233
+Tartu mnt 14a	464	58.65361	25.98314
+Tartu mnt 14a	693	58.81889	26.94162
+Tartu mnt 14a	867	59.16134	26.58856
+Tartu mnt 14b	867	59.16194	26.58820
+Tartu mnt 15	1412	58.09998	27.44469
+Tartu mnt 15	1725	58.60174	27.13690
+Tartu mnt 15	1815	59.28250	26.41910
+Tartu mnt 15	2031	58.81436	26.74624
+Tartu mnt 15	223	58.14810	26.25792
+Tartu mnt 15	233	58.32535	26.72303
+Tartu mnt 15	336	58.10426	25.55136
+Tartu mnt 15	379	58.22793	26.40823
+Tartu mnt 15	401	59.10399	27.30903
+Tartu mnt 15	49	59.43440	24.76203
+Tartu mnt 15	566	58.08702	27.02401
+Tartu mnt 15	729	58.95475	27.06428
+Tartu mnt 15	867	59.16717	26.58508
+Tartu mnt 15	879	59.35256	27.41110
+Tartu mnt 15	918	58.20510	27.07375
+Tartu mnt 15/1	879	59.35277	27.41076
+Tartu mnt 151	49	59.40347	24.81295
+Tartu mnt 153	49	59.40312	24.81327
+Tartu mnt 155	49	59.40264	24.81362
+Tartu mnt 157	49	59.40255	24.81355
+Tartu mnt 159	54	59.40293	24.81443
+Tartu mnt 15a	1412	58.09947	27.44568
+Tartu mnt 15a	223	58.14866	26.25924
+Tartu mnt 15a	379	58.22826	26.40801
+Tartu mnt 15a	879	59.35321	27.41167
+Tartu mnt 15a	918	58.20557	27.07403
+Tartu mnt 15b	879	59.35289	27.41055
+Tartu mnt 15c	879	59.35249	27.41006
+Tartu mnt 16	1412	58.10240	27.44936
+Tartu mnt 16	1725	58.60657	27.13833
+Tartu mnt 16	1815	59.28253	26.41508
+Tartu mnt 16	223	58.14577	26.25294
+Tartu mnt 16	233	58.31994	26.72080
+Tartu mnt 16	263	58.05963	26.49585
+Tartu mnt 16	3344	58.42929	26.48564
+Tartu mnt 16	336	58.10283	25.55339
+Tartu mnt 16	379	58.23004	26.40713
+Tartu mnt 16	401	59.10264	27.30889
+Tartu mnt 16	464	58.65339	25.98337
+Tartu mnt 16	49	59.43333	24.76227
+Tartu mnt 16	566	58.08179	27.03913
+Tartu mnt 16	693	58.81868	26.94210
+Tartu mnt 16	867	59.16237	26.58781
+Tartu mnt 16	918	58.20721	27.07548
+Tartu mnt 16/1	1412	58.10236	27.44993
+Tartu mnt 165	54	59.40259	24.81651
+Tartu mnt 165a	54	59.40277	24.81569
+Tartu mnt 167	54	59.40187	24.81645
+Tartu mnt 169	54	59.40119	24.81559
+Tartu mnt 16a	1815	59.28227	26.41522
+Tartu mnt 16a	233	58.31966	26.72057
+Tartu mnt 16a	263	58.06011	26.49635
+Tartu mnt 16a	49	59.43375	24.76175
+Tartu mnt 16a	693	58.81862	26.94168
+Tartu mnt 16a	918	58.20734	27.07604
+Tartu mnt 16b	49	59.43349	24.76195
+Tartu mnt 16d	49	59.43329	24.76207
+Tartu mnt 17	1412	58.09899	27.44449
+Tartu mnt 17	1725	58.60204	27.13981
+Tartu mnt 17	1815	59.28229	26.41985
+Tartu mnt 17	223	58.14912	26.25982
+Tartu mnt 17	233	58.32578	26.72303
+Tartu mnt 17	336	58.10398	25.55162
+Tartu mnt 17	379	58.22857	26.40883
+Tartu mnt 17	401	59.10357	27.30941
+Tartu mnt 17	482	58.80944	26.94274
+Tartu mnt 17	49	59.43397	24.76240
+Tartu mnt 17	566	58.09080	27.00831
+Tartu mnt 17	729	58.95383	27.06611
+Tartu mnt 17	867	59.16761	26.58424
+Tartu mnt 17	918	58.20627	27.07434
+Tartu mnt 171	54	59.40049	24.81678
+Tartu mnt 173	54	59.40032	24.81722
+Tartu mnt 17a	1412	58.09971	27.44423
+Tartu mnt 17a	1815	59.28308	26.42045
+Tartu mnt 17a	918	58.20602	27.07405
+Tartu mnt 17c	482	58.80866	26.94221
+Tartu mnt 18	1412	58.10208	27.44898
+Tartu mnt 18	1725	58.60849	27.13786
+Tartu mnt 18	1815	59.28219	26.41560
+Tartu mnt 18	2031	58.81382	26.74172
+Tartu mnt 18	223	58.14592	26.25319
+Tartu mnt 18	233	58.32005	26.72012
+Tartu mnt 18	263	58.06056	26.49693
+Tartu mnt 18	3344	58.42805	26.48808
+Tartu mnt 18	336	58.10275	25.55399
+Tartu mnt 18	379	58.23315	26.40768
+Tartu mnt 18	401	59.10238	27.30832
+Tartu mnt 18	464	58.65305	25.98300
+Tartu mnt 18	49	59.43316	24.76260
+Tartu mnt 18	566	58.08951	27.02785
+Tartu mnt 18	693	58.81839	26.94228
+Tartu mnt 18	867	59.16306	26.58767
+Tartu mnt 18	918	58.20744	27.07664
+Tartu mnt 18a	379	58.23354	26.40862
+Tartu mnt 18a	693	58.81836	26.94174
+Tartu mnt 18b	379	58.23333	26.40879
+Tartu mnt 18b	693	58.81842	26.94278
+Tartu mnt 18c	379	58.23312	26.40854
+Tartu mnt 18d	379	58.23381	26.40890
+Tartu mnt 19	1725	58.60327	27.13865
+Tartu mnt 19	1815	59.28210	26.42020
+Tartu mnt 19	233	58.32528	26.72199
+Tartu mnt 19	284	58.09911	27.44357
+Tartu mnt 19	336	58.10383	25.55197
+Tartu mnt 19	379	58.23151	26.40835
+Tartu mnt 19	401	59.10319	27.30978
+Tartu mnt 19	544	58.64735	25.99684
+Tartu mnt 19	566	58.09381	27.00693
+Tartu mnt 19	729	58.95449	27.06695
+Tartu mnt 19	867	59.16811	26.58452
+Tartu mnt 19	879	59.35199	27.41052
+Tartu mnt 19	918	58.20746	27.07383
+Tartu mnt 19/1	566	58.09343	27.00650
+Tartu mnt 19a	1725	58.60386	27.13906
+Tartu mnt 19a	918	58.20765	27.07416
+Tartu mnt 19c	379	58.23111	26.40847
+Tartu mnt 19d	379	58.23086	26.40812
+Tartu mnt 1a	1412	58.10244	27.45469
+Tartu mnt 1a	1815	59.28887	26.40994
+Tartu mnt 1a	223	58.14336	26.25010
+Tartu mnt 1a	263	58.05829	26.49531
+Tartu mnt 1a	267	58.05888	26.22657
+Tartu mnt 1a	379	58.22239	26.40775
+Tartu mnt 1a	463	58.73896	26.37486
+Tartu mnt 1a	464	58.65280	25.98173
+Tartu mnt 1a	566	58.05945	27.04788
+Tartu mnt 1a	867	59.15710	26.58664
+Tartu mnt 1b	1815	59.28711	26.41013
+Tartu mnt 1b	263	58.05892	26.49595
+Tartu mnt 1b	267	58.05870	26.22378
+Tartu mnt 1b	463	58.73940	26.37461
+Tartu mnt 1b	464	58.65239	25.98267
+Tartu mnt 1b	566	58.06005	27.04798
+Tartu mnt 2	1412	58.10428	27.45254
+Tartu mnt 2	1815	59.28524	26.40845
+Tartu mnt 2	1839	58.73974	26.37072
+Tartu mnt 2	2031	58.81999	26.74044
+Tartu mnt 2	223	58.14402	26.24859
+Tartu mnt 2	2274	58.33207	26.97942
+Tartu mnt 2	233	58.31727	26.72036
+Tartu mnt 2	263	58.05801	26.49447
+Tartu mnt 2	267	58.05838	26.22846
+Tartu mnt 2	2692	57.95747	27.63199
+Tartu mnt 2	3344	58.43048	26.48045
+Tartu mnt 2	379	58.22191	26.40657
+Tartu mnt 2	401	59.10996	27.30408
+Tartu mnt 2	464	58.65515	25.97841
+Tartu mnt 2	49	59.43468	24.75844
+Tartu mnt 2	566	58.06319	27.04944
+Tartu mnt 2	693	58.82290	26.94130
+Tartu mnt 2	729	58.93822	27.04265
+Tartu mnt 2	825	59.16704	25.17393
+Tartu mnt 2	867	59.15748	26.58949
+Tartu mnt 2	918	58.20002	27.07912
+Tartu mnt 2	932	58.57581	26.28830
+Tartu mnt 2/1	263	58.05817	26.49405
+Tartu mnt 20	1156	58.09357	27.00947
+Tartu mnt 20	1412	58.10182	27.44855
+Tartu mnt 20	1815	59.28222	26.41675
+Tartu mnt 20	223	58.14616	26.25366
+Tartu mnt 20	233	58.32031	26.71967
+Tartu mnt 20	263	58.06084	26.49684
+Tartu mnt 20	336	58.10251	25.55472
+Tartu mnt 20	379	58.23403	26.40972
+Tartu mnt 20	401	59.10224	27.30901
+Tartu mnt 20	464	58.65279	25.98359
+Tartu mnt 20	693	58.81808	26.94230
+Tartu mnt 20	867	59.16373	26.58766
+Tartu mnt 20	879	59.35310	27.40927
+Tartu mnt 20	918	58.20779	27.07632
+Tartu mnt 20/1	1156	58.09354	27.01020
+Tartu mnt 200	1025	59.36056	24.86955
+Tartu mnt 20a	1815	59.28217	26.41784
+Tartu mnt 20a	336	58.10211	25.55504
+Tartu mnt 20a	401	59.10197	27.30871
+Tartu mnt 20a	879	59.35298	27.40952
+Tartu mnt 20a	918	58.20820	27.07768
+Tartu mnt 21	1725	58.60399	27.14026
+Tartu mnt 21	1815	59.28217	26.42095
+Tartu mnt 21	233	58.32568	26.72194
+Tartu mnt 21	284	58.09896	27.44296
+Tartu mnt 21	336	58.10380	25.55220
+Tartu mnt 21	401	59.10261	27.30973
+Tartu mnt 21	544	58.64788	25.99779
+Tartu mnt 21	566	58.09252	27.00340
+Tartu mnt 21	729	58.95483	27.06822
+Tartu mnt 21	867	59.16877	26.58483
+Tartu mnt 21	879	59.35143	27.41012
+Tartu mnt 21	918	58.20811	27.07415
+Tartu mnt 21/1	879	59.35128	27.40977
+Tartu mnt 21a	1725	58.60501	27.13953
+Tartu mnt 21a	379	58.23194	26.40824
+Tartu mnt 21b	1725	58.60377	27.14154
+Tartu mnt 21b	379	58.23193	26.40923
+Tartu mnt 21b	879	59.35154	27.40942
+Tartu mnt 21c	879	59.35205	27.40995
+Tartu mnt 22	1156	58.09404	27.00833
+Tartu mnt 22	1412	58.10171	27.44817
+Tartu mnt 22	1815	59.28184	26.41713
+Tartu mnt 22	223	58.14718	26.25453
+Tartu mnt 22	233	58.32066	26.72068
+Tartu mnt 22	263	58.06100	26.49716
+Tartu mnt 22	336	58.10188	25.55545
+Tartu mnt 22	379	58.23441	26.40949
+Tartu mnt 22	401	59.10230	27.30709
+Tartu mnt 22	464	58.65252	25.98472
+Tartu mnt 22	867	59.16425	26.58757
+Tartu mnt 22	879	59.35268	27.40917
+Tartu mnt 22	918	58.20765	27.07565
+Tartu mnt 22a	1412	58.10191	27.44786
+Tartu mnt 22a	379	58.23477	26.41014
+Tartu mnt 22a	867	59.16440	26.58729
+Tartu mnt 22b	379	58.23500	26.40979
+Tartu mnt 22b	867	59.16535	26.58634
+Tartu mnt 22b/1	379	58.23486	26.40971
+Tartu mnt 23	1725	58.60566	27.14017
+Tartu mnt 23	1815	59.28189	26.42126
+Tartu mnt 23	284	58.09856	27.44259
+Tartu mnt 23	336	58.10356	25.55307
+Tartu mnt 23	379	58.23180	26.40876
+Tartu mnt 23	401	59.10212	27.31004
+Tartu mnt 23	49	59.43357	24.76278
+Tartu mnt 23	544	58.64778	25.99968
+Tartu mnt 23	566	58.09390	27.00601
+Tartu mnt 23	867	59.16911	26.58184
+Tartu mnt 23	879	59.35108	27.40970
+Tartu mnt 23	918	58.20868	27.06974
+Tartu mnt 23/1	566	58.09429	27.00596
+Tartu mnt 23a	1725	58.60587	27.13994
+Tartu mnt 23a	379	58.23246	26.40885
+Tartu mnt 23a	918	58.20868	27.06974
+Tartu mnt 23a/1	379	58.23244	26.40912
+Tartu mnt 23b	1725	58.60627	27.13998
+Tartu mnt 23b	379	58.23211	26.40988
+Tartu mnt 23b	918	58.20868	27.06974
+Tartu mnt 23c	379	58.23206	26.41029
+Tartu mnt 23d	379	58.23223	26.40958
+Tartu mnt 24	1156	58.09560	27.00751
+Tartu mnt 24	1412	58.10150	27.44782
+Tartu mnt 24	1815	59.28194	26.41790
+Tartu mnt 24	223	58.14739	26.25526
+Tartu mnt 24	233	58.32075	26.72007
+Tartu mnt 24	263	58.06285	26.49759
+Tartu mnt 24	336	58.10138	25.55581
+Tartu mnt 24	379	58.23497	26.40902
+Tartu mnt 24	401	59.10173	27.30895
+Tartu mnt 24	464	58.65227	25.98536
+Tartu mnt 24	49	59.43222	24.76336
+Tartu mnt 24	693	58.81755	26.94230
+Tartu mnt 24	867	59.17107	26.58476
+Tartu mnt 24	879	59.35215	27.40897
+Tartu mnt 24	918	58.20840	27.07537
+Tartu mnt 24a	1412	58.10177	27.44749
+Tartu mnt 24a	379	58.23563	26.40919
+Tartu mnt 24a	918	58.20889	27.07515
+Tartu mnt 24b	379	58.23557	26.40999
+Tartu mnt 24c	379	58.23510	26.40856
+Tartu mnt 25	1725	58.60630	27.14208
+Tartu mnt 25	1815	59.28181	26.42236
+Tartu mnt 25	284	58.09841	27.44216
+Tartu mnt 25	336	58.10334	25.55319
+Tartu mnt 25	379	58.23270	26.40913
+Tartu mnt 25	401	59.10189	27.31024
+Tartu mnt 25	49	59.43339	24.76309
+Tartu mnt 25	544	58.64725	26.00219
+Tartu mnt 25	867	59.16931	26.58420
+Tartu mnt 25	879	59.35003	27.40930
+Tartu mnt 25	918	58.20971	27.07306
+Tartu mnt 25a	379	58.23295	26.40941
+Tartu mnt 25a	867	59.17194	26.58071
+Tartu mnt 25a	879	59.35045	27.40893
+Tartu mnt 25b	879	59.34996	27.40853
+Tartu mnt 25c	879	59.34962	27.40879
+Tartu mnt 26	1412	58.10136	27.44750
+Tartu mnt 26	1815	59.28174	26.41829
+Tartu mnt 26	223	58.14756	26.25588
+Tartu mnt 26	233	58.32094	26.71953
+Tartu mnt 26	336	58.10114	25.55601
+Tartu mnt 26	379	58.23538	26.41040
+Tartu mnt 26	401	59.10162	27.30934
+Tartu mnt 26	464	58.65210	25.98591
+Tartu mnt 26	49	59.43214	24.76350
+Tartu mnt 26	693	58.81722	26.94229
+Tartu mnt 26	867	59.17131	26.58417
+Tartu mnt 26	879	59.35123	27.40795
+Tartu mnt 26	918	58.20923	27.07459
+Tartu mnt 26a	1412	58.10164	27.44718
+Tartu mnt 26a	223	58.14792	26.25564
+Tartu mnt 26a	233	58.32130	26.71932
+Tartu mnt 26a	693	58.81709	26.94204
+Tartu mnt 26a	879	59.35070	27.40769
+Tartu mnt 26a	918	58.20958	27.07443
+Tartu mnt 26b	693	58.81674	26.94272
+Tartu mnt 26b	879	59.35145	27.40757
+Tartu mnt 27	1725	58.60695	27.14046
+Tartu mnt 27	1815	59.28168	26.42268
+Tartu mnt 27	284	58.09851	27.44124
+Tartu mnt 27	336	58.10339	25.55367
+Tartu mnt 27	379	58.23329	26.40974
+Tartu mnt 27	401	59.10169	27.31015
+Tartu mnt 27	867	59.17238	26.57959
+Tartu mnt 27	918	58.21028	27.07253
+Tartu mnt 27a	1725	58.60745	27.13973
+Tartu mnt 27a	379	58.23398	26.41153
+Tartu mnt 27b	379	58.23447	26.41150
+Tartu mnt 27c	379	58.23487	26.41190
+Tartu mnt 27d	379	58.23520	26.41137
+Tartu mnt 27e	379	58.23573	26.41185
+Tartu mnt 28	1412	58.10121	27.44687
+Tartu mnt 28	223	58.14799	26.25615
+Tartu mnt 28	233	58.32122	26.72047
+Tartu mnt 28	336	58.10103	25.55652
+Tartu mnt 28	379	58.23615	26.41066
+Tartu mnt 28	401	59.10110	27.30902
+Tartu mnt 28	464	58.65179	25.98684
+Tartu mnt 28	49	59.43205	24.76509
+Tartu mnt 28	693	58.81655	26.94260
+Tartu mnt 28	867	59.17178	26.58332
+Tartu mnt 28	918	58.20989	27.07462
+Tartu mnt 28a	379	58.23633	26.41076
+Tartu mnt 28a	401	59.10155	27.30869
+Tartu mnt 28a	49	59.43174	24.76538
+Tartu mnt 28a	693	58.81649	26.94215
+Tartu mnt 28b	49	59.43182	24.76477
+Tartu mnt 29	284	58.09793	27.44112
+Tartu mnt 29	336	58.10325	25.55416
+Tartu mnt 29	379	58.23608	26.41218
+Tartu mnt 29	401	59.10141	27.31028
+Tartu mnt 29	49	59.43296	24.76455
+Tartu mnt 29	867	59.17284	26.57988
+Tartu mnt 29	879	59.34919	27.40852
+Tartu mnt 29	918	58.21111	27.07206
+Tartu mnt 29/1	49	59.43281	24.76434
+Tartu mnt 29a	379	58.23743	26.41347
+Tartu mnt 29a/1	379	58.23707	26.41404
+Tartu mnt 29e	49	59.43289	24.76494
+Tartu mnt 29f	379	58.23733	26.41494
+Tartu mnt 29g	379	58.23836	26.41475
+Tartu mnt 29h	379	58.23760	26.41477
+Tartu mnt 29j	379	58.23778	26.41479
+Tartu mnt 2a	223	58.14328	26.24792
+Tartu mnt 2a	2274	58.33251	26.97925
+Tartu mnt 2a	379	58.22186	26.40629
+Tartu mnt 2a	693	58.82464	26.94073
+Tartu mnt 2a	825	59.16728	25.17299
+Tartu mnt 2b	693	58.82237	26.94128
+Tartu mnt 2b	825	59.16717	25.17361
+Tartu mnt 2c	825	59.16703	25.17281
+Tartu mnt 3	1303	58.97929	26.83012
+Tartu mnt 3	1412	58.10211	27.45093
+Tartu mnt 3	1725	58.59955	27.13315
+Tartu mnt 3	1815	59.28579	26.41064
+Tartu mnt 3	2031	58.81974	26.74154
+Tartu mnt 3	223	58.14377	26.25061
+Tartu mnt 3	2274	58.33210	26.97733
+Tartu mnt 3	263	58.05970	26.49689
+Tartu mnt 3	267	58.06204	26.22373
+Tartu mnt 3	3344	58.42961	26.48733
+Tartu mnt 3	336	58.10497	25.54869
+Tartu mnt 3	379	58.22321	26.40941
+Tartu mnt 3	401	59.10871	27.30502
+Tartu mnt 3	463	58.73904	26.37257
+Tartu mnt 3	464	58.65155	25.98515
+Tartu mnt 3	566	58.06671	27.04817
+Tartu mnt 3	918	58.19947	27.07698
+Tartu mnt 3/1	379	58.22349	26.40934
+Tartu mnt 3/1	566	58.06690	27.04836
+Tartu mnt 3/2	566	58.06684	27.04790
+Tartu mnt 30	1412	58.10095	27.44650
+Tartu mnt 30	1815	59.28128	26.41821
+Tartu mnt 30	223	58.14799	26.25664
+Tartu mnt 30	233	58.32176	26.72079
+Tartu mnt 30	336	58.10069	25.55642
+Tartu mnt 30	379	58.23734	26.41181
+Tartu mnt 30	401	59.10125	27.30946
+Tartu mnt 30	464	58.65151	25.98730
+Tartu mnt 30	49	59.43160	24.76622
+Tartu mnt 30	693	58.81634	26.94261
+Tartu mnt 30	867	59.17264	26.58325
+Tartu mnt 30	879	59.35056	27.40764
+Tartu mnt 30	918	58.21029	27.07416
+Tartu mnt 30/1	379	58.23742	26.41216
+Tartu mnt 30a	379	58.23775	26.41168
+Tartu mnt 30a	49	59.43165	24.76578
+Tartu mnt 30a	879	59.34975	27.40661
+Tartu mnt 30b	379	58.23799	26.41202
+Tartu mnt 30b	879	59.35007	27.40696
+Tartu mnt 30c	379	58.23760	26.41221
+Tartu mnt 30d	379	58.23783	26.41233
+Tartu mnt 31	284	58.09808	27.44012
+Tartu mnt 31	336	58.10303	25.55451
+Tartu mnt 31	401	59.10124	27.31053
+Tartu mnt 31	49	59.43280	24.76464
+Tartu mnt 31	867	59.17353	26.57938
+Tartu mnt 31	879	59.34872	27.40820
+Tartu mnt 31	918	58.21141	27.07187
+Tartu mnt 31a	336	58.10316	25.55466
+Tartu mnt 31a	379	58.23967	26.41781
+Tartu mnt 31a	49	59.43263	24.76443
+Tartu mnt 31a/1	379	58.23955	26.41821
+Tartu mnt 31f	379	58.23634	26.41680
+Tartu mnt 32	1412	58.10058	27.44476
+Tartu mnt 32	1815	59.28109	26.41897
+Tartu mnt 32	223	58.14828	26.25659
+Tartu mnt 32	233	58.32175	26.72014
+Tartu mnt 32	336	58.10049	25.55711
+Tartu mnt 32	379	58.23814	26.41211
+Tartu mnt 32	401	59.10077	27.30988
+Tartu mnt 32	464	58.65149	25.98786
+Tartu mnt 32	49	59.43154	24.76720
+Tartu mnt 32	693	58.81609	26.94265
+Tartu mnt 32	867	59.17424	26.58080
+Tartu mnt 32	879	59.34951	27.40676
+Tartu mnt 32	918	58.21043	27.07451
+Tartu mnt 32/1	401	59.10098	27.30988
+Tartu mnt 32a	1412	58.10064	27.44528
+Tartu mnt 32a	233	58.32139	26.72006
+Tartu mnt 32a	379	58.23835	26.41238
+Tartu mnt 32b	1412	58.10055	27.44530
+Tartu mnt 32b	379	58.23798	26.41265
+Tartu mnt 32c	379	58.23816	26.41286
+Tartu mnt 33	284	58.09749	27.44051
+Tartu mnt 33	336	58.10277	25.55500
+Tartu mnt 33	379	58.24153	26.42290
+Tartu mnt 33	401	59.10067	27.31093
+Tartu mnt 33	49	59.43270	24.76499
+Tartu mnt 33	867	59.17429	26.57901
+Tartu mnt 33	879	59.34829	27.40826
+Tartu mnt 33	918	58.21176	27.07104
+Tartu mnt 33a	379	58.24094	26.41981
+Tartu mnt 33a	49	59.43252	24.76479
+Tartu mnt 33a	867	59.17387	26.57941
+Tartu mnt 33b	379	58.24133	26.42080
+Tartu mnt 33c	379	58.24107	26.42001
+Tartu mnt 34	1412	58.10041	27.44434
+Tartu mnt 34	1815	59.28098	26.42006
+Tartu mnt 34	223	58.14951	26.25885
+Tartu mnt 34	233	58.32205	26.72087
+Tartu mnt 34	336	58.10007	25.55758
+Tartu mnt 34	379	58.23845	26.41277
+Tartu mnt 34	464	58.65115	25.98861
+Tartu mnt 34	693	58.81572	26.94260
+Tartu mnt 34	879	59.34868	27.40673
+Tartu mnt 34	918	58.21078	27.07357
+Tartu mnt 34/1	879	59.34838	27.40629
+Tartu mnt 34/10	879	59.34865	27.40621
+Tartu mnt 34/11	879	59.34868	27.40620
+Tartu mnt 34/12	879	59.34872	27.40627
+Tartu mnt 34/13	879	59.34875	27.40619
+Tartu mnt 34/2	879	59.34841	27.40627
+Tartu mnt 34/3	879	59.34844	27.40628
+Tartu mnt 34/4	879	59.34847	27.40627
+Tartu mnt 34/5	879	59.34849	27.40625
+Tartu mnt 34/6	879	59.34852	27.40624
+Tartu mnt 34/7	879	59.34855	27.40624
+Tartu mnt 34/8	879	59.34858	27.40623
+Tartu mnt 34/9	879	59.34862	27.40623
+Tartu mnt 34a	233	58.32222	26.72088
+Tartu mnt 34a	379	58.23833	26.41303
+Tartu mnt 35	284	58.09681	27.44145
+Tartu mnt 35	336	58.10255	25.55569
+Tartu mnt 35	379	58.24033	26.42703
+Tartu mnt 35	401	59.10049	27.31135
+Tartu mnt 35	867	59.17432	26.57749
+Tartu mnt 35	879	59.34764	27.40729
+Tartu mnt 35	918	58.21218	27.07089
+Tartu mnt 35a	1091	59.34722	27.40690
+Tartu mnt 35a	379	58.24199	26.42473
+Tartu mnt 35b	379	58.24090	26.42678
+Tartu mnt 36	1412	58.10017	27.44384
+Tartu mnt 36	1815	59.28153	26.41962
+Tartu mnt 36	336	58.09934	25.55770
+Tartu mnt 36	379	58.23869	26.41276
+Tartu mnt 36	401	59.09996	27.30945
+Tartu mnt 36	464	58.65104	25.98889
+Tartu mnt 36	49	59.43149	24.76833
+Tartu mnt 36	693	58.81543	26.94247
+Tartu mnt 36	918	58.21134	27.07322
+Tartu mnt 36a	1815	59.28143	26.42099
+Tartu mnt 36a	379	58.23851	26.41316
+Tartu mnt 37	284	58.09680	27.43994
+Tartu mnt 37	336	58.10202	25.55588
+Tartu mnt 37	379	58.23859	26.42820
+Tartu mnt 37	401	59.09992	27.31210
+Tartu mnt 37	867	59.17532	26.57838
+Tartu mnt 37	918	58.21244	27.07115
+Tartu mnt 37c	379	58.23657	26.43029
+Tartu mnt 37d	379	58.23683	26.42998
+Tartu mnt 37e	379	58.23963	26.43255
+Tartu mnt 38	1412	58.10012	27.44328
+Tartu mnt 38	1815	59.28128	26.42044
+Tartu mnt 38	233	58.32206	26.72017
+Tartu mnt 38	379	58.23878	26.41348
+Tartu mnt 38	401	59.10019	27.31043
+Tartu mnt 38	464	58.65100	25.98914
+Tartu mnt 38	693	58.81528	26.94251
+Tartu mnt 38	918	58.21185	27.07326
+Tartu mnt 38/1	1815	59.28112	26.42052
+Tartu mnt 38a	233	58.32224	26.71956
+Tartu mnt 39	1091	59.33564	27.40338
+Tartu mnt 39	229	58.32915	26.72000
+Tartu mnt 39	284	58.09748	27.43941
+Tartu mnt 39	336	58.10192	25.55620
+Tartu mnt 39	379	58.23860	26.42915
+Tartu mnt 39	401	59.09960	27.31212
+Tartu mnt 39	49	59.43230	24.76633
+Tartu mnt 39	918	58.21282	27.07048
+Tartu mnt 39a	1091	59.33563	27.40389
+Tartu mnt 39a	379	58.23746	26.43093
+Tartu mnt 39b	379	58.23902	26.43351
+Tartu mnt 39c	379	58.23842	26.43318
+Tartu mnt 39d	379	58.23819	26.43309
+Tartu mnt 39e	379	58.23734	26.43168
+Tartu mnt 39f	379	58.23723	26.43191
+Tartu mnt 39g	379	58.23745	26.43282
+Tartu mnt 3a	1303	58.97875	26.82998
+Tartu mnt 3a	1725	58.59942	27.13345
+Tartu mnt 3a	1815	59.28636	26.40990
+Tartu mnt 3a	233	58.31869	26.72172
+Tartu mnt 3a	463	58.73961	26.37508
+Tartu mnt 3a/1	2031	58.81912	26.74151
+Tartu mnt 3a/2	2031	58.81915	26.74172
+Tartu mnt 3a/3	2031	58.81915	26.74187
+Tartu mnt 3a/4	2031	58.81918	26.74210
+Tartu mnt 3a/5	2031	58.81901	26.74165
+Tartu mnt 3a/6	2031	58.81904	26.74179
+Tartu mnt 3a/7	2031	58.81904	26.74194
+Tartu mnt 3a/8	2031	58.81908	26.74218
+Tartu mnt 3b	2031	58.81898	26.74219
+Tartu mnt 3b	233	58.31918	26.72158
+Tartu mnt 3b	463	58.73961	26.37435
+Tartu mnt 3c	233	58.31904	26.72284
+Tartu mnt 4	1412	58.10352	27.45194
+Tartu mnt 4	1725	58.60117	27.13435
+Tartu mnt 4	1815	59.28391	26.41059
+Tartu mnt 4	1839	58.73896	26.37088
+Tartu mnt 4	2031	58.81950	26.74050
+Tartu mnt 4	223	58.14426	26.24899
+Tartu mnt 4	233	58.31770	26.72032
+Tartu mnt 4	263	58.05851	26.49451
+Tartu mnt 4	267	58.05920	26.22911
+Tartu mnt 4	3344	58.43069	26.48236
+Tartu mnt 4	336	58.10417	25.54903
+Tartu mnt 4	379	58.22224	26.40647
+Tartu mnt 4	401	59.10925	27.30354
+Tartu mnt 4	464	58.65498	25.97881
+Tartu mnt 4	49	59.43451	24.75890
+Tartu mnt 4	566	58.06378	27.04911
+Tartu mnt 4	693	58.82210	26.94134
+Tartu mnt 4	729	58.94061	27.04750
+Tartu mnt 4	825	59.16664	25.17411
+Tartu mnt 4	867	59.15850	26.58795
+Tartu mnt 4	918	58.20087	27.07761
+Tartu mnt 4	932	58.57560	26.28826
+Tartu mnt 4/1	3344	58.43012	26.48162
+Tartu mnt 4/1	729	58.94046	27.04755
+Tartu mnt 4/2	729	58.94054	27.04780
+Tartu mnt 4/3	729	58.94058	27.04793
+Tartu mnt 4/4	729	58.94062	27.04806
+Tartu mnt 4/5	729	58.94073	27.04821
+Tartu mnt 4/6	729	58.94087	27.04817
+Tartu mnt 40	1815	59.28102	26.42158
+Tartu mnt 40	233	58.32264	26.72070
+Tartu mnt 40	284	58.09984	27.44255
+Tartu mnt 40	379	58.23879	26.41383
+Tartu mnt 40	401	59.10008	27.31020
+Tartu mnt 40	464	58.65076	25.98937
+Tartu mnt 40	49	59.43106	24.76933
+Tartu mnt 40	693	58.81510	26.94272
+Tartu mnt 40	918	58.21267	27.07555
+Tartu mnt 40a	233	58.32264	26.72122
+Tartu mnt 40a	379	58.24091	26.41449
+Tartu mnt 40b	233	58.32242	26.72070
+Tartu mnt 40b	379	58.23979	26.41568
+Tartu mnt 40c	379	58.24022	26.41630
+Tartu mnt 40d	379	58.23942	26.41309
+Tartu mnt 41	1091	59.33534	27.40354
+Tartu mnt 41	229	58.32956	26.71994
+Tartu mnt 41	284	58.09719	27.43867
+Tartu mnt 41	336	58.10154	25.55672
+Tartu mnt 41	401	59.09886	27.31276
+Tartu mnt 41	49	59.43253	24.76628
+Tartu mnt 41	918	58.21359	27.06992
+Tartu mnt 41/1	918	58.21370	27.07029
+Tartu mnt 41a	1091	59.33437	27.40407
+Tartu mnt 41a	401	59.09880	27.31441
+Tartu mnt 42	1815	59.28067	26.42299
+Tartu mnt 42	233	58.32274	26.71984
+Tartu mnt 42	284	58.10076	27.44101
+Tartu mnt 42	379	58.24033	26.41747
+Tartu mnt 42	464	58.65067	25.98982
+Tartu mnt 42	49	59.43077	24.76952
+Tartu mnt 42	693	58.81483	26.94277
+Tartu mnt 42	918	58.21266	27.07267
+Tartu mnt 42a	233	58.32303	26.71937
+Tartu mnt 42a	918	58.21290	27.07170
+Tartu mnt 42b	233	58.32243	26.71928
+Tartu mnt 42b	918	58.21302	27.07163
+Tartu mnt 42c	233	58.32303	26.71862
+Tartu mnt 42c	918	58.21378	27.07459
+Tartu mnt 43	1091	59.33288	27.40389
+Tartu mnt 43	229	58.32993	26.71962
+Tartu mnt 43	284	58.09744	27.43732
+Tartu mnt 43	336	58.10082	25.55763
+Tartu mnt 43	401	59.09797	27.31298
+Tartu mnt 43	49	59.43246	24.76685
+Tartu mnt 43	918	58.21403	27.07011
+Tartu mnt 43a	1091	59.33312	27.40587
+Tartu mnt 43b	1091	59.33346	27.40353
+Tartu mnt 43c	1091	59.33366	27.40686
+Tartu mnt 44	1815	59.28037	26.42378
+Tartu mnt 44	233	58.32300	26.72064
+Tartu mnt 44	284	58.09967	27.44123
+Tartu mnt 44	336	58.09934	25.55836
+Tartu mnt 44	379	58.24084	26.41700
+Tartu mnt 44	464	58.65019	25.99083
+Tartu mnt 44	49	59.43047	24.77013
+Tartu mnt 44	693	58.81449	26.94293
+Tartu mnt 44	918	58.21372	27.07246
+Tartu mnt 44a	233	58.32300	26.72122
+Tartu mnt 45	1091	59.33228	27.40448
+Tartu mnt 45	229	58.33037	26.71948
+Tartu mnt 45	284	58.09718	27.43703
+Tartu mnt 45	336	58.10037	25.55845
+Tartu mnt 45	401	59.09759	27.31292
+Tartu mnt 45	49	59.43197	24.76759
+Tartu mnt 45	918	58.21487	27.06929
+Tartu mnt 45a	918	58.21576	27.06891
+Tartu mnt 46	1091	59.33069	27.40072
+Tartu mnt 46	1815	59.27990	26.42511
+Tartu mnt 46	233	58.32331	26.72085
+Tartu mnt 46	336	58.09906	25.55852
+Tartu mnt 46	379	58.24088	26.41843
+Tartu mnt 46	401	59.09954	27.31050
+Tartu mnt 46	464	58.65017	25.99155
+Tartu mnt 46	693	58.81412	26.94279
+Tartu mnt 46	918	58.21403	27.07136
+Tartu mnt 46a	1815	59.27975	26.42438
+Tartu mnt 46a	233	58.32331	26.72024
+Tartu mnt 46b	233	58.32331	26.72121
+Tartu mnt 47	1091	59.32991	27.40265
+Tartu mnt 47	229	58.33081	26.71935
+Tartu mnt 47	284	58.09723	27.43639
+Tartu mnt 47	336	58.10009	25.55876
+Tartu mnt 47	401	59.09734	27.31333
+Tartu mnt 47	49	59.43197	24.76837
+Tartu mnt 47	918	58.21639	27.06835
+Tartu mnt 47a	918	58.21703	27.06804
+Tartu mnt 47e	49	59.43205	24.76843
+Tartu mnt 48	1815	59.27962	26.42558
+Tartu mnt 48	233	58.32333	26.71960
+Tartu mnt 48	336	58.09876	25.55907
+Tartu mnt 48	401	59.09919	27.31130
+Tartu mnt 48	464	58.64995	25.99168
+Tartu mnt 48	918	58.21440	27.07194
+Tartu mnt 48a	233	58.32330	26.71853
+Tartu mnt 48a	49	59.43053	24.77072
+Tartu mnt 49	1091	59.32854	27.40301
+Tartu mnt 49	229	58.33151	26.71885
+Tartu mnt 49	336	58.09993	25.55886
+Tartu mnt 49	401	59.09674	27.31342
+Tartu mnt 49	49	59.43156	24.76970
+Tartu mnt 49	918	58.21782	27.06624
+Tartu mnt 49a	1091	59.32650	27.40153
+Tartu mnt 49a	49	59.43159	24.77068
+Tartu mnt 4a	1815	59.28388	26.41215
+Tartu mnt 4a	693	58.82150	26.94165
+Tartu mnt 5	1412	58.10175	27.45019
+Tartu mnt 5	1725	58.59991	27.13376
+Tartu mnt 5	1815	59.28531	26.41097
+Tartu mnt 5	2031	58.81835	26.74184
+Tartu mnt 5	223	58.14433	26.25100
+Tartu mnt 5	233	58.32262	26.72300
+Tartu mnt 5	267	58.06232	26.22316
+Tartu mnt 5	336	58.10487	25.54902
+Tartu mnt 5	379	58.22422	26.40764
+Tartu mnt 5	401	59.10847	27.30489
+Tartu mnt 5	463	58.73938	26.37184
+Tartu mnt 5	464	58.65111	25.98622
+Tartu mnt 5	566	58.06890	27.04762
+Tartu mnt 5	729	58.94412	27.04901
+Tartu mnt 5	825	59.16745	25.17507
+Tartu mnt 5	867	59.16149	26.58615
+Tartu mnt 5	918	58.20058	27.07652
+Tartu mnt 5/1	223	58.14397	26.25106
+Tartu mnt 5/1	233	58.32157	26.72291
+Tartu mnt 5/1	464	58.65121	25.98590
+Tartu mnt 5/2	233	58.32201	26.72258
+Tartu mnt 50	233	58.32341	26.71804
+Tartu mnt 50	401	59.09870	27.31171
+Tartu mnt 50	464	58.65029	25.99208
+Tartu mnt 50	482	58.81336	26.94297
+Tartu mnt 50	49	59.43027	24.77081
+Tartu mnt 50	918	58.21471	27.07134
+Tartu mnt 50a	233	58.32400	26.71782
+Tartu mnt 50a	49	59.42992	24.77141
+Tartu mnt 50b	233	58.32391	26.71824
+Tartu mnt 51	1091	59.32526	27.40243
+Tartu mnt 51	229	58.33216	26.72012
+Tartu mnt 51	401	59.09603	27.31413
+Tartu mnt 51	49	59.43113	24.77045
+Tartu mnt 51/1	49	59.43140	24.77045
+Tartu mnt 51a	1091	59.32507	27.40031
+Tartu mnt 51a	229	58.33199	26.71851
+Tartu mnt 51b	1091	59.32466	27.40055
+Tartu mnt 51b	229	58.33200	26.71928
+Tartu mnt 52	233	58.32745	26.71830
+Tartu mnt 52	284	58.09714	27.43412
+Tartu mnt 52	401	59.09810	27.31109
+Tartu mnt 52	464	58.65028	25.99245
+Tartu mnt 52	482	58.81320	26.94307
+Tartu mnt 52	49	59.42933	24.77210
+Tartu mnt 52	918	58.21492	27.07132
+Tartu mnt 52/1	49	59.42931	24.77238
+Tartu mnt 52a	401	59.09833	27.31185
+Tartu mnt 53	1091	59.32393	27.40012
+Tartu mnt 53	229	58.33255	26.72007
+Tartu mnt 53	336	58.09944	25.55938
+Tartu mnt 53	401	59.09548	27.31503
+Tartu mnt 53	49	59.43089	24.77127
+Tartu mnt 53/1	229	58.33252	26.72031
+Tartu mnt 53a	401	59.09525	27.31425
+Tartu mnt 54	233	58.32822	26.71804
+Tartu mnt 54	401	59.09757	27.31224
+Tartu mnt 54	464	58.64978	25.99227
+Tartu mnt 54	482	58.81277	26.94320
+Tartu mnt 54	49	59.42922	24.77319
+Tartu mnt 54	918	58.21503	27.07123
+Tartu mnt 54a	918	58.21556	27.07073
+Tartu mnt 55	229	58.33294	26.72028
+Tartu mnt 55	336	58.09909	25.55964
+Tartu mnt 55	401	59.09491	27.31468
+Tartu mnt 55	49	59.43064	24.77197
+Tartu mnt 56	229	58.32928	26.71746
+Tartu mnt 56	401	59.09726	27.31136
+Tartu mnt 56	464	58.64952	25.99265
+Tartu mnt 56	482	58.81230	26.94318
+Tartu mnt 56	49	59.42894	24.77379
+Tartu mnt 57	229	58.33342	26.72001
+Tartu mnt 57	336	58.09891	25.55985
+Tartu mnt 57	401	59.08545	27.31702
+Tartu mnt 58	229	58.32991	26.71720
+Tartu mnt 58	284	58.09618	27.42950
+Tartu mnt 58	401	59.09669	27.31269
+Tartu mnt 58	464	58.64931	25.99320
+Tartu mnt 58	482	58.81197	26.94355
+Tartu mnt 58	49	59.42911	24.77407
+Tartu mnt 58	918	58.21579	27.07073
+Tartu mnt 58a	918	58.21561	27.07079
+Tartu mnt 59	229	58.33287	26.71931
+Tartu mnt 59	336	58.09883	25.56028
+Tartu mnt 59	401	59.08386	27.32002
+Tartu mnt 5a	464	58.65099	25.98700
+Tartu mnt 6	1412	58.10339	27.45147
+Tartu mnt 6	1725	58.60172	27.13585
+Tartu mnt 6	1815	59.28396	26.41118
+Tartu mnt 6	2031	58.81917	26.74027
+Tartu mnt 6	223	58.14420	26.24967
+Tartu mnt 6	2274	58.33088	26.98016
+Tartu mnt 6	233	58.31814	26.72020
+Tartu mnt 6	263	58.05872	26.49510
+Tartu mnt 6	267	58.05989	26.22831
+Tartu mnt 6	3344	58.43042	26.48315
+Tartu mnt 6	336	58.10415	25.54973
+Tartu mnt 6	379	58.22246	26.40694
+Tartu mnt 6	401	59.10892	27.30374
+Tartu mnt 6	464	58.65481	25.97903
+Tartu mnt 6	49	59.43447	24.75932
+Tartu mnt 6	566	58.06400	27.05026
+Tartu mnt 6	693	58.82067	26.94157
+Tartu mnt 6	729	58.94260	27.04973
+Tartu mnt 6	825	59.16681	25.17549
+Tartu mnt 6	867	59.15826	26.59131
+Tartu mnt 6	918	58.20124	27.07755
+Tartu mnt 6	932	58.57527	26.28807
+Tartu mnt 6/1	566	58.06449	27.04976
+Tartu mnt 60	229	58.33043	26.71779
+Tartu mnt 60	284	58.09576	27.42868
+Tartu mnt 60	401	59.09662	27.31185
+Tartu mnt 60	482	58.81166	26.94352
+Tartu mnt 60	49	59.42878	24.77436
+Tartu mnt 60	918	58.21622	27.07033
+Tartu mnt 60a	401	59.09687	27.31224
+Tartu mnt 60a	49	59.42890	24.77452
+Tartu mnt 61	229	58.33237	26.71848
+Tartu mnt 61	336	58.09874	25.56072
+Tartu mnt 61	401	59.08356	27.31951
+Tartu mnt 61	49	59.43037	24.77264
+Tartu mnt 61a	229	58.33226	26.71851
+Tartu mnt 61a	401	59.08362	27.31888
+Tartu mnt 62	229	58.33067	26.71697
+Tartu mnt 62	401	59.09533	27.31219
+Tartu mnt 62	482	58.81157	26.94402
+Tartu mnt 62	49	59.42867	24.77482
+Tartu mnt 62	544	58.64841	25.99672
+Tartu mnt 62	918	58.21705	27.06970
+Tartu mnt 62/1	49	59.42874	24.77492
+Tartu mnt 62/2	49	59.42872	24.77460
+Tartu mnt 62a	401	59.09578	27.31323
+Tartu mnt 62a	482	58.80984	26.94398
+Tartu mnt 62b	401	59.09557	27.31329
+Tartu mnt 62c	482	58.80921	26.94475
+Tartu mnt 62c/1	482	58.80935	26.94507
+Tartu mnt 62c/2	482	58.80910	26.94418
+Tartu mnt 63	229	58.33280	26.71831
+Tartu mnt 63	336	58.09849	25.56078
+Tartu mnt 63	401	59.08255	27.31955
+Tartu mnt 63	49	59.42984	24.77417
+Tartu mnt 63a	229	58.33252	26.71854
+Tartu mnt 64	229	58.33105	26.71685
+Tartu mnt 64	401	59.09283	27.31375
+Tartu mnt 64	482	58.80707	26.94470
+Tartu mnt 64	49	59.42855	24.77534
+Tartu mnt 64	544	58.64846	25.99906
+Tartu mnt 64	918	58.21755	27.06954
+Tartu mnt 65	229	58.33316	26.71817
+Tartu mnt 65	336	58.09839	25.56113
+Tartu mnt 65	401	59.08285	27.31784
+Tartu mnt 65	49	59.42926	24.77470
+Tartu mnt 66	229	58.33162	26.71649
+Tartu mnt 66	401	59.09041	27.31478
+Tartu mnt 66	482	58.80670	26.94457
+Tartu mnt 67	229	58.33340	26.71871
+Tartu mnt 67	336	58.09820	25.56140
+Tartu mnt 67	401	59.08256	27.31670
+Tartu mnt 67	49	59.42932	24.77518
+Tartu mnt 67/1	49	59.42917	24.77503
+Tartu mnt 67/2	49	59.42938	24.77526
+Tartu mnt 68	229	58.33190	26.71727
+Tartu mnt 68	401	59.08955	27.31521
+Tartu mnt 68	482	58.80650	26.94480
+Tartu mnt 68	49	59.42794	24.77616
+Tartu mnt 68/1	49	59.42808	24.77641
+Tartu mnt 68/2	49	59.42784	24.77596
+Tartu mnt 68a	482	58.80614	26.94486
+Tartu mnt 68b	482	58.80577	26.94487
+Tartu mnt 69	229	58.33376	26.71932
+Tartu mnt 69	336	58.09802	25.56169
+Tartu mnt 69	49	59.42915	24.77555
+Tartu mnt 69a	49	59.42965	24.77597
+Tartu mnt 6a	379	58.22250	26.40663
+Tartu mnt 6a	693	58.82103	26.94139
+Tartu mnt 6a	825	59.16628	25.17455
+Tartu mnt 6b	825	59.16615	25.17527
+Tartu mnt 7	1412	58.10119	27.44895
+Tartu mnt 7	1725	58.60083	27.13552
+Tartu mnt 7	1815	59.28559	26.41318
+Tartu mnt 7	2031	58.81675	26.74372
+Tartu mnt 7	223	58.14456	26.25146
+Tartu mnt 7	336	58.10483	25.54945
+Tartu mnt 7	379	58.22413	26.40824
+Tartu mnt 7	401	59.10812	27.30454
+Tartu mnt 7	464	58.65007	25.98742
+Tartu mnt 7	49	59.43486	24.75972
+Tartu mnt 7	566	58.06965	27.04750
+Tartu mnt 7	729	58.94467	27.05022
+Tartu mnt 7	825	59.16700	25.17599
+Tartu mnt 7	867	59.16406	26.58609
+Tartu mnt 7	918	58.20169	27.07518
+Tartu mnt 7	932	58.57527	26.28894
+Tartu mnt 70	229	58.33253	26.71694
+Tartu mnt 70	401	59.08947	27.31436
+Tartu mnt 70	482	58.80478	26.94514
+Tartu mnt 70	49	59.42791	24.77679
+Tartu mnt 70a	401	59.08883	27.31478
+Tartu mnt 70a	49	59.42745	24.77644
+Tartu mnt 70b	401	59.08962	27.31394
+Tartu mnt 70b	49	59.42752	24.77622
+Tartu mnt 71	229	58.33386	26.71911
+Tartu mnt 71	49	59.42899	24.77581
+Tartu mnt 72	229	58.33296	26.71640
+Tartu mnt 72	3479	58.80402	26.94521
+Tartu mnt 72	401	59.08536	27.31562
+Tartu mnt 72	49	59.42776	24.77629
+Tartu mnt 72a	229	58.33272	26.71630
+Tartu mnt 72a	401	59.08502	27.31529
+Tartu mnt 72b	401	59.08537	27.31493
+Tartu mnt 73	229	58.33374	26.71766
+Tartu mnt 73	49	59.42869	24.77677
+Tartu mnt 74	229	58.33313	26.71642
+Tartu mnt 74	3479	58.80349	26.94516
+Tartu mnt 74	49	59.42756	24.77699
+Tartu mnt 74a	229	58.33354	26.71598
+Tartu mnt 75	229	58.33428	26.71780
+Tartu mnt 75	49	59.42839	24.77740
+Tartu mnt 75a	49	59.42814	24.77744
+Tartu mnt 76	229	58.33381	26.71608
+Tartu mnt 76	3479	58.80307	26.94568
+Tartu mnt 76	49	59.42722	24.77780
+Tartu mnt 76/1	229	58.33394	26.71620
+Tartu mnt 76a	229	58.33359	26.71597
+Tartu mnt 77	229	58.33462	26.71773
+Tartu mnt 77	49	59.42825	24.77764
+Tartu mnt 78	229	58.33419	26.71577
+Tartu mnt 78	3479	58.80199	26.94568
+Tartu mnt 79	229	58.33500	26.71798
+Tartu mnt 79	49	59.42815	24.77816
+Tartu mnt 79/1	229	58.33501	26.71773
+Tartu mnt 79a	49	59.42792	24.77799
+Tartu mnt 79b	49	59.42795	24.77788
+Tartu mnt 79c	49	59.42801	24.77803
+Tartu mnt 79e	49	59.42799	24.77795
+Tartu mnt 7a	1412	58.10115	27.44857
+Tartu mnt 7a	379	58.22432	26.40787
+Tartu mnt 7a	401	59.10820	27.30393
+Tartu mnt 7a	464	58.65002	25.98667
+Tartu mnt 7b	379	58.22423	26.40849
+Tartu mnt 7b	464	58.65066	25.98724
+Tartu mnt 8	1412	58.10314	27.45114
+Tartu mnt 8	1725	58.60221	27.13581
+Tartu mnt 8	1815	59.28378	26.41173
+Tartu mnt 8	2031	58.81866	26.74024
+Tartu mnt 8	2274	58.33003	26.97988
+Tartu mnt 8	233	58.31837	26.72006
+Tartu mnt 8	263	58.05908	26.49498
+Tartu mnt 8	3344	58.43012	26.48303
+Tartu mnt 8	336	58.10413	25.55037
+Tartu mnt 8	401	59.10860	27.30354
+Tartu mnt 8	464	58.65467	25.97977
+Tartu mnt 8	566	58.06646	27.04979
+Tartu mnt 8	693	58.82033	26.94135
+Tartu mnt 8	729	58.94278	27.05016
+Tartu mnt 8	825	59.16650	25.17580
+Tartu mnt 8	867	59.16004	26.59038
+Tartu mnt 8	918	58.20233	27.07882
+Tartu mnt 8	932	58.57440	26.28443
+Tartu mnt 80	229	58.33451	26.71563
+Tartu mnt 80	49	59.42606	24.77914
+Tartu mnt 80d	49	59.42581	24.77975
+Tartu mnt 80e	49	59.42584	24.78030
+Tartu mnt 80f	49	59.42546	24.77976
+Tartu mnt 80g	49	59.42471	24.78024
+Tartu mnt 80h	49	59.42461	24.78081
+Tartu mnt 80j	49	59.42443	24.78001
+Tartu mnt 80k	49	59.42505	24.77891
+Tartu mnt 80l	49	59.42487	24.77956
+Tartu mnt 80n	49	59.42381	24.77825
+Tartu mnt 80s	49	59.42326	24.77722
+Tartu mnt 80t	49	59.42387	24.78061
+Tartu mnt 81	229	58.33566	26.71708
+Tartu mnt 81	49	59.42789	24.77826
+Tartu mnt 82	229	58.33518	26.71547
+Tartu mnt 82	49	59.42566	24.78055
+Tartu mnt 82a	229	58.33502	26.71465
+Tartu mnt 82b	229	58.33602	26.71486
+Tartu mnt 83	229	58.33835	26.71515
+Tartu mnt 83	49	59.42763	24.77909
+Tartu mnt 83a	229	58.33779	26.71534
+Tartu mnt 83b	229	58.33766	26.71510
+Tartu mnt 84	229	58.33814	26.71421
+Tartu mnt 84	49	59.42472	24.78140
+Tartu mnt 84a	49	59.42518	24.78075
+Tartu mnt 84b	49	59.42503	24.78170
+Tartu mnt 84c	49	59.42459	24.78261
+Tartu mnt 84d	49	59.42431	24.78146
+Tartu mnt 84e	49	59.42405	24.78068
+Tartu mnt 84f	49	59.42419	24.78071
+Tartu mnt 85	48	59.42675	24.78082
+Tartu mnt 85/1	48	59.42648	24.78116
+Tartu mnt 86	229	58.33970	26.71430
+Tartu mnt 86	49	59.42403	24.78368
+Tartu mnt 86a	49	59.42375	24.78433
+Tartu mnt 86b	49	59.42410	24.78442
+Tartu mnt 86c	49	59.42397	24.78507
+Tartu mnt 87	48	59.42620	24.78393
+Tartu mnt 87b	48	59.42531	24.78397
+Tartu mnt 87f	48	59.42542	24.78538
+Tartu mnt 88	229	58.34045	26.71378
+Tartu mnt 88a	49	59.42365	24.78259
+Tartu mnt 88b	49	59.42375	24.78213
+Tartu mnt 89	49	59.42461	24.78529
+Tartu mnt 8a	223	58.14464	26.25020
+Tartu mnt 8a	2274	58.32839	26.98179
+Tartu mnt 8a	3344	58.42972	26.48130
+Tartu mnt 8a	464	58.65437	25.97984
+Tartu mnt 8b	464	58.65474	25.98010
+Tartu mnt 9	1412	58.10082	27.44798
+Tartu mnt 9	1725	58.60068	27.13623
+Tartu mnt 9	1815	59.28481	26.41371
+Tartu mnt 9	223	58.14505	26.25252
+Tartu mnt 9	336	58.10473	25.54989
+Tartu mnt 9	379	58.22481	26.40836
+Tartu mnt 9	401	59.10505	27.30779
+Tartu mnt 9	464	58.64994	25.98907
+Tartu mnt 9	482	58.81165	26.94240
+Tartu mnt 9	566	58.07088	27.04705
+Tartu mnt 9	729	58.94504	27.05013
+Tartu mnt 9	867	59.16438	26.58572
+Tartu mnt 9	879	59.35447	27.41373
+Tartu mnt 9	918	58.20179	27.07212
+Tartu mnt 95	48	59.41807	24.79514
+Tartu mnt 95b	48	59.41926	24.79401
+Tartu mnt 96	49	59.40893	24.80326
+Tartu mnt 97a	48	59.41773	24.79693
+Tartu mnt 98	54	59.40752	24.80581
+Tartu mnt 98a	54	59.40703	24.80560
+Tartu mnt 98b	54	59.40733	24.80539
+Tartu mnt 9a	379	58.22503	26.40821
+Tartu mnt 9a	464	58.64959	25.98979
+Tartu mnt 9a	729	58.94612	27.05235
+Tartu nõmmepõllu	3453	58.88626	24.87796
+Tartu päästekompanii	1655	58.37763	26.89669
+Tartu põik	1815	59.28139	26.41807
+Tartu põik	462	58.84892	26.91884
+Tartu raudteejaam	254	58.37401	26.70610
+Tartu tagapõllu	1992	58.89778	24.85838
+Tartu teepiirkond	2116	58.38718	26.66439
+Tartu terminal	3708	58.46138	26.65467
+Tartu terminal/1	3708	58.46065	26.65302
+Tartu terminal/2	3708	58.46157	26.65414
+Tartu tn 1	161	59.33807	26.35958
+Tartu tn 1	2	58.36543	25.59693
+Tartu tn 1	308	58.31297	26.54658
+Tartu tn 1	311	57.85201	27.00307
+Tartu tn 1	377	58.00303	25.92375
+Tartu tn 1	380	58.27683	26.53586
+Tartu tn 1	462	58.84765	26.94588
+Tartu tn 1	612	58.28415	27.04189
+Tartu tn 1	639	58.62718	25.55887
+Tartu tn 10	161	59.33705	26.35946
+Tartu tn 10	308	58.31328	26.55045
+Tartu tn 10	311	57.85113	27.00099
+Tartu tn 10	377	58.00417	25.92532
+Tartu tn 10	380	58.27895	26.53771
+Tartu tn 10	462	58.84720	26.94486
+Tartu tn 10	612	58.28463	27.04306
+Tartu tn 10	639	58.62723	25.56655
+Tartu tn 10	785	57.78098	26.03065
+Tartu tn 100	2	58.36295	25.63077
+Tartu tn 101	2	58.36419	25.61731
+Tartu tn 101	462	58.84901	26.91275
+Tartu tn 101	785	57.78824	26.04679
+Tartu tn 102	2	58.36281	25.63280
+Tartu tn 103	2	58.36423	25.61744
+Tartu tn 103	462	58.84873	26.91221
+Tartu tn 103	785	57.78872	26.04665
+Tartu tn 105	2	58.36412	25.61788
+Tartu tn 105	462	58.84870	26.91146
+Tartu tn 105	785	57.78879	26.04719
+Tartu tn 105/1	785	57.78877	26.04727
+Tartu tn 107	2	58.36435	25.61804
+Tartu tn 107	462	58.84966	26.91119
+Tartu tn 107	785	57.78897	26.04750
+Tartu tn 109	2	58.36437	25.61833
+Tartu tn 109	785	57.78926	26.04798
+Tartu tn 11	161	59.33662	26.36055
+Tartu tn 11	2	58.36512	25.60032
+Tartu tn 11	308	58.31185	26.55112
+Tartu tn 11	311	57.84930	26.99947
+Tartu tn 11	377	58.00444	25.92776
+Tartu tn 11	380	58.27892	26.53960
+Tartu tn 11	462	58.84885	26.94118
+Tartu tn 11	612	58.28206	27.04736
+Tartu tn 11	785	57.78184	26.03103
+Tartu tn 11/2	311	57.84922	26.99944
+Tartu tn 111	2	58.36435	25.61881
+Tartu tn 111	785	57.78948	26.04838
+Tartu tn 113	2	58.36438	25.61933
+Tartu tn 115	2	58.36440	25.61965
+Tartu tn 117	2	58.36455	25.62029
+Tartu tn 119	2	58.36481	25.62088
+Tartu tn 119a	2	58.36469	25.62075
+Tartu tn 11a	612	58.28276	27.04713
+Tartu tn 12	161	59.33679	26.35965
+Tartu tn 12	308	58.31367	26.55001
+Tartu tn 12	311	57.85091	27.00071
+Tartu tn 12	377	58.00424	25.92569
+Tartu tn 12	380	58.27922	26.53822
+Tartu tn 12	462	58.84705	26.94368
+Tartu tn 12	612	58.28458	27.04406
+Tartu tn 12	639	58.62802	25.56832
+Tartu tn 12	785	57.78120	26.03104
+Tartu tn 123	2	58.36563	25.62669
+Tartu tn 125	2	58.36454	25.62736
+Tartu tn 127	2	58.36519	25.63296
+Tartu tn 12a	308	58.31368	26.55221
+Tartu tn 12a	462	58.84741	26.94224
+Tartu tn 12a/1	462	58.84745	26.94223
+Tartu tn 12b	462	58.84670	26.94353
+Tartu tn 13	161	59.33624	26.36075
+Tartu tn 13	308	58.31175	26.55247
+Tartu tn 13	311	57.84918	26.99923
+Tartu tn 13	377	58.00471	25.92803
+Tartu tn 13	380	58.27912	26.54027
+Tartu tn 13	462	58.84905	26.93971
+Tartu tn 13	612	58.28166	27.04785
+Tartu tn 13	785	57.78196	26.03114
+Tartu tn 13a	308	58.31146	26.55212
+Tartu tn 13b	308	58.31074	26.55201
+Tartu tn 14	161	59.33664	26.35964
+Tartu tn 14	2	58.36465	25.60078
+Tartu tn 14	308	58.31400	26.55036
+Tartu tn 14	311	57.85073	27.00015
+Tartu tn 14	377	58.00466	25.92641
+Tartu tn 14	380	58.27986	26.54064
+Tartu tn 14	462	58.84751	26.94078
+Tartu tn 14	612	58.28461	27.04469
+Tartu tn 14	785	57.78128	26.03112
+Tartu tn 14/1	462	58.84773	26.94099
+Tartu tn 14/2	462	58.84758	26.94079
+Tartu tn 14a	308	58.31463	26.55146
+Tartu tn 14a	377	58.00463	25.92605
+Tartu tn 14a	380	58.27985	26.53954
+Tartu tn 15	161	59.33557	26.36095
+Tartu tn 15	2	58.36483	25.60126
+Tartu tn 15	311	57.84889	26.99895
+Tartu tn 15	377	58.00499	25.92857
+Tartu tn 15	380	58.27933	26.54058
+Tartu tn 15	462	58.84882	26.93979
+Tartu tn 15	612	58.28129	27.04678
+Tartu tn 15	785	57.78217	26.03118
+Tartu tn 15a	2	58.36472	25.60189
+Tartu tn 15a	311	57.84906	26.99900
+Tartu tn 15a	377	58.00560	25.92938
+Tartu tn 15a	462	58.84885	26.93972
+Tartu tn 15b	2	58.36500	25.60154
+Tartu tn 15c	2	58.36497	25.60174
+Tartu tn 15d	2	58.36499	25.60137
+Tartu tn 16	161	59.33615	26.35986
+Tartu tn 16	2	58.36456	25.60127
+Tartu tn 16	311	57.85039	26.99966
+Tartu tn 16	377	58.00492	25.92678
+Tartu tn 16	380	58.28016	26.54171
+Tartu tn 16	462	58.84757	26.93997
+Tartu tn 16	612	58.28390	27.04506
+Tartu tn 16	785	57.78132	26.03164
+Tartu tn 16/1	462	58.84778	26.93992
+Tartu tn 17	2	58.36448	25.60226
+Tartu tn 17	311	57.84898	26.99845
+Tartu tn 17	377	58.00563	25.92996
+Tartu tn 17	380	58.27946	26.54104
+Tartu tn 17	462	58.84872	26.93938
+Tartu tn 17	612	58.28089	27.04959
+Tartu tn 18	161	59.33562	26.36014
+Tartu tn 18	2	58.36437	25.60132
+Tartu tn 18	311	57.85015	26.99931
+Tartu tn 18	377	58.00507	25.92713
+Tartu tn 18	380	58.28036	26.54246
+Tartu tn 18	462	58.84803	26.93970
+Tartu tn 18	612	58.28405	27.04543
+Tartu tn 18	785	57.78143	26.03194
+Tartu tn 18a	161	59.33577	26.35983
+Tartu tn 18a	462	58.84770	26.93927
+Tartu tn 18b	161	59.33555	26.36007
+Tartu tn 18b	462	58.84747	26.93939
+Tartu tn 18c	462	58.84820	26.93905
+Tartu tn 19	2	58.36419	25.60311
+Tartu tn 19	311	57.84887	26.99831
+Tartu tn 19	377	58.00588	25.93081
+Tartu tn 19	380	58.27980	26.54196
+Tartu tn 19	462	58.84975	26.93943
+Tartu tn 19	612	58.28203	27.04857
+Tartu tn 19	785	57.78213	26.03248
+Tartu tn 19a	2	58.36439	25.60334
+Tartu tn 19b	2	58.36448	25.60394
+Tartu tn 19c	2	58.36418	25.60378
+Tartu tn 19d	2	58.36419	25.60322
+Tartu tn 1a	2	58.36526	25.59733
+Tartu tn 1a	377	58.00300	25.92435
+Tartu tn 1a	462	58.84816	26.94591
+Tartu tn 1a	639	58.62656	25.55639
+Tartu tn 1a/1	2	58.36527	25.59758
+Tartu tn 1b	2	58.36545	25.59734
+Tartu tn 1b	462	58.84783	26.94622
+Tartu tn 1b	639	58.62688	25.55824
+Tartu tn 1c	2	58.36543	25.59764
+Tartu tn 1c	462	58.84826	26.94540
+Tartu tn 1d	639	58.62703	25.55627
+Tartu tn 1e	639	58.62721	25.55696
+Tartu tn 2	161	59.33809	26.35878
+Tartu tn 2	2	58.36496	25.59714
+Tartu tn 2	308	58.31358	26.54720
+Tartu tn 2	311	57.85230	27.00237
+Tartu tn 2	377	58.00295	25.92262
+Tartu tn 2	380	58.27747	26.53550
+Tartu tn 2	462	58.84714	26.94724
+Tartu tn 2	612	58.28679	27.03585
+Tartu tn 2	639	58.62644	25.56170
+Tartu tn 2	785	57.77931	26.02702
+Tartu tn 2/1	311	57.85244	27.00222
+Tartu tn 20	161	59.33536	26.36016
+Tartu tn 20	2	58.36434	25.60202
+Tartu tn 20	311	57.84980	26.99908
+Tartu tn 20	377	58.00513	25.92745
+Tartu tn 20	380	58.28057	26.54339
+Tartu tn 20	462	58.84806	26.93865
+Tartu tn 20	612	58.28391	27.04586
+Tartu tn 20	785	57.78170	26.03207
+Tartu tn 20a	161	59.33519	26.36044
+Tartu tn 20a	377	58.00549	25.92810
+Tartu tn 21	2	58.36408	25.60343
+Tartu tn 21	311	57.84874	26.99802
+Tartu tn 21	377	58.00610	25.93105
+Tartu tn 21	380	58.27977	26.54269
+Tartu tn 21	462	58.84874	26.93899
+Tartu tn 21	612	58.28248	27.04815
+Tartu tn 21	785	57.78245	26.03283
+Tartu tn 21a	2	58.36406	25.60381
+Tartu tn 22	161	59.33499	26.36034
+Tartu tn 22	2	58.36413	25.60247
+Tartu tn 22	311	57.84965	26.99849
+Tartu tn 22	377	58.00641	25.93024
+Tartu tn 22	380	58.28188	26.54994
+Tartu tn 22	462	58.84808	26.93846
+Tartu tn 22	612	58.28360	27.04628
+Tartu tn 22	785	57.78171	26.03271
+Tartu tn 22/1	311	57.84958	26.99885
+Tartu tn 22/2	311	57.84949	26.99875
+Tartu tn 22/3	311	57.84972	26.99814
+Tartu tn 22a	161	59.33482	26.36064
+Tartu tn 22a	462	58.84809	26.93854
+Tartu tn 22a	612	58.28383	27.04677
+Tartu tn 23	161	59.33452	26.36153
+Tartu tn 23	311	57.84776	26.99689
+Tartu tn 23	377	58.00628	25.93174
+Tartu tn 23	380	58.28000	26.54348
+Tartu tn 23	462	58.84916	26.93851
+Tartu tn 23	612	58.28275	27.04847
+Tartu tn 23	785	57.78257	26.03328
+Tartu tn 23a	161	59.33461	26.36170
+Tartu tn 23b	161	59.33459	26.36192
+Tartu tn 24	161	59.33432	26.36081
+Tartu tn 24	2	58.36384	25.60307
+Tartu tn 24	311	57.84934	26.99841
+Tartu tn 24	377	58.00667	25.93064
+Tartu tn 24	462	58.84800	26.93803
+Tartu tn 24	612	58.28365	27.04732
+Tartu tn 24	785	57.78194	26.03273
+Tartu tn 24a	2	58.36396	25.60269
+Tartu tn 25	161	59.33398	26.36215
+Tartu tn 25	2	58.36430	25.60544
+Tartu tn 25	311	57.84764	26.99630
+Tartu tn 25	377	58.00666	25.93253
+Tartu tn 25	380	58.28007	26.54404
+Tartu tn 25	462	58.84969	26.93826
+Tartu tn 25	612	58.28236	27.04907
+Tartu tn 25	785	57.78268	26.03361
+Tartu tn 25a	612	58.28216	27.04931
+Tartu tn 26	161	59.33411	26.36079
+Tartu tn 26	2	58.36386	25.60331
+Tartu tn 26	311	57.84922	26.99790
+Tartu tn 26	377	58.00671	25.93085
+Tartu tn 26	380	58.28196	26.55100
+Tartu tn 26	462	58.84823	26.93804
+Tartu tn 26	612	58.28422	27.04844
+Tartu tn 26	785	57.78201	26.03295
+Tartu tn 26a	161	59.33395	26.36082
+Tartu tn 27	161	59.33371	26.36194
+Tartu tn 27	2	58.36396	25.60593
+Tartu tn 27	377	58.00708	25.93342
+Tartu tn 27	380	58.27989	26.54441
+Tartu tn 27	462	58.84866	26.93816
+Tartu tn 27	612	58.28209	27.04980
+Tartu tn 27	785	57.78273	26.03384
+Tartu tn 27a	2	58.36414	25.60577
+Tartu tn 27a	377	58.00723	25.93320
+Tartu tn 27a	380	58.28038	26.54500
+Tartu tn 27a	612	58.28207	27.05027
+Tartu tn 28	161	59.33375	26.36119
+Tartu tn 28	2	58.36374	25.60361
+Tartu tn 28	311	57.84894	26.99765
+Tartu tn 28	377	58.00685	25.93119
+Tartu tn 28	462	58.84813	26.93785
+Tartu tn 28	612	58.28381	27.04859
+Tartu tn 28	785	57.78217	26.03354
+Tartu tn 28a	2	58.36362	25.60397
+Tartu tn 28a	311	57.84924	26.99718
+Tartu tn 29	161	59.33308	26.36238
+Tartu tn 29	2	58.36378	25.60627
+Tartu tn 29	311	57.84721	26.99592
+Tartu tn 29	377	58.00752	25.93383
+Tartu tn 29	462	58.84856	26.93791
+Tartu tn 29	612	58.28154	27.05305
+Tartu tn 29	785	57.78279	26.03406
+Tartu tn 29a	311	57.84722	26.99582
+Tartu tn 29a	377	58.00750	25.93363
+Tartu tn 29a	462	58.84883	26.93781
+Tartu tn 2a	1291	57.85303	27.00243
+Tartu tn 2a	377	58.00311	25.92251
+Tartu tn 2a	639	58.62674	25.56247
+Tartu tn 2a	785	57.77903	26.02777
+Tartu tn 2b	639	58.62660	25.56066
+Tartu tn 3	2	58.36542	25.59800
+Tartu tn 3	308	58.31225	26.54744
+Tartu tn 3	311	57.85181	27.00279
+Tartu tn 3	377	58.00386	25.92630
+Tartu tn 3	380	58.27726	26.53714
+Tartu tn 3	462	58.84795	26.94481
+Tartu tn 3	612	58.28331	27.04584
+Tartu tn 3	639	58.62747	25.56073
+Tartu tn 3	785	57.78115	26.02908
+Tartu tn 30	161	59.33351	26.36138
+Tartu tn 30	2	58.36380	25.60396
+Tartu tn 30	311	57.84863	26.99722
+Tartu tn 30	377	58.00715	25.93164
+Tartu tn 30	462	58.84799	26.93767
+Tartu tn 30	612	58.28338	27.04816
+Tartu tn 30	785	57.78220	26.03404
+Tartu tn 30a	462	58.84799	26.93714
+Tartu tn 31	161	59.33289	26.36285
+Tartu tn 31	2	58.36352	25.60683
+Tartu tn 31	311	57.84700	26.99551
+Tartu tn 31	377	58.00764	25.93451
+Tartu tn 31	462	58.84866	26.93759
+Tartu tn 31	612	58.28135	27.05585
+Tartu tn 31	785	57.78287	26.03425
+Tartu tn 31a	161	59.33289	26.36285
+Tartu tn 31a	2	58.36338	25.60745
+Tartu tn 31a	311	57.84671	26.99561
+Tartu tn 31b	311	57.84682	26.99571
+Tartu tn 32	161	59.33314	26.36154
+Tartu tn 32	2	58.36378	25.60445
+Tartu tn 32	377	58.00728	25.93220
+Tartu tn 32	462	58.84773	26.93682
+Tartu tn 32	612	58.28325	27.04886
+Tartu tn 32	785	57.78243	26.03471
+Tartu tn 32/1	612	58.28333	27.04900
+Tartu tn 32/2	612	58.28314	27.04837
+Tartu tn 32a	612	58.28294	27.04924
+Tartu tn 32a	785	57.78229	26.03487
+Tartu tn 32b	2	58.36369	25.60483
+Tartu tn 33	161	59.33273	26.36311
+Tartu tn 33	2	58.36326	25.60771
+Tartu tn 33	311	57.84651	26.99491
+Tartu tn 33	377	58.00838	25.93690
+Tartu tn 33	462	58.84857	26.93721
+Tartu tn 33	612	58.28076	27.05693
+Tartu tn 33	785	57.78293	26.03490
+Tartu tn 33a	2	58.36341	25.60798
+Tartu tn 33a	377	58.00902	25.93697
+Tartu tn 33a	462	58.84839	26.93718
+Tartu tn 34	161	59.33264	26.36182
+Tartu tn 34	2	58.36371	25.60508
+Tartu tn 34	311	57.84732	26.99476
+Tartu tn 34	377	58.00735	25.93253
+Tartu tn 34	462	58.84793	26.93569
+Tartu tn 34	612	58.28384	27.05343
+Tartu tn 34	785	57.78264	26.03733
+Tartu tn 34a	311	57.84702	26.99434
+Tartu tn 34a	462	58.84719	26.93651
+Tartu tn 34a	612	58.28313	27.05358
+Tartu tn 35	161	59.33219	26.36335
+Tartu tn 35	2	58.36301	25.60805
+Tartu tn 35	311	57.84657	26.99459
+Tartu tn 35	377	58.00939	25.93760
+Tartu tn 35	612	58.28017	27.05829
+Tartu tn 35	785	57.78327	26.03483
+Tartu tn 35/2	311	57.84636	26.99457
+Tartu tn 35a	311	57.84616	26.99475
+Tartu tn 35b	612	58.28012	27.05923
+Tartu tn 36	161	59.33245	26.36195
+Tartu tn 36	2	58.36368	25.60535
+Tartu tn 36	377	58.00937	25.93572
+Tartu tn 36	462	58.84771	26.93504
+Tartu tn 36	612	58.28234	27.05430
+Tartu tn 36	785	57.78345	26.03832
+Tartu tn 36a	161	59.33236	26.36215
+Tartu tn 37	161	59.33172	26.36369
+Tartu tn 37	2	58.36276	25.60858
+Tartu tn 37	311	57.84627	26.99416
+Tartu tn 37	377	58.00981	25.93873
+Tartu tn 37	612	58.27941	27.06014
+Tartu tn 37	785	57.78338	26.03517
+Tartu tn 37a	2	58.36311	25.60831
+Tartu tn 38	161	59.33198	26.36235
+Tartu tn 38	2	58.36362	25.60556
+Tartu tn 38	462	58.84764	26.93357
+Tartu tn 38	612	58.28040	27.05942
+Tartu tn 38	785	57.78355	26.03881
+Tartu tn 38/1	462	58.84770	26.93358
+Tartu tn 38a	161	59.33173	26.36266
+Tartu tn 38a	2	58.36350	25.60593
+Tartu tn 38a	462	58.84740	26.93410
+Tartu tn 38b	462	58.84759	26.93400
+Tartu tn 38b/2	462	58.84749	26.93383
+Tartu tn 39	161	59.33140	26.36356
+Tartu tn 39	2	58.36274	25.60886
+Tartu tn 39	377	58.00642	25.93866
+Tartu tn 39	462	58.84876	26.93624
+Tartu tn 39	612	58.27858	27.05964
+Tartu tn 39	785	57.78347	26.03554
+Tartu tn 3a	2	58.36553	25.59786
+Tartu tn 3a	311	57.85204	27.00273
+Tartu tn 3a	380	58.27724	26.53632
+Tartu tn 3a	462	58.84776	26.94559
+Tartu tn 3a	612	58.28284	27.04669
+Tartu tn 3a/1	462	58.84752	26.94395
+Tartu tn 4	2	58.36496	25.59782
+Tartu tn 4	308	58.31351	26.54787
+Tartu tn 4	311	57.85202	27.00163
+Tartu tn 4	377	58.00308	25.92293
+Tartu tn 4	380	58.27793	26.53630
+Tartu tn 4	462	58.84706	26.94677
+Tartu tn 4	612	58.28537	27.04017
+Tartu tn 4	639	58.62738	25.56399
+Tartu tn 4	785	57.78012	26.02756
+Tartu tn 40	161	59.33117	26.36275
+Tartu tn 40	2	58.36329	25.60626
+Tartu tn 40	311	57.84668	26.99398
+Tartu tn 40	462	58.84760	26.93314
+Tartu tn 40	612	58.28015	27.06071
+Tartu tn 40	785	57.78367	26.03922
+Tartu tn 40/1	377	58.01015	25.93658
+Tartu tn 40/2	377	58.01024	25.93674
+Tartu tn 40/3	377	58.01023	25.93709
+Tartu tn 40/4	377	58.01041	25.93705
+Tartu tn 40/5	377	58.01050	25.93720
+Tartu tn 40/6	377	58.01056	25.93754
+Tartu tn 40a	2	58.36339	25.60618
+Tartu tn 41	161	59.33103	26.36382
+Tartu tn 41	2	58.36282	25.60906
+Tartu tn 41	377	58.01033	25.93961
+Tartu tn 41	462	58.84831	26.93629
+Tartu tn 41	785	57.78335	26.03631
+Tartu tn 42	161	59.33098	26.36269
+Tartu tn 42	2	58.36314	25.60649
+Tartu tn 42	311	57.84635	26.99337
+Tartu tn 42	377	58.01072	25.93776
+Tartu tn 42	462	58.84758	26.93281
+Tartu tn 42	785	57.78377	26.03968
+Tartu tn 42a	2	58.36319	25.60642
+Tartu tn 42b	161	59.33078	26.36308
+Tartu tn 43	161	59.33075	26.36408
+Tartu tn 43	462	58.84829	26.93539
+Tartu tn 43	785	57.78355	26.03677
+Tartu tn 43a	161	59.33041	26.36404
+Tartu tn 43a	2	58.36316	25.60893
+Tartu tn 44	161	59.33046	26.36309
+Tartu tn 44	2	58.36299	25.60680
+Tartu tn 44	311	57.84602	26.99307
+Tartu tn 44	462	58.84772	26.93250
+Tartu tn 44	785	57.78388	26.04003
+Tartu tn 44a	161	59.33052	26.36275
+Tartu tn 44a	2	58.36309	25.60705
+Tartu tn 44a	311	57.84614	26.99319
+Tartu tn 44a	785	57.78399	26.04021
+Tartu tn 44b	161	59.33042	26.36242
+Tartu tn 44c	161	59.33057	26.36213
+Tartu tn 45	161	59.33002	26.36414
+Tartu tn 45	2	58.36283	25.60939
+Tartu tn 45	311	57.84533	26.99295
+Tartu tn 45	462	58.84819	26.93428
+Tartu tn 45	785	57.78380	26.03704
+Tartu tn 45a	161	59.32976	26.36399
+Tartu tn 45a	462	58.84814	26.93334
+Tartu tn 46	161	59.33018	26.36295
+Tartu tn 46	2	58.36290	25.60717
+Tartu tn 46	311	57.84565	26.99222
+Tartu tn 46	462	58.84752	26.93212
+Tartu tn 46	785	57.78409	26.04056
+Tartu tn 47	161	59.32953	26.36407
+Tartu tn 47	2	58.36312	25.60982
+Tartu tn 47	311	57.84502	26.99301
+Tartu tn 47	462	58.84797	26.93271
+Tartu tn 47	612	58.27735	27.06765
+Tartu tn 47	785	57.78373	26.03769
+Tartu tn 47a	161	59.32929	26.36396
+Tartu tn 47a	311	57.84469	26.99367
+Tartu tn 48	161	59.32969	26.36299
+Tartu tn 48	2	58.36276	25.60754
+Tartu tn 48	311	57.84545	26.99184
+Tartu tn 48	462	58.84759	26.93187
+Tartu tn 48	785	57.78436	26.04066
+Tartu tn 49	161	59.32906	26.36410
+Tartu tn 49	2	58.36291	25.60986
+Tartu tn 49	311	57.84492	26.99185
+Tartu tn 49	462	58.84814	26.93248
+Tartu tn 49	785	57.78413	26.03776
+Tartu tn 49a	462	58.84882	26.93286
+Tartu tn 49a	785	57.78403	26.03817
+Tartu tn 4a	2	58.36496	25.59739
+Tartu tn 4a	377	58.00332	25.92273
+Tartu tn 4a	380	58.27844	26.53670
+Tartu tn 4a	462	58.84720	26.94644
+Tartu tn 4a	785	57.77988	26.02794
+Tartu tn 4b	377	58.00324	25.92286
+Tartu tn 4b	462	58.84711	26.94620
+Tartu tn 4c	2	58.36478	25.59737
+Tartu tn 5	161	59.33773	26.36049
+Tartu tn 5	2	58.36520	25.59836
+Tartu tn 5	308	58.31251	26.54823
+Tartu tn 5	311	57.85153	27.00265
+Tartu tn 5	377	58.00409	25.92684
+Tartu tn 5	462	58.84774	26.94286
+Tartu tn 5	612	58.28259	27.04562
+Tartu tn 5	639	58.62854	25.56436
+Tartu tn 5	785	57.78156	26.03007
+Tartu tn 5/1	161	59.33764	26.35990
+Tartu tn 5/2	161	59.33765	26.36021
+Tartu tn 50	161	59.32934	26.36301
+Tartu tn 50	2	58.36234	25.60894
+Tartu tn 50	311	57.84507	26.99142
+Tartu tn 50	462	58.84772	26.93121
+Tartu tn 50	785	57.78438	26.04124
+Tartu tn 50a	161	59.32918	26.36331
+Tartu tn 50a	2	58.36257	25.60906
+Tartu tn 50b	161	59.32913	26.36283
+Tartu tn 50b	2	58.36259	25.60985
+Tartu tn 51	161	59.32879	26.36416
+Tartu tn 51	2	58.36342	25.60973
+Tartu tn 51	311	57.84465	26.99152
+Tartu tn 51	462	58.84823	26.93301
+Tartu tn 51	785	57.78416	26.03814
+Tartu tn 51a	311	57.84470	26.99168
+Tartu tn 52	161	59.32886	26.36325
+Tartu tn 52	2	58.36269	25.61083
+Tartu tn 52	311	57.84494	26.99115
+Tartu tn 52	462	58.84774	26.93040
+Tartu tn 52	785	57.78456	26.04160
+Tartu tn 52/1	161	59.32892	26.36317
+Tartu tn 52a	161	59.32884	26.36281
+Tartu tn 52a	2	58.36260	25.61056
+Tartu tn 53	161	59.32831	26.36417
+Tartu tn 53	2	58.36343	25.60991
+Tartu tn 53	311	57.84453	26.99217
+Tartu tn 53	462	58.84799	26.93225
+Tartu tn 53	785	57.78430	26.03852
+Tartu tn 54	161	59.32858	26.36341
+Tartu tn 54	462	58.84765	26.92993
+Tartu tn 54	785	57.78481	26.04198
+Tartu tn 54a	161	59.32839	26.36342
+Tartu tn 55	161	59.32780	26.36507
+Tartu tn 55	2	58.36351	25.60997
+Tartu tn 55	311	57.84423	26.99190
+Tartu tn 55	462	58.84828	26.93176
+Tartu tn 55	785	57.78438	26.03888
+Tartu tn 55a	2	58.36351	25.60997
+Tartu tn 55a	311	57.84401	26.99168
+Tartu tn 55a	462	58.84825	26.93148
+Tartu tn 55b	311	57.84392	26.99191
+Tartu tn 55b	462	58.84857	26.93153
+Tartu tn 56	161	59.32802	26.36326
+Tartu tn 56	2	58.36277	25.61137
+Tartu tn 56	462	58.84795	26.92965
+Tartu tn 56	785	57.78512	26.04199
+Tartu tn 56a	161	59.32772	26.36331
+Tartu tn 56b	161	59.32758	26.36277
+Tartu tn 57	161	59.32745	26.36422
+Tartu tn 57	311	57.84452	26.99119
+Tartu tn 57	462	58.84814	26.93111
+Tartu tn 57	785	57.78447	26.03908
+Tartu tn 58	161	59.32713	26.36283
+Tartu tn 58	2	58.36287	25.61196
+Tartu tn 58	462	58.84819	26.92929
+Tartu tn 58	785	57.78515	26.04260
+Tartu tn 58a	161	59.32672	26.36346
+Tartu tn 58b	161	59.32660	26.36281
+Tartu tn 59	161	59.32718	26.36451
+Tartu tn 59	311	57.84429	26.99114
+Tartu tn 59	462	58.84873	26.92987
+Tartu tn 59	785	57.78478	26.03928
+Tartu tn 59a	161	59.32718	26.36509
+Tartu tn 59a	462	58.84850	26.93099
+Tartu tn 5a	2	58.36540	25.59881
+Tartu tn 5a	311	57.85121	27.00186
+Tartu tn 5a	462	58.84787	26.94206
+Tartu tn 5a	639	58.62810	25.56356
+Tartu tn 5a	785	57.78142	26.02987
+Tartu tn 5b	2	58.36560	25.59849
+Tartu tn 5b	639	58.62839	25.56513
+Tartu tn 5c	2	58.36544	25.59833
+Tartu tn 5c	639	58.62969	25.56504
+Tartu tn 5d	2	58.36534	25.59852
+Tartu tn 6	2	58.36487	25.59866
+Tartu tn 6	308	58.31392	26.54909
+Tartu tn 6	311	57.85163	27.00114
+Tartu tn 6	377	58.00349	25.92280
+Tartu tn 6	380	58.27864	26.53723
+Tartu tn 6	462	58.84731	26.94587
+Tartu tn 6	612	58.28555	27.04233
+Tartu tn 6	639	58.62730	25.56349
+Tartu tn 6	785	57.78093	26.02965
+Tartu tn 6/1	377	58.00327	25.92312
+Tartu tn 60	161	59.32652	26.36367
+Tartu tn 60	462	58.84854	26.92847
+Tartu tn 60	785	57.78533	26.04288
+Tartu tn 61	161	59.32665	26.36581
+Tartu tn 61	2	58.36328	25.61109
+Tartu tn 61	462	58.84876	26.92934
+Tartu tn 61	785	57.78469	26.03988
+Tartu tn 62	161	59.32623	26.36390
+Tartu tn 62	462	58.84852	26.92693
+Tartu tn 62	785	57.78563	26.04284
+Tartu tn 63	2	58.36355	25.61107
+Tartu tn 63	462	58.84870	26.92884
+Tartu tn 63	785	57.78480	26.04050
+Tartu tn 63a	2	58.36355	25.61107
+Tartu tn 63a	462	58.84923	26.92672
+Tartu tn 64	161	59.32602	26.36409
+Tartu tn 64	2	58.36341	25.61572
+Tartu tn 64	462	58.84814	26.92469
+Tartu tn 64	785	57.78584	26.04321
+Tartu tn 64a	462	58.84784	26.92467
+Tartu tn 64b	462	58.84789	26.92446
+Tartu tn 65	2	58.36332	25.61143
+Tartu tn 65	462	58.84896	26.92649
+Tartu tn 65	785	57.78500	26.04078
+Tartu tn 65a	462	58.84899	26.92633
+Tartu tn 66	161	59.32575	26.36433
+Tartu tn 66	2	58.36340	25.61623
+Tartu tn 66	462	58.84802	26.92364
+Tartu tn 66	785	57.78619	26.04383
+Tartu tn 66a	462	58.84776	26.92405
+Tartu tn 67	2	58.36329	25.61224
+Tartu tn 67	462	58.84886	26.92575
+Tartu tn 67	785	57.78526	26.04112
+Tartu tn 68	161	59.32556	26.36451
+Tartu tn 68	2	58.36346	25.61659
+Tartu tn 68	462	58.84825	26.91996
+Tartu tn 68	785	57.78623	26.04448
+Tartu tn 68a	2	58.36358	25.61692
+Tartu tn 68a	462	58.84766	26.92194
+Tartu tn 68b	2	58.36380	25.61724
+Tartu tn 68b	462	58.84752	26.92173
+Tartu tn 68c	462	58.84778	26.92117
+Tartu tn 68d	462	58.84793	26.92288
+Tartu tn 68e	462	58.84819	26.92044
+Tartu tn 69	2	58.36338	25.61237
+Tartu tn 69	462	58.84887	26.92521
+Tartu tn 69	785	57.78558	26.04181
+Tartu tn 6a	2	58.36488	25.59826
+Tartu tn 6a	311	57.85180	27.00176
+Tartu tn 6a	462	58.84701	26.94577
+Tartu tn 6a	639	58.62727	25.56482
+Tartu tn 6a	785	57.78078	26.02916
+Tartu tn 6a/1	462	58.84718	26.94573
+Tartu tn 6b	639	58.62706	25.56347
+Tartu tn 6b	785	57.78034	26.02869
+Tartu tn 6c	785	57.78015	26.03061
+Tartu tn 7	161	59.33726	26.36034
+Tartu tn 7	2	58.36523	25.59919
+Tartu tn 7	308	58.31182	26.54824
+Tartu tn 7	377	58.00411	25.92721
+Tartu tn 7	380	58.27787	26.53724
+Tartu tn 7	462	58.84817	26.94174
+Tartu tn 7	612	58.28260	27.04636
+Tartu tn 7	639	58.62921	25.56784
+Tartu tn 7	785	57.78188	26.03013
+Tartu tn 70	161	59.32524	26.36487
+Tartu tn 70	2	58.36386	25.61782
+Tartu tn 70	462	58.84836	26.91649
+Tartu tn 70	785	57.78650	26.04458
+Tartu tn 70a	462	58.84852	26.91767
+Tartu tn 71	2	58.36335	25.61283
+Tartu tn 71	462	58.84881	26.92498
+Tartu tn 71	785	57.78576	26.04193
+Tartu tn 71a	2	58.36349	25.61264
+Tartu tn 72	2	58.36383	25.61881
+Tartu tn 72	462	58.84827	26.91624
+Tartu tn 72	785	57.78656	26.04502
+Tartu tn 73	2	58.36366	25.61329
+Tartu tn 73	462	58.84848	26.92377
+Tartu tn 73	785	57.78596	26.04228
+Tartu tn 74	2	58.36391	25.61930
+Tartu tn 74	462	58.84833	26.91486
+Tartu tn 74	785	57.78676	26.04538
+Tartu tn 74a	462	58.84866	26.91410
+Tartu tn 75	2	58.36369	25.61347
+Tartu tn 75	462	58.84871	26.92325
+Tartu tn 75	785	57.78597	26.04281
+Tartu tn 76	2	58.36404	25.61969
+Tartu tn 76	785	57.78704	26.04576
+Tartu tn 77	2	58.36377	25.61367
+Tartu tn 77	462	58.84843	26.92288
+Tartu tn 77	785	57.78646	26.04310
+Tartu tn 77a	462	58.84834	26.92287
+Tartu tn 78	2	58.36408	25.61988
+Tartu tn 78	785	57.78719	26.04613
+Tartu tn 79	2	58.36380	25.61405
+Tartu tn 79	462	58.84841	26.92242
+Tartu tn 79	785	57.78750	26.04067
+Tartu tn 79a	462	58.84831	26.92248
+Tartu tn 79a	785	57.78688	26.04168
+Tartu tn 79b	785	57.78675	26.04162
+Tartu tn 79c	785	57.78697	26.04136
+Tartu tn 79d	785	57.78712	26.04099
+Tartu tn 79e	785	57.78734	26.04164
+Tartu tn 79f	785	57.78721	26.04229
+Tartu tn 79g	785	57.78723	26.04021
+Tartu tn 7a	2	58.36530	25.59895
+Tartu tn 7a	380	58.27840	26.53857
+Tartu tn 7a	462	58.84892	26.94283
+Tartu tn 7a	639	58.62874	25.56873
+Tartu tn 7a	785	57.78188	26.03013
+Tartu tn 7a/1	462	58.84880	26.94308
+Tartu tn 7b	2	58.36530	25.59895
+Tartu tn 7b	462	58.84844	26.94244
+Tartu tn 7c	2	58.36530	25.59895
+Tartu tn 7c	462	58.84874	26.94192
+Tartu tn 7d	2	58.36550	25.59911
+Tartu tn 8	161	59.33739	26.35896
+Tartu tn 8	2	58.36487	25.59901
+Tartu tn 8	308	58.31295	26.55020
+Tartu tn 8	311	57.85141	27.00099
+Tartu tn 8	380	58.27886	26.53772
+Tartu tn 8	462	58.84701	26.94520
+Tartu tn 8	612	58.28494	27.04203
+Tartu tn 8	639	58.62784	25.56705
+Tartu tn 8	785	57.78101	26.03012
+Tartu tn 8/1	380	58.27899	26.53722
+Tartu tn 80	2	58.36413	25.62061
+Tartu tn 80	785	57.78742	26.04670
+Tartu tn 80a	2	58.36403	25.62064
+Tartu tn 80b	2	58.36412	25.62033
+Tartu tn 81	462	58.84838	26.92208
+Tartu tn 81	785	57.78691	26.04363
+Tartu tn 81a	2	58.36374	25.61427
+Tartu tn 81a	785	57.78742	26.04287
+Tartu tn 82	2	58.36427	25.62093
+Tartu tn 83	2	58.36391	25.61468
+Tartu tn 83	462	58.84839	26.92144
+Tartu tn 83	785	57.78699	26.04395
+Tartu tn 83a	462	58.84840	26.92095
+Tartu tn 84	2	58.36449	25.62134
+Tartu tn 84	785	57.78892	26.04937
+Tartu tn 85	2	58.36396	25.61498
+Tartu tn 85	462	58.84864	26.92080
+Tartu tn 85	785	57.78724	26.04424
+Tartu tn 86	2	58.36433	25.62158
+Tartu tn 86a	2	58.36445	25.62175
+Tartu tn 87	2	58.36401	25.61528
+Tartu tn 87	462	58.84879	26.92034
+Tartu tn 87	785	57.78736	26.04443
+Tartu tn 88	2	58.36438	25.62231
+Tartu tn 88a	2	58.36438	25.62231
+Tartu tn 89	2	58.36383	25.61568
+Tartu tn 89	462	58.84896	26.91965
+Tartu tn 89	785	57.78750	26.04467
+Tartu tn 89/1	462	58.84876	26.91973
+Tartu tn 89/2	462	58.84892	26.91973
+Tartu tn 89a	2	58.36396	25.61584
+Tartu tn 89b	2	58.36430	25.61548
+Tartu tn 8a	161	59.33739	26.35896
+Tartu tn 8a	2	58.36487	25.59901
+Tartu tn 8a	308	58.31299	26.55091
+Tartu tn 8a	311	57.85141	27.00099
+Tartu tn 8a	462	58.84718	26.94558
+Tartu tn 8a	785	57.78080	26.03039
+Tartu tn 8b	785	57.78051	26.03047
+Tartu tn 9	161	59.33683	26.36031
+Tartu tn 9	2	58.36522	25.59974
+Tartu tn 9	308	58.31239	26.54879
+Tartu tn 9	311	57.85055	27.00153
+Tartu tn 9	377	58.00455	25.92741
+Tartu tn 9	380	58.27873	26.53894
+Tartu tn 9	612	58.28222	27.04554
+Tartu tn 9	785	57.78196	26.03039
+Tartu tn 90	2	58.36454	25.62228
+Tartu tn 91	2	58.36411	25.61602
+Tartu tn 91	462	58.84918	26.91904
+Tartu tn 91	785	57.78755	26.04536
+Tartu tn 92	2	58.36462	25.62258
+Tartu tn 93	2	58.36393	25.61645
+Tartu tn 93	785	57.78780	26.04521
+Tartu tn 94	2	58.36455	25.62340
+Tartu tn 95	2	58.36432	25.61643
+Tartu tn 95	462	58.84942	26.91760
+Tartu tn 95	785	57.78794	26.04546
+Tartu tn 95a	462	58.84942	26.91631
+Tartu tn 96	2	58.36457	25.62394
+Tartu tn 97	2	58.36405	25.61664
+Tartu tn 97	462	58.84971	26.91662
+Tartu tn 97	785	57.78809	26.04578
+Tartu tn 97a	462	58.84998	26.91703
+Tartu tn 97b	462	58.85001	26.91628
+Tartu tn 97c	462	58.84992	26.91593
+Tartu tn 97d	462	58.84988	26.91616
+Tartu tn 99	2	58.36424	25.61683
+Tartu tn 99	462	58.84915	26.91576
+Tartu tn 99	785	57.78815	26.04664
+Tartu tn 99a	462	58.84866	26.91566
+Tartu tn 9a	161	59.33683	26.36031
+Tartu tn 9a	308	58.31195	26.54973
+Tartu tn 9a	612	58.28165	27.04413
+Tartu tn 9b	612	58.28199	27.04518
+Tartu tn 9c	612	58.28162	27.04543
+Tartu tänav	2	58.36358	25.61484
+Tartu tänav L1	161	59.33575	26.36054
+Tartu tänav L1	462	58.84811	26.93836
+Tartu tänav L1	612	58.28382	27.04554
+Tartu tänav L2	161	59.33231	26.36266
+Tartu tänav L2	462	58.84785	26.92433
+Tartu tänav L3	161	59.32645	26.36420
+Tartu tänav L3	462	58.84750	26.94050
+Tartu tänav L4	161	59.32778	26.36282
+Tartu tänav T1	311	57.84969	26.99934
+Tartu tänav T1	377	58.00793	25.93637
+Tartu tänav T1	380	58.27544	26.53259
+Tartu tänav T1	612	58.28063	27.04961
+Tartu tänav T1	639	58.62895	25.56852
+Tartu tänav T1	785	57.78148	26.03079
+Tartu tänav T2	311	57.84678	26.99459
+Tartu tänav T2	612	58.28238	27.04944
+Tartu tänav T2	639	58.62815	25.56474
+Tartu tänav T2	785	57.78408	26.03926
+Tartu tänav T3	311	57.84509	26.99182
+Tartu tänav T3	380	58.28001	26.54189
+Tartu tänav T3	785	57.78783	26.04635
+Tartu tänav T4	380	58.27576	26.53308
+Tartu tänav T4	612	58.28361	27.04586
+Tartu tänav T5	380	58.27568	26.53304
+Tartu tänav T9	380	58.28184	26.55354
+Tartu-Ilmatsalu kergtee T13	1636	58.38029	26.64886
+Tartu-Ilmatsalu kergtee T15	1636	58.38057	26.64203
+Tartu-Ilmatsalu kergtee T17	1636	58.38074	26.63757
+Tartu-Ilmatsalu kergtee T19	1636	58.38094	26.63199
+Tartu-Ilmatsalu kergtee T31	1636	58.38389	26.61360
+Tartu-Ilmatsalu kergtee T32	1636	58.38470	26.61224
+Tartu-Ilmatsalu kergtee T33	1636	58.38827	26.60120
+Tartu-Ilmatsalu kergtee T34	272	58.38910	26.58937
+Tartu-Petseri 1,7 km	254	58.36005	26.71679
+Tartu-Petseri 11,8-12,6 km	3988	58.28241	26.76305
+Tartu-Petseri 14,1-17,4 km	1612	58.24979	26.78987
+Tartu-Petseri 17,4-22,4 km	4137	58.22525	26.83506
+Tartu-Petseri 2,3 km	254	58.35500	26.71377
+Tartu-Petseri 2,3-3,4 km	254	58.34626	26.71229
+Tartu-Petseri 22,4-25,2 km	2003	58.20067	26.88237
+Tartu-Petseri 25,2-27,1 km	559	58.18582	26.91077
+Tartu-Petseri 28,6-30,5 km	1325	58.16247	26.94772
+Tartu-Petseri 3,4-5,3 km	229	58.33591	26.71409
+Tartu-Petseri 30,5-34,1 km	292	58.14245	26.97533
+Tartu-Petseri 34,1-37,9 km	1317	58.11628	27.01139
+Tartu-Petseri 37,9-40,9 km	566	58.08968	27.04673
+Tartu-Petseri 40,9-41,9 km	2522	58.07876	27.06954
+Tartu-Petseri 43,7-45,6 km	2522	58.06511	27.11618
+Tartu-Petseri 45,6-48,6 km	1164	58.06080	27.15777
+Tartu-Petseri 48,6-51,4 km	2450	58.05338	27.20446
+Tartu-Petseri 5,3-7,8 km	233	58.31712	26.71932
+Tartu-Petseri 51,4-55,2 km	3484	58.04496	27.25755
+Tartu-Petseri 55,2-58,3 km	3275	58.03302	27.30853
+Tartu-Petseri 58,3-60,2 km	4144	58.01513	27.33879
+Tartu-Petseri 61,7-64,3 km	3065	57.99041	27.37951
+Tartu-Petseri 64,3-66,9 km	3065	57.97137	27.40620
+Tartu-Petseri 66,9-69,8 km	1818	57.95125	27.43236
+Tartu-Petseri 69,8-71,8 km	3209	57.93311	27.45612
+Tartu-Petseri 7,8-11,8 km	591	58.28415	26.73931
+Tartu-Petseri 73,3-75,3 km	514	57.90691	27.48680
+Tartu-Petseri 75,3-78,6 km	4152	57.88443	27.50490
+Tartu-Petseri 78,6-80,1 km	3331	57.87004	27.51562
+Tartu-Petseri 80,1-80,6 km	3964	57.85653	27.52729
+Tartu-Petseri 80,6-82,2 km	3964	57.85004	27.53977
+Tartu-Petseri 82,2-84,4 km	3082	57.84226	27.56725
+Tartu-Vahi tee	691	58.40719	26.72080
+Tartu-Vahi tee L1	691	58.41030	26.71886
+Tartu-Vahi tee L2	691	58.40982	26.71967
+Tartu-Vahi tee L3	691	58.40985	26.71957
+Tartu-Vahi tee L4	691	58.41104	26.71809
+Tartu-Vahi tee L6	691	58.40801	26.72065
+Tartu-Vahi tee L7	691	58.40762	26.72036
+Tartu-Valga	263	58.05991	26.49734
+Tartu-Valga 428,0-429,2 km	254	58.36796	26.71526
+Tartu-Valga 429,2-429,9 km	254	58.35664	26.71314
+Tartu-Valga 429,9 km	254	58.35476	26.70946
+Tartu-Valga 429,9-431,1 km	254	58.35107	26.70188
+Tartu-Valga 431,1-435,6 km	557	58.33338	26.66627
+Tartu-Valga 437,6-438,7 km	2184	58.30420	26.60711
+Tartu-Valga 438,7-441,9 km	2082	58.29008	26.57862
+Tartu-Valga 443,9-449,8 km	1296	58.25806	26.48013
+Tartu-Valga 454,4-455,3 km	1976	58.20503	26.40868
+Tartu-Valga 455,3-459,6 km	1976	58.18899	26.38755
+Tartu-Valga 459,6-464,3 km	224	58.13362	26.33171
+Tartu-Valga 465,3-467,0 km	252	58.11781	26.31639
+Tartu-Valga 467,0-468,9 km	4029	58.10121	26.30023
+Tartu-Valga 471,5-474,4 km	1627	58.05934	26.24041
+Tartu-Valga 475,7-478,4 km	2630	58.04092	26.23710
+Tartu-Valga 478,4-481,2 km	2365	58.00815	26.23083
+Tartu-Valga 481,2-483,9 km	4264	57.97686	26.22748
+Tartu-Valga 483,9-486,5 km	4264	57.96339	26.23592
+Tartu-Valga 487,8-488,2 km	1278	57.93751	26.23398
+Tartu-Valga 488,2-490,5 km	807	57.92639	26.22778
+Tartu-Valga 490,5-492,2 km	807	57.90875	26.21809
+Tartu-Valga 492,2-492,9 km	1415	57.89852	26.21240
+Tartu-Valga 492,9-493,6 km	807	57.89237	26.20899
+Tartu-Valga 493,6-495,5 km	1415	57.88031	26.20236
+Tartu-Valga 497,3-499,6 km	2458	57.84902	26.17181
+Tartu-Valga 499,6-501,8 km	2458	57.83093	26.15592
+Tartu-Valga 501,8-503,9 km	802	57.81912	26.14301
+Tartu-Valga 503,9-507,0 km	802	57.80292	26.11168
+Tartu-Valga 507,0-509,5 km	785	57.78794	26.08004
+Tartu-Valga raudtee R1	4029	58.10306	26.30237
+Tartu-Valga raudtee R3	4029	58.09939	26.29717
+Tartu-Valga raudtee R4	4029	58.09828	26.29504
+Tartu-Valga raudtee R5	1627	58.06869	26.24736
+Tartu-Valga raudtee R6	1627	58.06689	26.24503
+Tartu-Valga raudtee R7	1627	58.06557	26.24371
+Tartu-Valga raudtee R8	1627	58.06454	26.24301
+Tartu-Võru	263	58.06049	26.49847
+Tartumaa	1737	58.87122	25.55622
+Tartumetsa	2049	59.23839	27.00498
+Tartumetsa	3453	58.89062	24.89295
+Tartumetsa	4093	58.99131	25.83257
+Tartumäe	2049	59.24119	27.00368
+Tartumäe	2363	58.87611	24.09162
+Tartupõllu	2049	59.23870	26.99879
+Tartupõllu	3150	59.32071	26.53084
+Tartupõllu	3453	58.89947	24.87156
+Tartupõllu	4093	58.99155	25.83870
+Tarturaja	3056	59.02434	27.07465
+Taru	1110	58.68024	27.05294
+Taru	1178	59.30486	27.21615
+Taru	126	59.41807	26.92409
+Taru	1340	58.31060	22.49166
+Taru	1544	59.10928	25.72627
+Taru	1673	58.29626	26.87676
+Taru	1723	58.69255	23.77161
+Taru	1861	59.37585	27.30461
+Taru	1876	58.17442	25.59010
+Taru	1962	59.34937	26.12145
+Taru	2318	59.54080	26.09923
+Taru	2333	58.26532	22.69502
+Taru	241	58.00035	24.59000
+Taru	2464	59.26655	26.36759
+Taru	2615	58.19333	22.27079
+Taru	2688	57.83224	27.44861
+Taru	2794	58.16587	25.67922
+Taru	2797	59.13727	23.53712
+Taru	2921	58.79769	26.70710
+Taru	3081	59.08941	24.80564
+Taru	3245	58.56551	22.64586
+Taru	3369	58.24634	25.39557
+Taru	3855	58.37150	22.67459
+Taru	3871	58.78304	25.48001
+Taru	3872	58.47299	26.84274
+Taru	4207	58.26275	22.68670
+Taru	783	57.77391	26.18523
+Taru	881	59.38621	27.61336
+Taru alajaam	1876	58.17503	25.58925
+Taru põik 1	676	59.51292	24.90955
+Taru põik 3	676	59.51291	24.90986
+Taru põik 4	676	59.51246	24.91076
+Taru põik 5	676	59.51293	24.91037
+Taru põik 6	676	59.51226	24.91112
+Taru põik 7	676	59.51289	24.91068
+Taru rand	676	59.51117	24.91118
+Taru tee	676	59.51347	24.90902
+Taru tee 1	676	59.51347	24.90902
+Taru tee 10	1451	58.91649	25.52451
+Taru tee 10	676	59.51168	24.90999
+Taru tee 11	1451	58.91688	25.52383
+Taru tee 11	676	59.51281	24.90910
+Taru tee 12	1451	58.91668	25.52475
+Taru tee 12	676	59.51143	24.91019
+Taru tee 13	1451	58.91717	25.52409
+Taru tee 13	676	59.51246	24.90969
+Taru tee 14	1451	58.91704	25.52501
+Taru tee 14	676	59.51149	24.90992
+Taru tee 15	1451	58.91719	25.52473
+Taru tee 15	676	59.51228	24.90994
+Taru tee 16	676	59.51141	24.90954
+Taru tee 17	676	59.51215	24.91001
+Taru tee 18	676	59.51143	24.90919
+Taru tee 19	676	59.51195	24.91040
+Taru tee 2	1451	58.91512	25.52398
+Taru tee 2	676	59.51245	24.90783
+Taru tee 20	676	59.51145	24.90878
+Taru tee 21	676	59.51203	24.91096
+Taru tee 22	676	59.51141	24.90849
+Taru tee 24	676	59.51157	24.90820
+Taru tee 25	676	59.51177	24.91112
+Taru tee 25a	676	59.51142	24.91125
+Taru tee 25b	676	59.51140	24.91075
+Taru tee 26	676	59.51151	24.90778
+Taru tee 27	676	59.51108	24.90992
+Taru tee 28	676	59.51161	24.90747
+Taru tee 29	676	59.51099	24.90954
+Taru tee 3	1451	58.91539	25.52287
+Taru tee 3	676	59.51296	24.90779
+Taru tee 31	676	59.51100	24.90920
+Taru tee 33	676	59.51103	24.90885
+Taru tee 35	676	59.51111	24.90849
+Taru tee 37	676	59.51109	24.90816
+Taru tee 39	676	59.51112	24.90782
+Taru tee 4	1451	58.91538	25.52401
+Taru tee 4	676	59.51243	24.90850
+Taru tee 41	676	59.51119	24.90749
+Taru tee 5	1451	58.91581	25.52311
+Taru tee 5	676	59.51275	24.90803
+Taru tee 6	1451	58.91570	25.52410
+Taru tee 6	676	59.51244	24.90896
+Taru tee 7	1451	58.91633	25.52329
+Taru tee 7	676	59.51281	24.90838
+Taru tee 8	1451	58.91611	25.52430
+Taru tee 9	1451	58.91665	25.52361
+Taru tee 9	676	59.51281	24.90874
+Taru tee L1	676	59.51165	24.91062
+Taru tn 1	2238	59.03836	24.67258
+Taru tn 2	2238	59.03849	24.67370
+Taru tn 3	2238	59.03748	24.67248
+Taru tn 4	2238	59.03734	24.67326
+Taru tn 5	2238	59.03747	24.67414
+Taru/2	1723	58.69249	23.77157
+Tarukese	2931	58.67167	27.02067
+Tarulombi	327	57.79337	27.11553
+Taruma	2555	59.30001	26.98533
+Taruma	3606	59.28294	27.04957
+Tarumaa	157	58.91336	23.70282
+Tarumaa	2155	59.17278	25.84873
+Tarumaa	2222	58.52225	25.54107
+Tarumaa	3623	58.98381	23.73788
+Tarumaa seltsimaja	4319	59.22227	27.12413
+Tarumi	1814	59.32250	26.99079
+Tarumi	3634	59.09657	27.50793
+Tarumi	494	59.42954	26.95778
+Tarumi tee	3739	59.32501	26.99179
+Tarumipesa	880	59.34758	27.16966
+Tarumäe	2743	59.12593	26.93843
+Taruoja	3115	58.58872	25.23604
+Tarupedaja	3224	57.70862	26.45413
+Tarupõllu	1876	58.17440	25.58711
+Tarupõllu	4253	59.10396	25.14604
+Taruse	1541	58.30340	22.54242
+Taruvaigu	1667	59.04148	24.84603
+Tarva	1014	58.32881	22.55802
+Tarva	1142	58.23240	24.52910
+Tarva	1466	58.22227	24.54404
+Tarva	1657	59.21701	24.79968
+Tarva	1991	59.06397	27.04534
+Tarva	3748	58.23042	25.88868
+Tarva	807	57.93223	26.23424
+Tarva	978	59.21150	24.78272
+Tarva 1	1141	58.61680	24.03476
+Tarva 2	1141	58.61676	24.03490
+Tarva 3	1141	58.61601	24.03548
+Tarva dolokivikarjäär 5	1141	58.62402	24.01581
+Tarva koolimaja	1141	58.61399	24.03962
+Tarva koolimaja/1	1141	58.61431	24.03903
+Tarva koolimaja/2	1141	58.61446	24.03933
+Tarva mets	255	58.35322	24.57766
+Tarva põik	2143	59.45388	25.44200
+Tarva põik 1	2143	59.45457	25.44254
+Tarva põik 3	2143	59.45455	25.44324
+Tarva tee 1	2143	59.45424	25.44186
+Tarva tee 10	2143	59.45238	25.44079
+Tarva tee 11	2143	59.45304	25.44311
+Tarva tee 11/1	2143	59.45312	25.44210
+Tarva tee 11/2	2143	59.45282	25.44228
+Tarva tee 12	2143	59.45002	25.44341
+Tarva tee 13	2143	59.45324	25.44587
+Tarva tee 15	2143	59.45096	25.44400
+Tarva tee 2	2143	59.45375	25.44057
+Tarva tee 3	2143	59.45401	25.44159
+Tarva tee 4	2143	59.45341	25.44041
+Tarva tee 5	2143	59.45369	25.44200
+Tarva tee 6	2143	59.45317	25.44114
+Tarva tee 7	2143	59.45343	25.44184
+Tarva tee 8	2143	59.45290	25.44154
+Tarva tee 9	2143	59.45361	25.44313
+Tarva tee T1	2143	59.45344	25.44137
+Tarva tn 1	255	58.35367	24.57553
+Tarva tn 10	255	58.35227	24.57350
+Tarva tn 11	255	58.35301	24.57396
+Tarva tn 12	255	58.35219	24.57310
+Tarva tn 13	255	58.35284	24.57355
+Tarva tn 14	255	58.35192	24.57270
+Tarva tn 14a	255	58.35183	24.57249
+Tarva tn 15	255	58.35273	24.57329
+Tarva tn 16	255	58.35109	24.57043
+Tarva tn 16a	255	58.35119	24.57105
+Tarva tn 17	255	58.35261	24.57309
+Tarva tn 18	255	58.35069	24.57046
+Tarva tn 19	255	58.35240	24.57270
+Tarva tn 2	255	58.35311	24.57586
+Tarva tn 20	255	58.35093	24.57015
+Tarva tn 21	255	58.35233	24.57235
+Tarva tn 22	255	58.35071	24.57009
+Tarva tn 23	255	58.35221	24.57208
+Tarva tn 24	255	58.35055	24.57014
+Tarva tn 25	255	58.35173	24.57066
+Tarva tn 26	255	58.35057	24.56977
+Tarva tn 27	255	58.35151	24.57045
+Tarva tn 28	255	58.35050	24.56928
+Tarva tn 29	255	58.35124	24.56947
+Tarva tn 2a	255	58.35333	24.57592
+Tarva tn 2c	255	58.35300	24.57531
+Tarva tn 3	255	58.35357	24.57526
+Tarva tn 31	255	58.35110	24.56927
+Tarva tn 33	255	58.35098	24.56898
+Tarva tn 4	255	58.35311	24.57503
+Tarva tn 5	255	58.35346	24.57497
+Tarva tn 6	255	58.35246	24.57398
+Tarva tn 7	255	58.35328	24.57449
+Tarva tn 7a	255	58.35339	24.57428
+Tarva tn 7b	255	58.35378	24.57459
+Tarva tn 7y	255	58.35322	24.57474
+Tarva tn 8	255	58.35246	24.57366
+Tarva tn 9	255	58.35310	24.57432
+Tarva tänav T1	255	58.35397	24.57670
+Tarva tänav T2	255	58.35319	24.57494
+Tarva tänav T3	255	58.35342	24.57465
+Tarva tänav T4	255	58.35276	24.57513
+Tarva tänav T5	255	58.35225	24.57276
+Tarva tänav T6	255	58.35109	24.57006
+Tarvametsa	1657	59.21975	24.79954
+Tarvametsa	2024	58.62198	26.50672
+Tarvametsa	2682	59.44977	25.45644
+Tarvametsa	3360	58.57279	24.52243
+Tarvamäe	1141	58.61305	24.03486
+Tarvase	2853	59.43556	26.41890
+Tarvase	295	58.22466	27.24093
+Tarvase	3408	59.12119	25.65246
+Tarvase	715	58.56699	26.69076
+Tarvase tee 1	21	59.49305	24.89021
+Tarvase tee 10	21	59.49294	24.89096
+Tarvase tee 11	21	59.49405	24.89197
+Tarvase tee 12	21	59.49310	24.89125
+Tarvase tee 14	21	59.49328	24.89154
+Tarvase tee 16	21	59.49345	24.89183
+Tarvase tee 18	21	59.49372	24.89194
+Tarvase tee 2	21	59.49254	24.88947
+Tarvase tee 20	21	59.49378	24.89240
+Tarvase tee 22	21	59.49406	24.89250
+Tarvase tee 24	21	59.49418	24.89288
+Tarvase tee 26	21	59.49431	24.89328
+Tarvase tee 3	21	59.49328	24.89058
+Tarvase tee 3/1	21	59.49328	24.89039
+Tarvase tee 4	21	59.49253	24.88990
+Tarvase tee 5	21	59.49346	24.89080
+Tarvase tee 6	21	59.49260	24.89034
+Tarvase tee 7	21	59.49366	24.89146
+Tarvase tee 8	21	59.49277	24.89067
+Tarvase tee 9	21	59.49385	24.89151
+Tarvase tee L1	21	59.49354	24.89139
+Tarvaste	1321	58.99238	24.28604
+Tarvaste	2773	59.01933	24.20756
+Tarvaste	4393	58.74388	24.61675
+Tarvaste	60	59.32346	24.92832
+Tarvaste põld	4393	58.74258	24.61397
+Tarvaste salu	4393	58.73958	24.61304
+Tarvastu	1467	57.90643	26.61460
+Tarvastu	2024	58.61371	26.50767
+Tarvastu	2381	58.24022	25.85362
+Tarvastu alajaam	3748	58.23179	25.89169
+Tarvastu farm	3748	58.22422	25.92216
+Tarvastu kalmistu	2928	58.22858	25.86354
+Tarvastu kirik	2004	58.23189	25.88432
+Tarvastu kirikla	2928	58.22945	25.88143
+Tarvastu kirikla/1	2928	58.22990	25.88219
+Tarvastu kirikla/2	2928	58.22979	25.87988
+Tarvastunurmõ	1467	57.90673	26.62239
+Tarve	1341	59.24077	24.48899
+Tarveni	2189	58.60786	23.89582
+Tarveni	762	58.58897	23.90199
+Tarvesti	3748	58.23324	25.89351
+Tarveti	1959	58.73238	23.86443
+Tarvi	2200	59.12537	24.86796
+Tarvi	3915	58.21423	26.19523
+Tarvi tee 4	897	58.32498	25.57225
+Tarvi tee 4/1	897	58.32514	25.57279
+Tarvi tee 6	897	58.32533	25.57160
+Tarvidasaare	1408	58.02325	27.52077
+Tarviku	685	59.00258	25.58757
+Tarviku	977	59.00040	25.59597
+Tarvimetsa	3915	58.21788	26.17636
+Tarvise	1484	58.60690	23.24595
+Tarvise	2409	58.21689	26.44382
+Tarvise tee	2409	58.21881	26.44532
+Tarvo	137	58.27609	22.23103
+Tarvo	1457	59.37879	25.28067
+Tarvo	1563	58.49666	21.92349
+Tarvo	3680	58.80867	23.54202
+Tarvo	3795	58.19732	26.58212
+Tarvo	4071	58.47520	21.98663
+Tarvo	679	59.40996	25.07617
+Tarvoja	3050	58.35406	26.29699
+Tarvokese	679	59.41052	25.07344
+Tarvopõllu	679	59.41073	25.07403
+Tikuti-Targamaa	1120	59.19398	23.70506
+Torrimo-Taru	1223	58.16478	25.67026
+Torrimo-Taru	3740	58.13586	25.66597
+Torrimo-Taru	4290	58.13824	25.71141
+Torrimo-Taru	901	58.20747	25.70333
+Tusari-Targama tee	1120	59.19690	23.68559
+Tusari-Targama tee	2105	59.19538	23.66851
+Tärda	22	59.46858	25.25352
+Tärda	586	58.77150	24.48212
+Tärda-Mihkli	586	58.76931	24.48703
+Tärda/2	22	59.46873	25.25333
+Tärdametsa	22	59.47380	25.27211
+Tärdanõmme	22	59.47197	25.26754
+Tärdavälja	22	59.47784	25.25754
+Tärga	4087	59.16107	26.04847
+Tärgi	3546	59.32976	26.19117
+Täri	2966	58.57250	22.41144
+Täritamme	1665	59.13412	27.31867
+Tärivere	710	59.12736	27.31779
+Tärivere alajaam	3208	59.12035	27.32786
+Tärivere park	3208	59.12069	27.32529
+Tärivere park	710	59.12195	27.32511
+Tärivere tee T1	710	59.12036	27.31868
+Tärivere tee T2	710	59.11847	27.30997
+Tärivere tee T3	710	59.11745	27.30519
+Tärkimäe	2492	58.40123	22.35630
+Tärkimäe	76	58.40244	22.35715
+Tärkimäe mõisamaa	2492	58.38178	22.34907
+Tärkimäe-Anepesa	97	58.38087	22.34805
+Tärkimäe-Haaviku	2492	58.40924	22.33462
+Tärkimäe-Põllu	2492	58.38212	22.35076
+Tärkimägi mõisamaa	97	58.38055	22.34945
+Tärklise	3748	58.23080	25.89237
+Tärklise	943	58.71374	26.40895
+Tärklise alajaam	1522	59.45894	25.41484
+Tärklise alajaam	3604	59.44000	26.11101
+Tärklisevabriku	3604	59.43923	26.11042
+Tärklisevabriku tee 6	1730	58.93432	24.75195
+Tärklisevabriku tee 8	1730	58.93447	24.75308
+Tärkma tee	4202	58.69634	22.60218
+Tärmi	1804	58.41649	26.76534
+Tärmi	2165	59.45007	26.79182
+Tärmi	2862	59.46427	26.84983
+Tärmi	2902	59.41261	26.85143
+Tärmiääre	1804	58.41969	26.77423
+Tärni	2015	59.42674	27.07563
+Tärni	2902	59.41035	26.85705
+Tärni	715	58.58608	26.67429
+Tärno	1494	59.27139	26.99503
+Tärtsi	83	58.36294	22.90619
+Täru	3682	59.25779	26.25268
+Täru tee	3682	59.25914	26.25263
+Uue-Taraski	2735	58.41704	26.52289
+Uue-Tariku	3606	59.27389	27.04948
+Uue-Tariku/1	3606	59.27427	27.04994
+Uue-Taru	1876	58.17482	25.58853
+Uus-Taru	3814	58.63967	25.54033
+Vana-Tare	397	57.90955	26.88394
+Vana-Tarendo	2575	57.86078	26.83525
+Vana-Tartu maantee	1291	57.87348	26.99762
+Vana-Tartu maantee	49	59.40956	24.79853
+Vana-Tartu maantee T2	49	59.40988	24.79903
+Vana-Tartu maantee T3	49	59.40804	24.79675
+Vana-Tartu mnt 1	49	59.40846	24.79980
+Vana-Tartu mnt 13a	54	59.40473	24.79372
+Vana-Tartu mnt 13b	54	59.40451	24.79350
+Vana-Tartu mnt 13c	54	59.40454	24.79311
+Vana-Tartu mnt 15	54	59.40254	24.79117
+Vana-Tartu mnt 17	54	59.40136	24.79132
+Vana-Tartu mnt 18	46	59.39062	24.80043
+Vana-Tartu mnt 18a	46	59.39002	24.79952
+Vana-Tartu mnt 2	49	59.40635	24.79258
+Vana-Tartu mnt 20	46	59.38972	24.80038
+Vana-Tartu mnt 22	46	59.38750	24.81038
+Vana-Tartu mnt 22a	46	59.38747	24.80731
+Vana-Tartu mnt 22b	46	59.38724	24.80815
+Vana-Tartu mnt 22c	46	59.38789	24.80832
+Vana-Tartu mnt 23	54	59.39838	24.79316
+Vana-Tartu mnt 2a	49	59.37984	24.77815
+Vana-Tartu mnt 2b	49	59.40399	24.79206
+Vana-Tartu mnt 2c	49	59.39947	24.79128
+Vana-Tartu mnt 3	49	59.40964	24.80022
+Vana-Tartu mnt 4	49	59.39605	24.79214
+Vana-Tartu mnt 49	54	59.39032	24.80408
+Vana-Tartu mnt 5	49	59.40830	24.80147
+Vana-Tartu mnt 51	54	59.38938	24.80674
+Vana-Tartu mnt 53	54	59.38960	24.80725
+Vana-Tartu mnt 55	54	59.38935	24.80763
+Vana-Tartu mnt 57	54	59.38911	24.80711
+Vana-Tartu mnt 57a	54	59.38892	24.80726
+Vana-Tartu mnt 61	54	59.38844	24.81765
+Vana-Tartu mnt 61a	54	59.38802	24.81800
+Vana-Tartu mnt 61b	54	59.38737	24.81895
+Vana-Tartu mnt 63	54	59.38567	24.81840
+Vana-Tartu mnt 63a	54	59.38721	24.82124
+Vana-Tartu mnt 67	54	59.38262	24.82694
+Vana-Tartu mnt 69	54	59.38259	24.82803
+Vana-Tartu mnt 69a	54	59.38325	24.82798
+Vana-Tartu mnt 69b	54	59.38300	24.82976
+Vana-Tartu mnt 6a	49	59.37740	24.76852
+Vana-Tartu mnt 7	49	59.40778	24.79722
+Vana-Tartu mnt 71	54	59.38239	24.82893
+Vana-Tartu mnt 73	54	59.38211	24.83115
+Vana-Tartu mnt 73a	54	59.38226	24.83152
+Vana-Tartu mnt 74	54	59.38141	24.83067
+Vana-Tartu mnt 75	54	59.38159	24.83283
+Vana-Tartu mnt 77	54	59.38204	24.83379
+Vana-Tartu mnt 77a	54	59.38202	24.83523
+Vana-Tartu mnt 79	54	59.38155	24.83520
+Vana-Tartu mnt 79a	54	59.38210	24.83645
+Vana-Tartu mnt 79b	54	59.38258	24.83595
+Vana-Tartu mnt 7a	49	59.40814	24.79745
+Vana-Tartu mnt 7a	54	59.40746	24.79630
+Vana-Tartu mnt 7b	54	59.40742	24.80052
+Vana-Tartu mnt 7c	54	59.40697	24.79850
+Vana-Tartu mnt 80	1301	59.37997	24.83564
+Vana-Tartu mnt 83	54	59.38046	24.83663
+Vana-Tartu mnt 85	54	59.38093	24.83719
+Vana-Tartu mnt 9	54	59.40592	24.79472
+Vana-Tartu tee	1072	59.09121	26.62010
+Vana-Tartu tee 1	566	58.07132	27.04657
+Vana-Tartu tee 10	566	58.06401	27.04572
+Vana-Tartu tee 11	566	58.06685	27.04730
+Vana-Tartu tee 12	566	58.06386	27.04503
+Vana-Tartu tee 13	566	58.06596	27.04757
+Vana-Tartu tee 13a	566	58.06584	27.04695
+Vana-Tartu tee 14	566	58.06417	27.04501
+Vana-Tartu tee 16	566	58.06269	27.04659
+Vana-Tartu tee 2	566	58.07061	27.04414
+Vana-Tartu tee 3	566	58.07025	27.04628
+Vana-Tartu tee 4	566	58.06909	27.04410
+Vana-Tartu tee 5	566	58.06886	27.04570
+Vana-Tartu tee 6	566	58.06395	27.04640
+Vana-Tartu tee 7	566	58.06847	27.04569
+Vana-Tartu tee 8	566	58.06444	27.04611
+Vana-Tartu tee 9	566	58.06724	27.04652
+Vana-Tarva	2143	59.45002	25.44341
+Vana-Tarva	978	59.21202	24.78028
+Vetla-Tarvasjõe tee L1	3528	59.21894	25.45809
+Vetla-Tarvasjõe tee L2	3528	59.22222	25.45752
+Väike-Taraski	2735	58.41641	26.51807
+Väike-Tare	194	58.22130	24.48975
+Väike-Taremetsa	772	58.18113	26.14993
+Väike-Tarokuuse	4632	57.74576	27.03174
+Väike-Tartu	263	58.06206	26.49788
+Väike-Tarva tee	1141	58.61648	24.03427
+Väike-Tarvastu	1467	57.90581	26.62176
+Väike-Tarvi	3915	58.21461	26.19383
+Väike-Tarvi/1	3915	58.21488	26.19400
+Üla-Taremetsa	772	58.18269	26.15348

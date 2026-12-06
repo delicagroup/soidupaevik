@@ -1,0 +1,5 @@
+Vihterpalu metskond 117	1577	59.14815	23.96241
+Vihterpalu metskond 134	1577	59.15116	23.96268
+Vihterpalu metskond 200	1577	59.15516	23.96204
+Vihterpalu metskond 84	1577	59.14731	23.97390
+Toataga	1577	59.15638	23.96200

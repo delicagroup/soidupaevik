@@ -1,0 +1,9 @@
+Kilingi metskond 4	2186	58.23140	24.87491
+Lodja metskond 72	2186	58.22744	24.86641
+Lodja metskond 73	2186	58.22627	24.86769
+Viira	2186	58.23759	24.84286
+Riisselja kruusakarjäär 1	2186	58.22938	24.84711
+Riisselja kruusakarjäär 2	2186	58.22903	24.84940
+Riisselja tee	2186	58.22333	24.84732
+Kollanõmme-Kolmenurga tee	2186	58.22493	24.84849
+Ruusaaugu	2186	58.22309	24.84792

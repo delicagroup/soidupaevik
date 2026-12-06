@@ -1,0 +1,7 @@
+Kasari jõgi	3858	58.73932	23.77684
+Penijõe välibaas	4229	58.73869	23.78919
+Lihulamere edelaosa	3858	58.72458	23.77835
+Lihulamere kirdeosa	4229	58.73245	23.78789
+Lihulamere loodeosa	3858	58.73385	23.76620
+Penijõe	4229	58.72982	23.79989
+Matsalu rahvuspark 345	3858	58.72134	23.77037

@@ -1,0 +1,4 @@
+Paunküla metskond 233	3528	59.22273	25.49417
+Paunküla metskond 513	3528	59.22033	25.48104
+Kõrvemaa maastikukaitseala 4	1545	59.23850	25.51541
+Kõrvemaa maastikukaitseala 73	3528	59.22914	25.51289

@@ -1,0 +1,36 @@
+Haruraudtee R2	178	59.35972	28.17876
+Haruraudtee R2	82	59.29811	24.38642
+Kesklinna rand R2	255	58.37471	24.49309
+Kohtla-Järve raudteeharu R2	117	59.38848	27.24982
+Laevaremonditehase harutee R2	51	59.46125	24.67383
+Majaka raudteeharu R2	119	59.34039	24.07877
+Naissaare raudtee R2	2890	59.57383	24.53493
+Narva-Jõesuu supelrand R25	695	59.42603	27.98143
+Narva-Jõesuu supelrand R26	695	59.42205	27.97610
+Nitroferdi raudteeharu R2	117	59.40235	27.21496
+Paldiski raudteejaam R2	119	59.33663	24.09893
+Paljassaare raudtee R2	51	59.45875	24.69637
+Raudteeharu R2	4	59.45041	24.95054
+Sadama raudtee R2	4	59.48361	24.97224
+Sadama raudtee R2	703	59.39947	27.74686
+Supelrand R2	695	59.46696	28.03758
+Supelrand R20	695	59.43663	28.00079
+Supelrand R21	695	59.43538	27.99862
+Supelrand R22	695	59.43391	27.99647
+Supelrand R23	695	59.43235	27.99385
+Supelrand R24	695	59.43088	27.99134
+Tallinna-Tapa raudtee R2	2758	59.25676	25.69140
+Tapa-Narva raudtee R2	1885	59.33615	26.11679
+Tapa-Tartu raudtee R2	480	58.63567	26.55282
+Tapa-Tartu raudtee R20	2024	58.59847	26.56704
+Tapa-Tartu raudtee R21	2024	58.59390	26.56829
+Tapa-Tartu raudtee R22	2024	58.59759	26.56760
+Tapa-Tartu raudtee R23	2024	58.59235	26.56917
+Tapa-Tartu raudtee R24	2024	58.58676	26.56978
+Tapa-Tartu raudtee R25	1799	58.53417	26.60019
+Tapa-Tartu raudtee R26	1799	58.53204	26.60175
+Tapa-Tartu raudtee R27	1799	58.52966	26.60535
+Tapa-Tartu raudtee R28	1799	58.52946	26.60544
+Vaheküla raudtee R2	117	59.38765	27.23572
+Viimsi raudtee R2	21	59.49229	24.88232
+Ülemiste raudteejaam R2	48	59.42332	24.79132

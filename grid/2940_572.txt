@@ -1,0 +1,11 @@
+Kassari maastikukaitseala 60	642	58.80946	22.89958
+Kassari maastikukaitseala 61	642	58.80916	22.89948
+Kassari maastikukaitseala 62	642	58.80983	22.90214
+Kassari maastikukaitseala 63	642	58.80910	22.90110
+Kassari maastikukaitseala 64	642	58.81068	22.89293
+Kassari maastikukaitseala 65	642	58.80547	22.90405
+Kassari maastikukaitseala 66	2291	58.81923	22.90802
+Kassari maastikukaitseala 67	642	58.80606	22.90166
+Kassari maastikukaitseala 68	642	58.80874	22.89770
+Kuuselaiu	642	58.80785	22.89926
+Ruserahu	642	58.81198	22.89774

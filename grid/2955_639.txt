@@ -1,0 +1,25 @@
+Jõeveere	2328	59.10476	25.56717
+15142 Järva-Madise - Simisalu tee	2328	59.10784	25.58556
+Simisalu	2328	59.10266	25.56775
+Simisalu matkakodu	2328	59.10581	25.56255
+Simisalu matkakodu/1	2328	59.10525	25.56341
+Simisalu matkatee	2328	59.10516	25.56222
+Väike-Simisalu	2328	59.10541	25.56219
+Tammsaare-Lõuna	2328	59.11655	25.59621
+Tammsaare-Lõunaoru	2328	59.10977	25.59081
+Rava metskond 112	2328	59.11144	25.58252
+Kõrvemaa maastikukaitseala 30	2328	59.10521	25.56606
+Kõrvemaa maastikukaitseala 53	2328	59.11094	25.59795
+Kõrvemaa maastikukaitseala 54	2328	59.10683	25.57472
+Kõrvemaa maastikukaitseala 55	2328	59.10394	25.58199
+Kõrvemaa maastikukaitseala 59	2328	59.10953	25.56356
+Kõrvemaa maastikukaitseala 60	2328	59.11163	25.56945
+Kõrvemaa maastikukaitseala 61	2328	59.10316	25.57302
+Kõrvemaa maastikukaitseala 66	2328	59.11844	25.56987
+Vargamäe	2328	59.11595	25.58758
+Vargamäe/1	2328	59.11243	25.58936
+Vargamäe/2	2328	59.11224	25.58869
+Väike-Vargamäe	2328	59.11539	25.58875
+Toidutare	2328	59.11344	25.58984
+Miiase	2328	59.10795	25.57084
+Räägu	2328	59.10375	25.56225

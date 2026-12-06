@@ -1,0 +1,6 @@
+Emajõgi V8	254	58.37380	26.73947
+Kudruküla oja V8	178	59.42984	28.06813
+Mustvee ranna-ala V8	693	58.82739	26.94583
+Pruuka kraav V8	178	59.42205	28.05119
+Veehoidla saar V8	721	59.28860	28.00453
+Vääska saar V8	178	59.29680	28.03685

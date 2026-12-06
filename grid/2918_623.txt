@@ -1,0 +1,3 @@
+Taali metskond 8	1151	58.37491	24.93835
+Taali metskond 9	1151	58.36946	24.94037
+Pöörikaasiku	1151	58.36491	24.94870

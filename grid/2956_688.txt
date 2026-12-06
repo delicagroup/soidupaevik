@@ -1,0 +1,4 @@
+Permisküla metskond 12	3634	59.12000	27.53600
+Vaikla-Kaatermu tee L1	2857	59.13868	27.54522
+Kamerna	3634	59.12030	27.53103
+Kullamäe	4647	59.12778	27.55101

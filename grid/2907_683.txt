@@ -1,0 +1,3 @@
+Tammisaare	1645	58.15042	27.35650
+Räpina metskond 12	1645	58.15293	27.32713
+Räpina metskond 14	1989	58.14016	27.35836

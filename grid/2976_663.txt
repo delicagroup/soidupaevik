@@ -1,0 +1,5 @@
+Uus-Sadama tee 10	594	59.52020	26.54388
+Uus-Sadama tee 2	594	59.52083	26.54253
+Uus-Sadama tee 4	594	59.52153	26.54269
+Uus-Sadama tee 6	594	59.52150	26.54482
+Uus-Sadama tee 8	594	59.52096	26.54502

@@ -1,0 +1,7 @@
+Marimetsa looduskaitseala 6	2226	58.90266	24.00558
+Kullamaa metskond 10	2362	58.91956	24.03899
+Kullamaa metskond 3	2226	58.91642	24.02311
+Kullamaa metskond 48	2226	58.90003	24.01676
+Kullamaa metskond 50	2226	58.90160	24.00746
+Kullamaa metskond 65	2362	58.91483	24.03916
+Kausi	2362	58.90703	24.03899

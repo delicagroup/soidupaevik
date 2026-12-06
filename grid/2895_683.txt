@@ -1,0 +1,8 @@
+Ilumetsa metskond 109	2532	57.90465	27.32853
+Ilumetsa metskond 11	2532	57.90677	27.35982
+Ilumetsa metskond 38	2519	57.91790	27.32214
+Ilumetsa metskond 39	2519	57.91197	27.33099
+Ilumetsa metskond 40	2519	57.91919	27.34262
+Meenikunno maastikukaitseala 1	2519	57.91846	27.33261
+Kobaraniidu	3564	57.90060	27.32231
+Ootsipalu	2519	57.91746	27.33302

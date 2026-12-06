@@ -1,0 +1,8 @@
+Majaka raudteeharu R8	119	59.35577	24.06024
+Paljassaare raudtee R8	51	59.45426	24.71622
+Sadama raudtee R8	4	59.48282	24.97614
+Supelrand R8	695	59.45676	28.02772
+Supelrand R81	695	59.45689	28.02898
+Tapa-Narva raudtee R8	385	59.36006	27.09693
+Tapa-Tartu raudtee R8	2691	58.63083	26.55854
+Tartu-Valga raudtee R8	1627	58.06454	26.24301

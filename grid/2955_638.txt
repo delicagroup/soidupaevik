@@ -1,0 +1,3 @@
+Kõrvemaa maastikukaitseala 48	2328	59.11684	25.55263
+Kõrvemaa maastikukaitseala 49	2328	59.10369	25.53831
+Kõrvemaa maastikukaitseala 50	2328	59.10698	25.55383

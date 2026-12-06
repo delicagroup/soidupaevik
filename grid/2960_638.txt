@@ -1,0 +1,11 @@
+Rava metskond 16	1545	59.20625	25.53340
+Rava metskond 204	1545	59.20266	25.53330
+Rava metskond 379	1545	59.20327	25.52641
+Kõrvemaa maastikukaitseala 18	1545	59.20579	25.52725
+Kõrvemaa maastikukaitseala 19	1545	59.20701	25.54209
+Kõrvemaa maastikukaitseala 20	1545	59.21030	25.54183
+Kõrvemaa maastikukaitseala 41	2328	59.20056	25.53755
+Kõrvemaa maastikukaitseala 74	3528	59.21642	25.52336
+Punamäe	1545	59.21463	25.54259
+Punamäe/1	1545	59.21433	25.54254
+Vana-Hundiaugu	1545	59.21133	25.53525

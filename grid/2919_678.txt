@@ -1,0 +1,8 @@
+Alatskivi metskond 90	2374	58.39540	27.12382
+Vastse	1513	58.38869	27.12590
+Emajõe-Suursoo maastikukaitseala 12	1513	58.39154	27.12960
+Emajõe-Suursoo maastikukaitseala 13	1513	58.39005	27.12675
+Emajõe-Suursoo maastikukaitseala 3	1513	58.38809	27.12084
+Emajõe-Suursoo maastikukaitseala 9	1513	58.39713	27.13787
+Põlde	1513	58.39091	27.12737
+Kuuse	1513	58.39532	27.13797

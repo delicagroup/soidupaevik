@@ -1,0 +1,5 @@
+Pikk-Suursoo tee	2444	59.12900	23.88477
+Suursoo maastikukaitseala 3	2497	59.12398	23.89637
+Suursoo maastikukaitseala 4	2497	59.12824	23.91713
+Suursoo	2444	59.13355	23.88835
+Küüni	2444	59.12930	23.89164

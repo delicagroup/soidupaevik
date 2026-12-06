@@ -1,0 +1,14 @@
+Ahtme haljasala P6	1091	59.30761	27.46172
+Ahtme park P6	1091	59.32366	27.42174
+Aleviku haljasala P6	531	58.33343	23.99451
+Betooni haljasala P6	198	59.34406	27.28235
+Metsapargi haljasala P6	117	59.41196	27.29469
+Põhja haljasala P6	796	59.39856	27.35098
+Rahvapark P6	117	59.39754	27.27850
+Rannapark P6	255	58.37621	24.49656
+Raudtee park P6	809	58.40563	24.66496
+Tõrvandi haljasala P6	234	58.32517	26.70138
+Uhti haljasala P6	591	58.28750	26.71630
+Ujula park P6	850	58.89429	25.57711
+Uus-Tehase haljasala P6	117	59.41191	27.27127
+Ülase haljasala P6	198	59.33287	27.27549

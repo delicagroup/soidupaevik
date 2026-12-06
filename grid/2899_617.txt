@@ -1,0 +1,7 @@
+Uue-Järvemetsa	1098	57.99659	24.71566
+Laiksaare metskond 69	1098	57.99288	24.70622
+Laiksaare metskond 80	1960	57.98495	24.71641
+Laiksaare metskond 97	1098	57.99557	24.71497
+Edela-Paru	1960	57.98910	24.71851
+Nigula looduskaitseala 3	1098	57.99220	24.71063
+Kagu-Paru	1960	57.98902	24.71981

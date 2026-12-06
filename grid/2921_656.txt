@@ -1,0 +1,5 @@
+Laeva metskond 18	2446	58.42600	26.27365
+Laeva metskond 6	2565	58.42656	26.25334
+Väljaotsa	2565	58.42029	26.24158
+Alam-Pedja looduskaitseala 21	2446	58.43246	26.27475
+Alam-Pedja looduskaitseala 9	2565	58.43159	26.24359

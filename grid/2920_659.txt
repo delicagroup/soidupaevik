@@ -1,0 +1,8 @@
+Laeva metskond 26	2446	58.41570	26.36034
+Ländiluha	2289	58.40219	26.37549
+Alam-Pedja looduskaitseala 122	2289	58.40886	26.36559
+Alam-Pedja looduskaitseala 124	2289	58.40140	26.38289
+Alam-Pedja looduskaitseala 125	2289	58.40330	26.36915
+Alam-Pedja looduskaitseala 142	2289	58.40040	26.38473
+Alam-Pedja looduskaitseala 99	2289	58.40386	26.38261
+Pendiluha	2672	58.40034	26.39881

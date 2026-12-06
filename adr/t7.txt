@@ -1,0 +1,422 @@
+1 Tallinn-Narva tee T7	4487	59.40682	28.02839
+1 Tallinn-Narva tee T7	879	59.36248	27.44846
+11 Tallinna ringtee T7	4048	59.35619	24.88655
+11 Tallinna ringtee T7	583	59.31243	24.56006
+11 Tallinna ringtee T7	590	59.31722	24.50586
+11115 Kurna-Tuhala tee T7	2056	59.35137	24.79043
+11115 Kurna-Tuhala tee T7	29	59.33930	24.82288
+11116 Kanama-Jõgisoo tee T7	598	59.31061	24.56186
+11290 Tallinn-Lagedi tee T7	726	59.41395	24.90163
+11334 Raeküla tee T7	13	59.38734	24.85035
+13103 Lüganuse-Oandu-Tudu tee T7	307	59.34658	27.01536
+13109 Narva-Mustajõe tee T7	721	59.28997	27.91698
+13115 Kohtla - Kohtla-Nõmme tee T7	875	59.36077	27.18788
+13178 Püssi jaama tee T7	390	59.37115	27.04525
+13178 Püssi jaama tee T7	971	59.36363	27.04870
+15 Tallinn-Rapla-Türi tee T7	1290	59.32467	24.76823
+15126 Ambla-Tamsalu tee T7	63	59.18941	25.85407
+15133 Käravete-Aravete tee T7	1248	59.14581	25.75296
+18178 Värska-Ulitina tee T7	2692	57.95257	27.64042
+18179 Värska sanatooriumi tee T7	2692	57.96930	27.62608
+19202 Pärnu-Jaagupi - Kergu tee T7	1442	58.62191	24.53941
+19278 Sindi-Lodja-Silla tee T7	1477	58.34224	24.61982
+2 Tallinn-Tartu-Võru-Luhamaa tee T7	229	58.33804	26.71282
+2 Tallinn-Tartu-Võru-Luhamaa tee T7	3834	58.70955	25.89691
+2 Tallinn-Tartu-Võru-Luhamaa tee T7	859	58.23660	26.69229
+22103 Tartu-Ilmatsalu-Rõhu tee T7	2517	58.38761	26.56297
+22129 Tõrvandi-Lemmatsi tee T7	229	58.33394	26.70941
+22132 Ülenurme-Külitse tee T7	234	58.31219	26.70879
+22133 Reola-Unipiha tee T7	1603	58.29363	26.70990
+22140 Tõrvandi - Roiu - Uniküla tee T7	229	58.33030	26.72620
+22140 Tõrvandi-Roiu-Uniküla tee T7	296	58.32349	26.80223
+22154 Aiamaa-Nõo tee T7	380	58.27680	26.53517
+22155 Nõo-Tamsa tee T7	380	58.27440	26.53286
+22845 Kabina kergliiklustee T7	254	58.36239	26.79704
+24124 Viljandi - Suure-Jaani tee T7	618	58.53115	25.46521
+3540046 Liiva tee T7	1184	58.14664	26.83648
+38 Põltsamaa-Võhma tee T7	2741	58.63515	25.69911
+45 Tartu-Räpina-Värska tee T7	1201	58.37274	26.79700
+45 Tartu-Räpina-Värska tee T7	1412	58.09647	27.46709
+5 Pärnu-Rakvere-Sõmeru tee T7	941	59.36297	26.41739
+51 Viljandi-Põltsamaa tee T7	1490	58.53357	25.94388
+52 Viljandi-Rõngu tee T7	2077	58.27801	25.69214
+5650316 Pargi tee T7	1451	58.91204	25.52448
+5680048 Pustuski tee T7	273	58.35961	24.66138
+6080009 Kuusiku-Tuuleveski tee T7	250	58.10448	26.13346
+72 Sangaste-Tõlliste tee T7	248	57.92481	26.32758
+78 Kuressaare-Kihelkonna-Veere tee T7	1337	58.27334	22.45491
+81 Kärdla-Käina tee T7	3554	58.94776	22.77128
+92 Tartu - Viljandi - Kilingi-Nõmme tee T7	1674	58.36580	25.64476
+92 Tartu - Viljandi - Kilingi-Nõmme tee T7	916	58.35950	26.64420
+9310356 Vana tänav T7	823	58.65648	25.05228
+A. H. Tammsaare tee T7	39	59.40909	24.68030
+A. H. Tammsaare tänav T7	879	59.36727	27.40814
+Aardla tänav T79	254	58.35404	26.69451
+Aasa tänav T7	850	58.87875	25.56612
+Aberoti tee T7	1473	59.31402	27.35333
+Ahtme maantee T7	1091	59.31279	27.44833
+Ahtri tänav T7	49	59.44084	24.75422
+Ahula-Aravete jalgrattatee T7	1544	59.12255	25.73696
+Aia tänav T7	255	58.37849	24.50255
+Aisa tänav T7	255	58.37715	24.51534
+Ajataguse tee T7	1387	59.52968	25.15633
+Akadeemia tee T7	39	59.40548	24.65307
+Ankru tänav T7	254	58.40849	26.69663
+Anne tänav T71	254	58.37301	26.76103
+Anne tänav T73	254	58.37366	26.76227
+Anne tänav T79	254	58.37466	26.76252
+Anton Hansen Tammsaare puiestee T7	255	58.37369	24.51883
+Astangu tänav T7	40	59.40338	24.63989
+Betooni tänav T7	48	59.42700	24.86681
+Carl Robert Jakobsoni tänav T7	254	58.38250	26.70360
+Ebavere kergtee T7	1701	59.10661	26.23252
+Edu tänav T7	850	58.88361	25.52876
+Ehitajate tee T7	255	58.39461	24.53027
+Ehitajate tee T7	40	59.41845	24.65321
+Endla tänav T7	38	59.42814	24.70999
+Filtri tee T7	49	59.42451	24.77726
+Friedrich Reinhold Kreutzwaldi tänav T7	254	58.38909	26.69098
+Gildi tänav T7	254	58.38175	26.72231
+Gonsiori tänav T7	49	59.43234	24.78131
+Haapsalu maantee T7	255	58.38858	24.47624
+Hansu tänav T7	40	59.43672	24.55851
+Haraka tänav T7	255	58.35828	24.56425
+Hariduse tänav T7	879	59.34763	27.41409
+Harju tänav T7	255	58.35820	24.55845
+Harkumetsa tee T7	40	59.40546	24.64527
+Hauaneeme tee T7	1272	59.65771	25.71496
+Hiie tänav T7	255	58.34784	24.57138
+Hiiu tänav T7	37	59.37072	24.68252
+Hipodroomi tänav T7	254	58.34495	26.78068
+Hirve tänav T7	255	58.34891	24.56994
+Idaringtee T7	254	58.34763	26.76205
+Ihaste tee T7	254	58.36765	26.75835
+Ilmatsalu kergliiklustee T7	2517	58.39044	26.55595
+Jaama tänav T7	287	58.06691	27.07127
+Jaama tänav T7	879	59.36282	27.40872
+Jaama tänav T72	254	58.38180	26.74955
+Jaamaküla tee T7	1867	59.30594	27.40321
+Jaamamõisa tänav T7	254	58.38579	26.75115
+Jakob Hurda tänav T7	254	58.38197	26.70524
+Jalaka tänav T71	254	58.34364	26.72422
+Jalaka tänav T73	254	58.34097	26.72513
+Jalgrattatee T7	914	58.69923	22.57789
+Joala tänav T7	178	59.35773	28.18667
+Juhan Smuuli tee T7	48	59.41841	24.84361
+Juurikaru kergliiklustee T7	1514	58.64296	25.07971
+Järva tänav T7	255	58.35710	24.55842
+Järve tee T7	272	58.39690	26.57135
+Järveotsa tee T7	40	59.40899	24.63677
+Järvevana tee T7	49	59.40531	24.73983
+Jõe tänav T7	178	59.38500	28.20384
+Jõeküla tee T7	40	59.43954	24.59596
+Jõeoti tänav T7	40	59.44494	24.58314
+Jõesuu tänav T7	178	59.40602	28.16636
+Jüri Vilmsi tänav T7	49	59.43751	24.77536
+Kaalepi-Seidla kergliiklustee T7	2893	59.09576	25.69492
+Kaare tänav T7	879	59.34742	27.41233
+Kadaka puiestee T7	37	59.38247	24.63817
+Kadaka tee T7	40	59.39916	24.64276
+Kadakaranna tänav T7	1387	59.52751	25.15593
+Kaevu tänav T7	255	58.40184	24.50173
+Kakumäe tee T7	40	59.44093	24.59657
+Kalasadama tänav T7	51	59.44836	24.75320
+Kalevi puiestee T7	255	58.34780	24.56981
+Kalevi tänav T75	254	58.36887	26.73530
+Kampri tänav T7	38	59.40862	24.72979
+Kanali tänav T7	255	58.37951	24.52432
+Kannikese tänav T7	254	58.37131	26.68331
+Kannusaare tee T7	780	57.74079	26.62065
+Karja tänav T7	255	58.37755	24.52006
+Karusselli tänav T7	255	58.37434	24.51864
+Kase tänav T7	50	59.45456	24.85349
+Kasekese tänav T7	850	58.88596	25.53360
+Kastani tänav T7	1474	59.33653	27.38025
+Kasteheina tänav T7	2056	59.34856	24.77521
+Kaubasadama tee T7	276	58.39621	24.44862
+Kaunase puiestee T7	254	58.37356	26.76587
+Kaunase puiestee T70	254	58.37445	26.77286
+Kaupmehe tänav T7	254	58.34624	26.74782
+Keevise tänav T7	48	59.42023	24.79801
+Kergliiklustee T7	1290	59.33270	24.77325
+Kergliiklustee T7	2056	59.34944	24.77449
+Kergliiklustee T7	537	59.29240	24.85434
+Kesk tänav T7	255	58.39027	24.46438
+Keskküla tänav T7	40	59.42383	24.61607
+Kesktee T7	50	59.49114	24.85753
+Kiigemäe tänav T7	254	58.35014	26.78241
+Kiiu-Jaanukse tee T7	898	59.47079	25.36588
+Kirsi tänav T7	255	58.39963	24.50811
+Kitsaare tee T7	2218	58.22232	25.31107
+Kitsarööpa tee T7	37	59.39055	24.69757
+Kivi tänav T7	311	57.86038	26.98763
+Kloostrimetsa tee T7	50	59.47414	24.89137
+Kolde tänav T7	254	58.34801	26.72178
+Kolgaküla-Hara tee T7	672	59.54243	25.68559
+Kolgaküla-Suurekõrve tee T7	672	59.52996	25.65448
+Kooli tänav T7	255	58.38080	24.52043
+Kopli tee T7	54	59.39442	24.79860
+Kopli tänav T7	51	59.45487	24.69154
+Kraavi ringtee T7	3023	57.86163	26.54388
+Kristeni tänav T7	40	59.43962	24.57564
+Krulli tänav T7	51	59.45033	24.72183
+Kuldala tee T7	54	59.40127	24.80159
+Kullerkupu tänav T7	2056	59.35277	24.77845
+Kullerkupu tänav T7	82	59.32370	24.38578
+Kurna tee T7	534	59.31540	24.84965
+Kursi-Raudoja tee T7	4426	59.40243	25.46972
+Kuusalu-Vanakoolimaja tee T7	1522	59.46308	25.41835
+Kuuseheki tänav T7	583	59.33047	24.57069
+Kärsna tee T7	793	57.86153	26.48761
+Kõrgepinge tänav T7	40	59.41480	24.66592
+Künnapuu tänav T7	50	59.45420	24.82885
+Küti tee T7	54	59.39640	24.79568
+Laagna tee T7	48	59.44148	24.86146
+Laeva tänav T7	49	59.44067	24.75808
+Lagedi tee T7	48	59.44187	24.90310
+Lahepera-Toruküla tee T7	3551	58.60162	27.15390
+Lai tänav T7	254	58.38353	26.71979
+Lai tänav T7	255	58.38745	24.50749
+Laki tänav T7	38	59.42281	24.68607
+Lammi tänav T7	40	59.43364	24.68199
+Lasteaia tänav T7	534	59.30568	24.83451
+Lauri tee T7	50	59.48680	24.84954
+Lehiku tee T7	50	59.48598	24.84904
+Lembitu tänav T7	255	58.35376	24.56650
+Lemmatsi tänav T7	254	58.35244	26.70160
+Lemmiku tänav T7	37	59.36398	24.65883
+Lemski tee T7	3320	58.06820	25.88361
+Lennuki tänav T7	255	58.35691	24.56664
+Lepiku tee T7	50	59.47961	24.88358
+Lesta tänav T7	40	59.44962	24.60220
+Liiapeksi-Kemba tee T7	3851	59.44696	25.65346
+Liikuri tänav T7	48	59.44051	24.81682
+Liiva tänav T7	255	58.37852	24.52136
+Liiva tänav T7	380	58.27498	26.54474
+Lille tänav T7	255	58.39921	24.50937
+Linnamäe tee T7	48	59.44821	24.86488
+Linnu tee T7	38	59.41523	24.69709
+Lipuväljak T7	263	58.05850	26.49642
+Lodumetsa tee T7	50	59.49226	24.85827
+Loksa-Risti tee T7	2123	59.56930	25.76790
+Lubja tänav T7	255	58.40033	24.48850
+Luha tänav T7	311	57.83408	27.03243
+Läike tee T7	54	59.39697	24.82299
+Lääne tänav T7	119	59.34726	24.06819
+Maarjamõisa kergtee T7	1248	59.13231	25.74471
+Maeru tee T7	172	59.30708	24.24589
+Mahla tänav T7	37	59.37379	24.71876
+Mahlamäe tänav T7	379	58.23017	26.43179
+Mai tänav T7	255	58.37289	24.53055
+Maidla-Kiviõli kergliiklustee T7	1176	59.33927	27.00095
+Maidla-Savala jalgtee T7	1176	59.32833	27.01090
+Malmi tänav T7	879	59.35901	27.44606
+Malmö tänav T7	255	58.38577	24.50354
+Merekalda tänav T7	255	58.38596	24.46753
+Merimetsa tänav T7	255	58.35757	24.56238
+Merirahu tänav T7	40	59.44651	24.61234
+Metsa tänav T7	255	58.36682	24.55159
+Metsamarja põik T7	1387	59.52016	25.15311
+Mooni tänav T7	38	59.41854	24.70428
+Muhu kergtee T7	1484	58.60567	23.23287
+Mureli tänav T7	254	58.35900	26.69568
+Mustamäe tee T7	39	59.40321	24.67957
+Muuseumi tee T7	254	58.39347	26.74589
+Mäe tänav T7	255	58.39007	24.52867
+Mäeoja tee T7	1453	58.46948	24.81410
+Mändjala kergtee T7	1061	58.22049	22.34814
+Männiku tee T7	37	59.37090	24.71773
+Männimetsa tee T7	254	58.35047	26.77856
+Mõigu tee T7	54	59.39542	24.81374
+Mõõnaste tee T7	1407	58.23081	25.53392
+Naistevalla tee T7	326	58.28188	25.34186
+Narva maantee T7	48	59.45243	24.85936
+Narva maantee T7	879	59.36045	27.43131
+Niidu tänav T7	255	58.39584	24.54128
+Niidu tänav T7	850	58.88452	25.52787
+Nikolai Lunini tänav T7	254	58.36920	26.69838
+Nikolai tänav T7	255	58.38048	24.50065
+Nina-Toruküla tee T7	226	58.58781	27.15934
+Nisumäe tee T7	2136	59.54951	25.55354
+Nooda tee T7	40	59.44881	24.60655
+Näituse tänav T7	254	58.37843	26.70547
+Nõmme tee T7	38	59.41133	24.71505
+Oja tänav T7	255	58.39670	24.49830
+Opmani tee T7	1288	59.32803	24.79979
+Optika tänav T7	254	58.35604	26.67285
+Padriku tee T7	50	59.48205	24.84916
+Paide maantee T7	255	58.36595	24.59243
+Paide maantee kergliiklustee T7	274	58.37579	24.62265
+Paju tänav T7	254	58.37957	26.74173
+Palderjani tee T7	50	59.49053	24.86065
+Paldiski maantee T7	40	59.40506	24.61461
+Paljassaare tee T7	51	59.47798	24.70214
+Pallase puiestee T71	254	58.35439	26.78346
+Pallasti tänav T7	48	59.43311	24.79823
+Papiniidu tänav T7	255	58.36321	24.53603
+Pardi tänav T7	255	58.37617	24.51560
+Peetri tee T7	54	59.39106	24.80806
+Peetri tänav T76	254	58.38976	26.73321
+Peetrijaani-Jõujaama tee T7	1528	59.41638	25.28904
+Pendi tänav T7	48	59.43332	24.91444
+Peterburi tee T7	48	59.43774	24.88038
+Petseri tänav T7	311	57.84081	26.99847
+Pikaliiva tänav T7	40	59.42611	24.62117
+Pikkaru tee T7	2415	59.32054	24.80520
+Pirita tee T7	49	59.45354	24.80899
+Priisle tee T7	48	59.45442	24.88477
+Printsu tee T7	40	59.42954	24.61250
+Puiestee tänav T73	254	58.38604	26.73856
+Punane tänav T7	48	59.43980	24.86505
+Purde tänav T7	254	58.36228	26.74206
+Puru tee T7	879	59.34946	27.42042
+Pärnamäe tee T7	50	59.47146	24.90010
+Pärnu maantee T7	49	59.41220	24.73841
+Pääsukese tänav T7	119	59.35582	24.06402
+Põhja puiestee T7	51	59.44453	24.75153
+Raadiku tänav T7	48	59.43963	24.88656
+Raba tänav T7	255	58.40002	24.51677
+Rabaküla tänav T7	39	59.41307	24.68214
+Raeküla raudtee T7	255	58.36144	24.56910
+Rahu tee T7	48	59.45051	24.86212
+Rahu tänav T7	879	59.36348	27.40794
+Raja tänav T7	39	59.39586	24.66230
+Randvere tee T7	50	59.47977	24.85173
+Ranna promenaad T7	53	59.48888	25.45379
+Ranniku tee T7	50	59.48851	24.85933
+Raudkivi tee T7	54	59.40267	24.80786
+Raudtee tänav T7	254	58.36053	26.71645
+Raudtee tänav T7	37	59.37540	24.65200
+Raudtee tänav T7	794	57.82580	26.50820
+Raudtee tänav T7	879	59.36057	27.44231
+Ravila tänav T73	254	58.40084	26.67081
+Ravila tänav T75	254	58.40456	26.66839
+Ravila tänav T79	254	58.40527	26.66967
+Rehepapi tee T7	229	58.33986	26.70106
+Reidi tee T7	49	59.44204	24.77442
+Riia maantee T7	2	58.34812	25.58186
+Riia maantee T7	255	58.37600	24.53586
+Riia tänav T77	254	58.36467	26.69984
+Rimmu tee T7	317	58.26581	25.40753
+Ringi tänav T7	255	58.38306	24.49173
+Ringtee tänav T7	254	58.34315	26.71619
+Ristiku tänav T7	534	59.30479	24.81889
+Ritsiku tänav T7	2656	57.63346	26.64222
+Roheline tänav T7	255	58.40190	24.49782
+Rohu tänav T7	254	58.39731	26.71807
+Rohu tänav T7	255	58.39828	24.50130
+Roosaare tee T7	54	59.39927	24.80881
+Roosi tänav T7	850	58.88826	25.52907
+Roosi tänav T71	254	58.38879	26.73769
+Roosi tänav T79	254	58.38985	26.74179
+Roostiku tänav T7	40	59.43840	24.55985
+Rukkilille tänav T7	2056	59.35309	24.77628
+Räime tänav T7	40	59.44621	24.58593
+Rävala puiestee T7	49	59.43392	24.75975
+Rääma tänav T7	255	58.39027	24.52116
+Sadulametsa tee T7	780	57.74262	26.64033
+Sambla tänav T7	255	58.35080	24.57684
+Seidla-Ahula jalgrattatee T7	2893	59.10082	25.70425
+Sepa tänav T7	51	59.46183	24.67813
+Sepamäe tee T7	534	59.31499	24.84212
+Seruküla tee T7	1434	58.32318	25.25369
+Side tänav T7	255	58.37936	24.51421
+Sikuti tänav T7	40	59.45302	24.59188
+Sipelga tänav T7	39	59.40738	24.69825
+Sompa tee T7	50	59.48002	24.87662
+Sompa tänav T7	879	59.35631	27.39243
+Sonda-Kiviõli jalgtee T7	1691	59.35360	26.87007
+Soo tänav T7	255	58.38843	24.46133
+Soo tänav T7	879	59.36318	27.44729
+Sookaera-Nõmme tee T7	2052	59.27394	24.80357
+Sulemõisa tee T7	1488	57.66655	26.64439
+Suur-Jõe tänav T7	255	58.38751	24.51327
+Suur-Sõjamäe tänav T7	48	59.41571	24.84460
+Suure-Jaani - Olustvere tee T7	3780	58.54140	25.52788
+Suve tänav T7	51	59.43539	24.73067
+Sõle tänav T7	51	59.43835	24.70823
+Sõpruse puiestee T7	39	59.39849	24.67973
+Sõpruse tänav T7	401	59.09865	27.30440
+Sõrve maantee T7	2542	58.22879	22.39182
+Sügaoru tänav T7	380	58.26720	26.53555
+Taara tänav T7	37	59.37352	24.67343
+Tallinna maantee T7	255	58.40015	24.49304
+Taludevahe tänav T7	40	59.43602	24.56586
+Tamme puiestee T73	254	58.35568	26.69683
+Tamme tänav T7	1290	59.34022	24.77265
+Tamme tänav T7	1474	59.33443	27.38414
+Tamme-Kangru tee T7	2056	59.34184	24.78697
+Tammeoksa tänav T7	254	58.35157	26.69483
+Tammetalu tänav T7	1290	59.33247	24.77815
+Tammetõru tänav T7	254	58.35126	26.69265
+Tammiku tee T7	82	59.31601	24.35947
+Tammiste raudtee T7	255	58.39729	24.55420
+Tammiste tee T7	255	58.37839	24.56069
+Tanni tee T7	270	58.34613	26.54124
+Tanuma tänav T7	40	59.42939	24.63002
+Tartu maantee T7	379	58.22460	26.40808
+Tedre tänav T7	38	59.41770	24.70929
+Tehase tänav T7	178	59.35940	28.15461
+Tehnika tänav T7	49	59.41988	24.75861
+Telliskivi tänav T7	51	59.43969	24.72570
+Tiskre tee T7	40	59.43688	24.58175
+Tiskrevälja tänav T7	40	59.44079	24.57187
+Tondi tänav T7	49	59.41224	24.73441
+Toome puiestee T7	37	59.37934	24.63253
+Tuljaku tänav T7	850	58.88403	25.52786
+Tuukri tänav T7	49	59.44119	24.78088
+Tähesaju tee T7	48	59.44099	24.85411
+Tänassilma tee T7	535	59.33535	24.63202
+Tõdva-Hageri kergtee T7	305	59.21393	24.66153
+Tõusu tee T7	1533	59.52105	25.27332
+Tööstuse tänav T7	51	59.45377	24.70552
+Tööstuse tänav T7	534	59.31101	24.83368
+Ujula tänav T75	254	58.39391	26.71211
+Uku puiestee T7	255	58.35417	24.56285
+Uus-Sauga tänav T7	255	58.39284	24.48717
+Uus-Tehase tänav T7	117	59.41059	27.25934
+Vaarika tänav T7	254	58.35355	26.69301
+Vabaduse puiestee T7	37	59.37157	24.66120
+Vabaõhumuuseumi tee T7	40	59.44748	24.60645
+Vahe tee T7	890	58.16262	25.39426
+Vahe tänav T7	255	58.39448	24.47680
+Vahi tänav T74	254	58.40391	26.71061
+Vahtramäe tee T7	50	59.48988	24.85625
+Vaikne tänav T7	379	58.22368	26.42485
+Vaksali tänav T7	254	58.37152	26.71095
+Valdeku tänav T7	37	59.37545	24.72305
+Valga maantee T7	379	58.21130	26.38987
+Valge tänav T7	48	59.44366	24.81480
+Valkla tee T7	898	59.45578	25.34726
+Vana-Joala tee T7	178	59.35675	28.14890
+Vana-Järveküla tee T7	46	59.38181	24.80216
+Vana-Kalamaja tänav T7	51	59.44214	24.73752
+Vana-Keila maantee T7	583	59.31412	24.56055
+Vana-Rannamõisa tee T7	40	59.43656	24.60815
+Vana-Sauga tänav T7	255	58.39182	24.47542
+Vanaaseme tee T7	895	58.42540	26.64700
+Vanatee T7	2116	58.40419	26.67883
+Variku tänav T7	254	58.35212	26.70712
+Vasara tänav T7	23	59.41536	24.55654
+Vasara tänav T7	254	58.35240	26.72676
+Veerenni tänav T7	49	59.41764	24.75203
+Vektori tänav T7	254	58.35311	26.67721
+Veski tänav T7	534	59.31189	24.83923
+Veski tänav T7	879	59.36224	27.41534
+Veskitaguse tee T7	1524	59.33067	24.95212
+Vilja tänav T7	850	58.88898	25.52991
+Viljandi maantee T7	37	59.36507	24.76022
+Voika tänav T7	380	58.27265	26.52470
+Volmre tänav T7	40	59.42302	24.62954
+Väike-Posti tänav T7	255	58.37702	24.51888
+Väljamäe põik T7	869	59.32904	24.83666
+Väljaotsa tee T7	46	59.38789	24.80112
+Väljaotsa-Pohla tee T7	2802	59.47999	25.78810
+Vääna tänav T7	37	59.38339	24.66683
+Väätsa-Reopalu kergliiklustee T7	604	58.88835	25.45673
+Võru tänav T71	254	58.36099	26.72121
+Võru tänav T73	254	58.36018	26.72081
+Võru tänav T75	254	58.35639	26.72168
+Võsa tee T7	50	59.48117	24.84931
+Õismäe tee sisering T7	40	59.41756	24.64970
+Ülemiste tee T7	48	59.42451	24.79763

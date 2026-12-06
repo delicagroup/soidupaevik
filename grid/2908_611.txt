@@ -1,0 +1,18 @@
+Kuremõõga	2706	58.16142	24.47550
+Metste-Piirumi	2706	58.17606	24.45775
+Metste-Pikla	2706	58.17572	24.45723
+Metsteranna	2706	58.17645	24.45785
+Surju metskond 75	2706	58.16348	24.47924
+Luitemaa looduskaitseala 14	2706	58.16966	24.47476
+Luitemaa looduskaitseala 15	2706	58.17423	24.45600
+Luitemaa looduskaitseala 48	2706	58.16938	24.44966
+Luitemaa looduskaitseala 49	2706	58.16833	24.44798
+Luitemaa looduskaitseala 5	2706	58.16408	24.47337
+Luitemaa looduskaitseala 50	2706	58.16784	24.44630
+Luitemaa looduskaitseala 58	2706	58.17402	24.46256
+Luitemaa looduskaitseala 59	2706	58.17301	24.46691
+Luitemaa looduskaitseala 60	2706	58.17182	24.46638
+Lülle-Jaani	2706	58.17560	24.45550
+Harjaka	2706	58.16671	24.47997
+Sepa	2706	58.17383	24.47956
+Servaki	2706	58.17559	24.47235

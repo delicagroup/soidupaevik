@@ -1,0 +1,6 @@
+Uus-Pannjärve liivakarjäär	2016	59.28536	27.56308
+Ahtme metskond 25	2016	59.28248	27.58097
+Ahtme metskond 26	881	59.29360	27.59189
+Põhja-Pannjärve liivakarjäär	2016	59.28626	27.56350
+Pannjärve karjäär	2016	59.28190	27.56114
+Põlevkivi	881	59.29687	27.59808

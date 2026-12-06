@@ -1,0 +1,8 @@
+Tiirlaid	163	58.21805	22.48946
+Roomassaare tee 12	163	58.21359	22.50610
+Roomassaare tee 12/1	163	58.21666	22.50451
+Roomassaare tee 12/2	163	58.21637	22.50495
+Roomassaare tee 14	163	58.21876	22.49818
+Roomassaare tee 7	163	58.21982	22.50779
+Roomassaare tee 7a	163	58.21977	22.50741
+Kullimäe tee 3a	163	58.21985	22.50457

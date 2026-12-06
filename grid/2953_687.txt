@@ -1,0 +1,6 @@
+Agusalu looduskaitseala 14	3634	59.07427	27.48550
+Agusalu looduskaitseala 3	3634	59.07959	27.49588
+Agusalu looduskaitseala 30	2803	59.07122	27.48516
+Agusalu looduskaitseala 31	2803	59.06910	27.50313
+Alajõe metskond 23	2803	59.06411	27.48572
+Permisküla metskond 26	4647	59.06270	27.51291

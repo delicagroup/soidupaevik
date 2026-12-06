@@ -1,0 +1,10 @@
+Ahtme-Raudi raudtee R6	1091	59.30929	27.47039
+Laevaremonditehase harutee R6	51	59.45558	24.68974
+Majaka raudteeharu R6	119	59.34971	24.06798
+Naissaare raudtee R6	45	59.55583	24.52636
+Raudteeharu R6	4	59.46048	24.97348
+Sadama raudtee R6	4	59.48654	24.96569
+Supelrand R6	695	59.46048	28.03138
+Tapa-Narva raudtee R6	3628	59.35906	27.06946
+Tapa-Tartu raudtee R6	480	58.63295	26.55619
+Tartu-Valga raudtee R6	1627	58.06689	26.24503

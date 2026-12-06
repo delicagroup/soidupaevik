@@ -1,0 +1,23 @@
+Uus-Saueaugu	1532	59.15504	24.98944
+Mahtra looduskaitseala 12	1882	59.15540	24.96270
+Mahtra looduskaitseala 13	1882	59.15798	24.97364
+Mahtra looduskaitseala 14	1882	59.15274	24.97609
+Mahtra looduskaitseala 15	1882	59.14921	24.97585
+Mahtra looduskaitseala 2	1882	59.14527	24.97823
+Mahtra looduskaitseala 3	1882	59.15025	24.98123
+Mahtra looduskaitseala 6	1532	59.14792	24.98840
+Mahtra looduskaitseala 8	1532	59.15393	24.98600
+Kannukse mets	1882	59.14745	24.97041
+Paunküla metskond 132	1882	59.14758	24.96308
+Paunküla metskond 201	1882	59.14932	24.96712
+Paunküla metskond 361	1532	59.15517	24.99194
+Paunküla metskond 381	1532	59.15634	24.99919
+Pärna mets	1882	59.14804	24.96933
+Vahastu metskond 5	3960	59.14191	24.99120
+Suure-Läätsimäe	1882	59.15118	24.96170
+Saluheina	3960	59.14023	24.97950
+Säärevälja	3960	59.14258	24.98394
+Kopli	1532	59.15718	24.98561
+Kaasiku	1882	59.14752	24.97838
+Soosaare	1882	59.15113	24.96733
+Suurekopli raba	1882	59.15559	24.97507

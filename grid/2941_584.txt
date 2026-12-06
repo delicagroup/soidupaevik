@@ -1,0 +1,10 @@
+Silmarahu	1056	58.83906	23.38720
+Silmarahu lõunaots	1056	58.83849	23.38859
+Silmarahu põhjarahuke	1056	58.83952	23.38613
+Lõuna-Liia	1056	58.83628	23.39859
+Väike-Anemaa põhjaots	3038	58.83214	23.37447
+Anemaa idarahuke	3038	58.83138	23.37623
+Väike-Anemaa lõunarahuke	3038	58.83115	23.37495
+Väike-Anemaa rahuke	3038	58.83149	23.37310
+Anemaa	3038	58.82903	23.37232
+Anemaa lõunatipp	3038	58.82779	23.37278

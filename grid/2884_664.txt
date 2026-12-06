@@ -1,0 +1,7 @@
+Antsla metskond 110	2538	57.68014	26.56380
+Antsla metskond 114	2538	57.68440	26.56150
+Kautsi-Metsavahi	801	57.69853	26.57805
+Kautsi-Metsavahi/1	801	57.69939	26.57770
+Lambri	801	57.69938	26.56570
+Viirapalu-Kautsi tee	801	57.69883	26.57795
+Raivo-Mändiko	2538	57.68261	26.56217

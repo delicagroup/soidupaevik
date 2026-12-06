@@ -1,0 +1,59 @@
+Merekalda	1957	59.46307	26.86631
+Meriküla tee	1957	59.46112	26.86093
+Tuuleveski	2862	59.46670	26.84700
+Aseri maastikukaitseala 3	2862	59.47081	26.84005
+Aseri savimaardla	1957	59.46048	26.86605
+Aseriaru tee L3	2862	59.46667	26.84292
+Arukalda	2862	59.46519	26.85794
+Metsakalda	2862	59.46582	26.85486
+Reeskalda	2862	59.46577	26.85565
+Reeskalda tee 16	1957	59.46136	26.85818
+Reinumetsa	2862	59.46627	26.85180
+Keraamiku AÜ, Paekalda tn 11	1957	59.46004	26.85898
+Keraamiku AÜ, Paekalda tn 13	1957	59.46011	26.85909
+Keraamiku AÜ, Paekalda tn 15	1957	59.46003	26.85988
+Keraamiku AÜ, Paekalda tn 17	1957	59.46004	26.86033
+Keraamiku AÜ, Paekalda tn 17/1	1957	59.46020	26.86041
+Keraamiku AÜ, Paekalda tn 19	1957	59.46004	26.86096
+Keraamiku AÜ, Paekalda tn 19a	1957	59.46016	26.86109
+Keraamiku AÜ, Paekalda tn 3	1957	59.46007	26.85697
+Keraamiku AÜ, Paekalda tn 7	1957	59.46000	26.85803
+Keraamiku AÜ, Ranna tn 1	1957	59.46044	26.85596
+Keraamiku AÜ, Ranna tn 10	1957	59.46042	26.85817
+Keraamiku AÜ, Ranna tn 11	1957	59.46074	26.85822
+Keraamiku AÜ, Ranna tn 12	1957	59.46035	26.85870
+Keraamiku AÜ, Ranna tn 13	1957	59.46092	26.85880
+Keraamiku AÜ, Ranna tn 14	1957	59.46035	26.85900
+Keraamiku AÜ, Ranna tn 15	1957	59.46080	26.85913
+Keraamiku AÜ, Ranna tn 16	1957	59.46037	26.85967
+Keraamiku AÜ, Ranna tn 17	1957	59.46089	26.85961
+Keraamiku AÜ, Ranna tn 18	1957	59.46038	26.86019
+Keraamiku AÜ, Ranna tn 19	1957	59.46085	26.86007
+Keraamiku AÜ, Ranna tn 2	1957	59.46010	26.85624
+Keraamiku AÜ, Ranna tn 20	1957	59.46040	26.86069
+Keraamiku AÜ, Ranna tn 3	1957	59.46070	26.85617
+Keraamiku AÜ, Ranna tn 5	1957	59.46076	26.85677
+Keraamiku AÜ, Ranna tn 6	1957	59.46027	26.85726
+Keraamiku AÜ, Ranna tn 6/1	1957	59.46032	26.85725
+Keraamiku AÜ, Ranna tn 7	1957	59.46074	26.85735
+Keraamiku AÜ, Ranna tn 8	1957	59.46041	26.85784
+Keraamiku AÜ, Ranna tn 9	1957	59.46086	26.85782
+Lepa	2862	59.46337	26.85319
+Tärmi	2862	59.46427	26.84983
+Paekalda	2862	59.46841	26.85106
+Paekalda tänav J1	1957	59.46002	26.85958
+Lamba	2862	59.46639	26.84024
+Ranna tänav J1	1957	59.46073	26.85709
+Valliserva	1957	59.46287	26.86565
+Õnne	2862	59.46709	26.84074
+Virve	2862	59.46758	26.84098
+Ilumetsa	2862	59.46442	26.85114
+Ilumäe	2862	59.46072	26.85367
+Ilumäe juurdelõige	1957	59.46032	26.85505
+Krooksu	2862	59.46492	26.84542
+Naadi	2862	59.46598	26.84162
+Tassi	2862	59.46055	26.84803
+Nordi	2862	59.46568	26.85826
+Ranna	2862	59.46671	26.85513
+Ranna tänav	1957	59.46055	26.85826
+Rätsepa	2862	59.46157	26.85100

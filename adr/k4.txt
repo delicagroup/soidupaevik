@@ -1,0 +1,3 @@
+Kalmistu K4	80	58.26755	22.52650
+Narva-Jõesuu kraav K4	695	59.43085	27.99717
+Veriora-Viluste kergtee K4	294	57.99992	27.34017

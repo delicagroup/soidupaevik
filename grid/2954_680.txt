@@ -1,0 +1,10 @@
+35 Iisaku-Tudulinna-Avinurme tee	4643	59.08447	27.20438
+Muraka looduskaitseala 4	3803	59.09238	27.23203
+Iisaku metskond 102	3803	59.08950	27.23322
+Iisaku metskond 158	3803	59.08926	27.22022
+Iisaku metskond 16	2984	59.08010	27.23688
+Iisaku metskond 62	3803	59.08629	27.21617
+Iisaku metskond 99	4643	59.08425	27.20065
+Ristikivi	3803	59.08986	27.22905
+Kuuse-Jaani	4643	59.08636	27.20816
+Kuuse-Raini	3803	59.09172	27.23628

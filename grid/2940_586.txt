@@ -1,0 +1,18 @@
+Mustakivi-Laekarahu	3038	58.81020	23.44028
+Mustakivi-Laekarahu lõunaots	3038	58.80653	23.44454
+Mustarahuke	3038	58.80340	23.44775
+Lõuna-Siimurahu	3038	58.80235	23.47061
+Lõuna-Siimurahu lõunaots	3038	58.80111	23.47026
+Põhja-Siimurahu	3038	58.80499	23.46627
+Põhja-Siimurahu lääneots	3038	58.80549	23.46554
+Sinirahuke	3038	58.80266	23.44794
+Laekarahuke	3038	58.80137	23.45023
+Lääne-Paljarahu	3038	58.80084	23.44259
+Lääne-Riiurahu	1056	58.81661	23.46669
+Sassirahuke	1056	58.80803	23.47611
+Roherahuke	3038	58.80213	23.44865
+Ida-Riiurahu	1056	58.81733	23.47067
+Vana-Mihkli	1056	58.81485	23.46774
+Tauksi lõunatipp	1056	58.81090	23.45863
+Paljarahu	3038	58.80098	23.44418
+Matsalu rahvuspark 253	1056	58.81746	23.47511

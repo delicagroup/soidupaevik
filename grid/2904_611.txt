@@ -1,0 +1,12 @@
+Luitemaa looduskaitseala 27	2620	58.09603	24.47806
+Luitemaa looduskaitseala 30	2620	58.09322	24.47364
+Luitemaa looduskaitseala 32	2620	58.09196	24.46992
+Luitemaa looduskaitseala 34	2620	58.09619	24.46850
+Luitemaa looduskaitseala 36	2620	58.09053	24.47048
+Luitemaa looduskaitseala 37	2620	58.08971	24.47485
+Luitemaa looduskaitseala 38	2620	58.09202	24.46897
+Luitemaa looduskaitseala 43	2620	58.09973	24.46623
+Luitemaa looduskaitseala 44	2620	58.09582	24.46798
+Luitemaa looduskaitseala 56	2620	58.09838	24.46747
+Luitemaa looduskaitseala 57	2620	58.09567	24.46919
+Rannamaja	2620	58.09841	24.47550

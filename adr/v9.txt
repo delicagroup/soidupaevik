@@ -1,0 +1,6 @@
+Emajõgi V9	254	58.35069	26.75033
+Kudruküla oja V9	178	59.42986	28.06823
+Mustvee ranna-ala V9	693	58.82611	26.94589
+Pruuka kraav V9	178	59.42132	28.05291
+Veehoidla saar V9	721	59.28923	28.00668
+Vääska saar V9	178	59.29772	28.04232

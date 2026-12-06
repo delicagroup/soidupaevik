@@ -1,0 +1,76 @@
+Fredi	242	58.91492	22.79249
+Fredi	3619	58.86661	23.04211
+Fredi	779	57.75757	26.43433
+Fredi/1	242	58.91471	22.79277
+Fredriks	1399	59.22179	23.51705
+Frei	2693	59.54164	24.53251
+Freia	3432	58.66906	23.71204
+Freibergi	2693	59.54110	24.53356
+Freiburgi	364	58.13197	26.78694
+Freiburgi/1	364	58.13121	26.78590
+Fridhem	2573	58.99448	23.24090
+Fridholmi	240	59.01548	23.41844
+Friedebert Tuglase tänav T1	254	58.38974	26.69949
+Friedebert Tuglase tänav T1	287	58.05575	27.05681
+Friedebert Tuglase tänav T11	254	58.38540	26.69241
+Friedebert Tuglase tänav T19	254	58.38397	26.69014
+Friedebert Tuglase tänav T2	287	58.05588	27.05302
+Friedebert Tuglase tänav T3	254	58.38830	26.69915
+Friedebert Tuglase tänav T4	254	58.38680	26.69641
+Friedebert Tuglase tänav T5	254	58.38662	26.69577
+Friedentali	3462	58.67663	26.60898
+Friedenthali	502	59.07677	26.56037
+Friedrich Kuhlbarsi tänav	49	59.43266	24.77437
+Friedrich Reinhold Kreutzwaldi park	311	57.84524	26.98902
+Friedrich Reinhold Kreutzwaldi tänav	149	58.94265	23.53633
+Friedrich Reinhold Kreutzwaldi tänav	311	57.84203	27.00069
+Friedrich Reinhold Kreutzwaldi tänav	464	58.65351	25.98619
+Friedrich Reinhold Kreutzwaldi tänav	465	59.33484	25.33521
+Friedrich Reinhold Kreutzwaldi tänav L1	161	59.35028	26.34578
+Friedrich Reinhold Kreutzwaldi tänav L1	464	58.65262	25.98553
+Friedrich Reinhold Kreutzwaldi tänav L1	609	58.81068	25.40992
+Friedrich Reinhold Kreutzwaldi tänav L2	161	59.35091	26.33158
+Friedrich Reinhold Kreutzwaldi tänav L2	609	58.81532	25.41488
+Friedrich Reinhold Kreutzwaldi tänav L3	161	59.35143	26.32901
+Friedrich Reinhold Kreutzwaldi tänav L3	609	58.81289	25.41236
+Friedrich Reinhold Kreutzwaldi tänav L4	161	59.35152	26.33356
+Friedrich Reinhold Kreutzwaldi tänav L5	161	59.34999	26.33068
+Friedrich Reinhold Kreutzwaldi tänav T1	254	58.38489	26.70406
+Friedrich Reinhold Kreutzwaldi tänav T1	311	57.85146	26.98693
+Friedrich Reinhold Kreutzwaldi tänav T1	49	59.43476	24.77218
+Friedrich Reinhold Kreutzwaldi tänav T10	254	58.38877	26.69011
+Friedrich Reinhold Kreutzwaldi tänav T11	254	58.38871	26.68981
+Friedrich Reinhold Kreutzwaldi tänav T12	254	58.38864	26.68944
+Friedrich Reinhold Kreutzwaldi tänav T13	254	58.39129	26.69275
+Friedrich Reinhold Kreutzwaldi tänav T14	254	58.38857	26.68907
+Friedrich Reinhold Kreutzwaldi tänav T15	254	58.38847	26.68856
+Friedrich Reinhold Kreutzwaldi tänav T19	254	58.39526	26.68966
+Friedrich Reinhold Kreutzwaldi tänav T2	254	58.38670	26.69779
+Friedrich Reinhold Kreutzwaldi tänav T2	311	57.83410	27.00743
+Friedrich Reinhold Kreutzwaldi tänav T2	49	59.43310	24.76789
+Friedrich Reinhold Kreutzwaldi tänav T21	254	58.39638	26.68897
+Friedrich Reinhold Kreutzwaldi tänav T23	254	58.39668	26.69124
+Friedrich Reinhold Kreutzwaldi tänav T3	254	58.38625	26.69837
+Friedrich Reinhold Kreutzwaldi tänav T3	311	57.83459	27.00628
+Friedrich Reinhold Kreutzwaldi tänav T4	254	58.38762	26.69620
+Friedrich Reinhold Kreutzwaldi tänav T4	311	57.84021	27.00272
+Friedrich Reinhold Kreutzwaldi tänav T5	254	58.38811	26.69527
+Friedrich Reinhold Kreutzwaldi tänav T6	254	58.38916	26.69223
+Friedrich Reinhold Kreutzwaldi tänav T61	254	58.39161	26.68922
+Friedrich Reinhold Kreutzwaldi tänav T62	254	58.39357	26.68845
+Friedrich Reinhold Kreutzwaldi tänav T63	254	58.39329	26.68594
+Friedrich Reinhold Kreutzwaldi tänav T64	254	58.39347	26.68469
+Friedrich Reinhold Kreutzwaldi tänav T66	254	58.39623	26.68844
+Friedrich Reinhold Kreutzwaldi tänav T7	254	58.38909	26.69098
+Friedrich Reinhold Kreutzwaldi tänav T8	254	58.38881	26.69032
+Friedrich Reinhold Kreutzwaldi tänav T9	254	58.39023	26.69790
+Friedrich Reinhold Kreutzwaldi tänava lõik 1	117	59.39312	27.26435
+Friedrich Reinhold Kreutzwaldi tänava lõik 2	117	59.39409	27.26852
+Friedrich Robert Faehlmanni tee	392	58.98491	26.25190
+Friedrich Robert Faehlmanni tänav T1	49	59.43476	24.77218
+Friedrich Robert Faehlmanni tänav T3	49	59.43819	24.77993
+Friida	803	58.86100	24.77026
+From-Jobbesa	1653	59.02494	23.22169
+Kärna-Fredi	779	57.77113	26.41983
+Malla-Freiburgi	2226	58.90086	23.97335
+Von Freienthali	2171	59.12878	26.12815

@@ -1,0 +1,13 @@
+Sihi tee	2181	59.45719	25.84201
+Sihi tee	3397	59.45514	25.84224
+Loobu metskond 1	2181	59.45794	25.84991
+Loobu metskond 23	2181	59.45391	25.87028
+Loobu metskond 3	2181	59.45307	25.86160
+Loobu metskond 4	2181	59.44985	25.85046
+Loobu metskond 98	2181	59.45998	25.86725
+Kalajärve liivakarjäär	2181	59.44234	25.85819
+Kalajärve liivakarjäär 4	2181	59.45602	25.84867
+Väikejärve karjäär	2181	59.44290	25.85878
+1 Tallinn-Narva tee	2181	59.45775	25.84758
+1 Tallinn-Narva tee	3397	59.45996	25.84000
+Teeninduskeskuse alajaam	1002	59.44137	25.86408

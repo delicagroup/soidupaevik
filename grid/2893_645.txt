@@ -1,0 +1,3 @@
+Koorküla metskond 39	1149	57.87869	25.80678
+Koorküla metskond 43	1149	57.86742	25.83864
+Annipõllu	1149	57.86270	25.83973

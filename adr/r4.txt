@@ -1,0 +1,13 @@
+Haruraudtee R4	82	59.30144	24.39046
+Laevaremonditehase harutee R4	51	59.46052	24.67640
+Majaka raudteeharu R4	119	59.35052	24.06657
+Naissaare raudtee R4	2890	59.59528	24.50556
+Paldiski raudteejaam R4	119	59.33782	24.09417
+Sadama raudtee R4	4	59.48504	24.96833
+Supelrand R4	695	59.46379	28.03520
+Tallinna-Tartu raudtee R4	2777	58.91487	26.27343
+Tapa-Narva raudtee R4	1885	59.33658	26.11888
+Tapa-Tartu raudtee R4	480	58.63408	26.55501
+Tartu-Valga raudtee R4	4029	58.09828	26.29504
+Viimsi raudtee R4	55	59.48350	24.94637
+Ülemiste raudteejaam R4	48	59.42367	24.82018

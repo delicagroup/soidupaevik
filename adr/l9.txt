@@ -1,0 +1,258 @@
+1 Tallinn-Narva tee L9	703	59.39158	27.73744
+10 Risti-Virtsu-Kuivastu-Kuressaare tee L9	1139	58.58260	23.52477
+11110 Nehatu-Loo-Lagedi tee L9	59	59.43763	24.93863
+11113 Assaku-Jüri tee L9	477	59.37129	24.91281
+11152 Kirdalu-Kiisa tee L9	2249	59.24952	24.73953
+11161 Ruila-Laitse tee L9	573	59.19524	24.40183
+11162 Riisipere-Nurme tee L9	592	59.11967	24.30758
+11185 Hüüru-Alliku-Saue tee L9	572	59.36448	24.54778
+11186 Tutermaa-Vanamõisa tee L9	590	59.33127	24.51177
+11220 Kernu-Kohila tee L9	1199	59.15966	24.64799
+11240 Tõdva-Hageri tee L9	619	59.26870	24.73946
+11242 Kasemetsa tee L9	525	59.26035	24.65790
+11330 Järveküla-Jüri tee L9	46	59.38312	24.82062
+11330 Järveküla-Jüri tee L9	54	59.39631	24.79284
+11340 Tallinn-Saku-Laagri tee L9	799	59.30450	24.67049
+11342 Saku-Tõdva tee L9	799	59.29884	24.65229
+11343 Kanama tee L9	574	59.30846	24.59058
+11390 Tallinn-Rannamõisa-Kloogaranna tee L9	166	59.37304	24.24456
+11390 Tallinn-Rannamõisa-Kloogaranna tee L9	31	59.43268	24.59317
+11395 Laulasmaa-Lohusalu tee L9	1068	59.40103	24.20187
+11601 Loo-Loovälja tee L9	115	59.44865	24.97364
+13101 Jõhvi-Ereda tee L9	198	59.32728	27.26586
+15 Tallinn-Rapla-Türi tee L9	2078	58.91817	24.87686
+16160 Palivere-Oonga tee L9	1097	58.96481	23.89538
+1880002 Tarva-Tõrdu tee L9	4187	58.58588	24.49553
+1880009 Valistre-Mõisaküla tee L9	2790	58.61377	24.61565
+19131 Kalli-Tõstamaa-Värati tee L9	531	58.33869	23.99392
+20141 Rapla-Varbola tee L9	280	59.01841	24.78794
+20141 Rapla-Varbola tee L9	286	59.01946	24.74524
+22242 Alatskivi-Varnja tee L9	1123	58.52977	27.22703
+22244 Kolkja tee L9	3180	58.50316	27.23703
+23122 Sooru-Piiri tee L9	786	57.85647	26.11393
+23129 Laatre-Antsla tee L9	1830	57.83944	26.48575
+25 Mäeküla-Koeru-Kapu tee L9	106	58.96787	26.03204
+25 Mäeküla-Koeru-Kapu tee L9	1060	58.88879	25.71277
+25 Mäeküla-Koeru-Kapu tee L9	1367	58.89770	25.74749
+25132 Rõuge-Vastseliina tee L9	582	57.72921	27.29359
+25148 Rõuge-Kurgjärve-Haanja tee L9	562	57.73190	26.93199
+25183 Antsla - Kanepi tee L9	778	57.83607	26.52908
+25194 Antsla-Haabsaare tee L9	778	57.82458	26.52353
+25248 Antsla - Sänna tee L9	778	57.82815	26.54408
+2760125 Kõnnu-Nõmme tee L9	1842	58.70152	24.75462
+28 Rapla-Märjamaa tee L9	2400	58.98869	24.75614
+3 Jõhvi-Tartu-Valga tee L9	692	58.41804	26.76558
+3 Jõhvi-Tartu-Valga tee L9	879	59.35710	27.41179
+3890262 Kapa-Riitsaare tee L9	1307	57.87303	27.12105
+39 Tartu-Jõgeva-Aravete tee L9	1601	58.56322	26.58968
+4 Tallinn-Pärnu-Ikla tee L9	574	59.34203	24.61720
+4 Tallinn-Pärnu-Ikla tee L9	601	59.33297	24.60307
+4 Tallinn-Pärnu-Ikla tee L90	598	59.28544	24.53441
+4 Tallinn-Pärnu-Ikla tee L91	856	59.10779	24.47267
+4 Tallinn-Pärnu-Ikla tee L92	856	59.10821	24.47380
+41 Kärevere-Kärkna tee L9	3708	58.45959	26.65550
+43 Aovere-Kallaste-Omedu tee L9	3049	58.58483	27.12489
+4680060 Hino-Sakudi tee L9	4121	57.54504	27.28369
+49 Imavere - Karksi-Nuia tee L9	336	58.10747	25.56241
+5 Pärnu-Rakvere-Sõmeru tee L9	608	58.78606	25.42767
+5 Pärnu-Rakvere-Sõmeru tee L9	850	58.89416	25.56662
+59 Pärnu-Tori tee L9	809	58.38906	24.64068
+6 Valga-Uulu tee L9	336	58.10485	25.54195
+6 Valga-Uulu tee L9	377	58.00629	25.91651
+66 Võru-Verijärve tee L9	316	57.81641	27.02891
+6690090 Varbola tee L9	286	59.02651	24.74489
+6690117 Palamulla-Kodila tee L9	2238	59.04345	24.67490
+6692104 Rapla-Kaerepere kergliiklustee L9	1985	58.98841	24.83816
+69 Võru-Kuigatsi-Tõrva tee L9	674	57.99130	26.06556
+72 Sangaste-Tõlliste tee L9	790	57.86299	26.20060
+75 Tumala-Orissaare-Väikese väina tee L9	85	58.55732	23.09153
+8 Tallinn-Paldiski tee L9	19	59.39106	24.57841
+9 Ääsmäe-Haapsalu-Rohuküla tee L9	153	58.93863	23.57555
+9 Ääsmäe-Haapsalu-Rohuküla tee L9	202	58.99401	24.04883
+92 Tartu - Viljandi - Kilingi-Nõmme tee L9	4224	58.32940	26.29792
+92 Tartu - Viljandi - Kilingi-Nõmme tee L9	931	58.32885	25.31109
+9300014 Suurejõe-Mustaru tee L9	810	58.61394	25.08458
+9300035 Aluste-Ünnaste tee L9	3663	58.59974	24.92074
+Aaviku-Patika tee L9	60	59.32130	24.93221
+Aegviidu-Kõrvemaa kergliiklustee L9	684	59.31414	25.65060
+Ahtme maantee L9	1091	59.31350	27.44863
+Aia tänav L9	463	58.74696	26.37660
+Alasniidu tee L9	31	59.41607	24.57603
+Allika tänav L9	503	59.15205	26.60414
+Altküla tee L9	1341	59.22970	24.53847
+Antsla-Kobela kergliiklustee L9	2596	57.83606	26.50623
+Antsu tänav L9	2848	58.86029	26.59945
+Are-Suigu tee L9	840	58.52668	24.69976
+Elektrijaama tee L9	178	59.35013	28.12857
+Ellerheina tänav L9	31	59.42157	24.57867
+Golfi tee L9	1524	59.31345	24.95536
+Harku kergtee L9	587	59.40296	24.54751
+Harku-Rannamõisa kergliiklustee L9	986	59.43012	24.52215
+Haru kergtee L9	1341	59.23913	24.50912
+Humala tee L9	24	59.36877	24.36841
+Instituudi tee L9	644	59.35822	24.60245
+Jaan Poska tänav L9	695	59.45088	28.07976
+Jaanimäe tee L9	300	58.04567	27.06669
+Jahukundru tee L9	3377	59.25679	24.13651
+Jälgimäe tee L9	601	59.32957	24.57492
+Jänesselja tänav L9	844	58.42860	24.49540
+Järva-Jaani - Pikevere - Ebavere tee L9	2923	59.03919	25.94870
+Järve tänav L9	888	58.89914	25.45692
+Jõe tee L9	572	59.37930	24.52914
+Jõesuu tänav L9	178	59.41009	28.15613
+Jüri-Aruküla kergliiklustee L9	43	59.36276	24.94188
+Kalda tänav L9	23	59.41775	24.57282
+Kalda tänav L9	693	58.82197	26.94359
+Kanama kergtee L9	598	59.30820	24.56190
+Karja tee L9	1301	59.36803	24.82953
+Kasti tee L9	1316	58.90097	24.44049
+Keava-Kaerepere kergtee L9	4129	58.96145	24.86112
+Keila-Lehola kergliiklustee L9	2167	59.30100	24.35405
+Kesk-Kaare tee L9	2239	59.50225	24.86330
+Kiia tee L9	631	59.36182	24.48704
+Kiiu-Käli jalgtee L9	2143	59.45380	25.43554
+Kindluse tee L9	46	59.37605	24.81264
+Kitseküla tänav L9	1808	59.40391	26.55178
+Kivilille tee L9	849	58.38039	24.59805
+Klooga kergliiklustee L9	31	59.43481	24.58496
+Klooga maantee L9	1005	59.43121	24.60243
+Klooga maantee L90	467	59.44990	24.39359
+Klooga maantee L91	467	59.44878	24.38873
+Klooga maantee L92	467	59.44709	24.38241
+Klooga maantee L93	467	59.44622	24.38016
+Kolu-Oru kergtee L9	1882	59.18601	25.01488
+Koolitee L9	2067	59.23165	24.22878
+Koru tänav L9	601	59.35308	24.60381
+Kose-Jägala kergtee L9	825	59.18533	25.14445
+Kotka tee L9	644	59.36466	24.58764
+Kubjaringi tänav L9	692	58.42578	26.77089
+Kuivajõe - Kose-Uuemõisa kergtee L9	561	59.19518	25.10919
+Kurtna tee L9	554	59.19452	24.75432
+Kuuse põik L9	601	59.34830	24.61004
+Kuuse tänav L9	601	59.34475	24.60772
+Kõrveküla-Tartu kergtee L9	691	58.40699	26.74832
+Kõuna tee L9	1013	58.88807	25.29209
+Laagri-Hüüru kergtee L9	644	59.35486	24.58069
+Laulasmaa-Lohusalu kergliiklustee L9	166	59.39036	24.21407
+Lembevere tee L9	2390	58.28032	26.29797
+Lennu tänav L9	2495	59.24511	24.24072
+Lennuradari tee L9	726	59.40931	24.87951
+Lennuvälja plats L9	1603	58.30647	26.69040
+Lepalaane tänav L9	470	59.45958	24.46836
+Lepiku tee L9	2472	59.42268	24.91975
+Leppneeme tee L9	821	59.54796	24.86709
+Liiva tee L9	46	59.37390	24.80838
+Lille tänav L9	119	59.34913	24.07662
+Linnaaru tee L9	726	59.41448	24.91287
+Loodi tee L9	1714	58.30030	25.55153
+Lossimäe-Vilsi tee L9	429	58.18533	26.26036
+Luige tee L9	15	59.44050	24.36057
+Lydia Koidula tänav L9	695	59.43073	27.99506
+Lääne tänav L9	119	59.34911	24.06609
+Lõve tee L9	772	58.16083	26.11700
+Maidla - Aidu-Liiva kergliiklustee L9	1176	59.34116	27.03082
+Maidlajõe tee L9	629	59.22525	24.57587
+Mammaste kergliiklustee L9	566	58.06835	27.04886
+Maramaa-Lähte kergtee L9	2285	58.46600	26.67615
+Mardimetsa tee L9	636	59.25987	24.44038
+Mereääre tee L9	991	59.52996	24.88977
+Metskonna tee L9	3499	58.49766	26.42493
+Muuga tee L9	676	59.49369	24.91215
+Männiku tee L9	2693	59.54521	24.54768
+Narva kõnnitee L9	462	58.86388	26.95220
+Narva maantee L9	879	59.36170	27.44118
+Nonni tee L9	986	59.41595	24.53350
+Nõmme tee L9	31	59.42743	24.56512
+Nõmmiku kergtee L9	687	58.42280	26.69613
+Oese tee L9	1436	58.66075	24.48643
+Olevi tänav L9	117	59.40847	27.29034
+Orgita-Päädeva tee L9	2304	58.92123	24.45166
+Paide-Viraksaare kergliiklustee L9	2148	58.89806	25.53625
+Paldiski kergliiklustee L9	1905	59.32540	24.46445
+Paremkalda kallasrada L9	255	58.38580	24.53098
+Pargi tänav L9	695	59.45525	28.04007
+Parila-Salumäe tee L9	70	59.36930	25.21912
+Partsi-Meemaste tee L9	1154	58.00925	27.16144
+Peedi-Viisjaagu tee L9	1977	58.28157	26.42502
+Pihtla tee L9	163	58.25407	22.50133
+Piibe maantee L9	697	59.29880	25.61644
+Pikamäe tee L9	2070	59.31079	24.51776
+Pikk tänav L9	1469	59.41534	27.51663
+Pikk tänav L9	163	58.27082	22.49312
+Pikk tänav L9	825	59.17683	25.17022
+Pikva-Arava tee L9	1845	59.25466	25.38512
+Pirita jõgi L9	1004	59.23713	24.97916
+Pruuli tee L9	477	59.37222	24.94718
+Puhja-Kiigemäe kergliiklustee L9	2864	58.34358	26.35602
+Puhtaleiva-Voldi kergliiklustee L9	2591	58.51325	26.66854
+Puisniidu tee L9	31	59.41692	24.57761
+Puraviku tee L9	15	59.42516	24.37124
+Pärnamäe tee L9	47	59.46458	24.90418
+Pärnu jõgi L9	255	58.36410	24.56643
+Pärnu-Lihula kõnnitee L9	276	58.39717	24.44633
+Põhja-Kudruküla tee L9	3811	59.42823	28.03654
+Põllu kergliiklustee L9	268	58.40339	24.37637
+Põllumäe tee L9	2289	58.36358	26.38843
+Põrguvälja tee L9	1025	59.37210	24.86080
+Põrguvälja tee L9	13	59.37174	24.86091
+Raadiraja tänav L9	691	58.39712	26.76489
+Rakvere-Rannapungerja tee L9	175	59.32951	26.41274
+Randvere tee L9	12	59.52181	24.89457
+Rehe tee L9	224	58.17540	26.32522
+Reti põik L9	54	59.38425	24.82951
+Ringtee L9	163	58.26912	22.47029
+Rohuneeme tee L9	62	59.54231	24.79520
+Roopamäe tee L9	1169	58.11075	25.30018
+Rääma oja L9	255	58.39826	24.49584
+Sarapuu tänav L9	23	59.42275	24.55981
+Selgküla tee L9	593	59.13763	24.17622
+Sillamäe tee L9	728	59.33717	27.69025
+Sininõmme tee L9	3142	59.35324	27.31489
+Suislepa-Kivilõppe tee L9	346	58.21559	25.98125
+Suur-Kaare tee L9	2239	59.50743	24.85871
+Suurupi kergliiklustee L9	467	59.45838	24.39019
+Sõrve kergliiklustee L9	1038	59.42969	24.44562
+Sütemetsa tee L9	23	59.41193	24.57017
+Tallinna maantee L9	299	58.77090	24.81586
+Tallinna maantee L9	463	58.74068	26.36918
+Tehase jalgtee L9	918	58.21288	27.07189
+Telliskivi-Sibula-Veskimäe tee L9	3808	58.37044	27.02513
+Tilgu tee L9	2237	59.46536	24.46449
+Turu tee L9	46	59.37887	24.83165
+Tuula tee L9	636	59.26163	24.47271
+Tuulamõisa tee L9	636	59.27675	24.46428
+Tänassilma tee L9	535	59.33508	24.63824
+Tänassilma-Laagri tee L9	535	59.33936	24.65066
+Tännassilma-Mammaste tee L9	566	58.06848	27.04457
+Ubesoo tee L9	2367	58.30236	26.15246
+Urva tee L9	849	58.37951	24.59510
+Uulu kergliiklustee L9	1758	58.27293	24.57789
+Uusküla tee L9	281	59.01115	24.79818
+Vabaduse tänav L9	695	59.44739	28.02163
+Vabaõhukeskuse kergtee L9	590	59.32978	24.54094
+Vahi tee L9	687	58.42025	26.71623
+Valgjärve kergtee L9	2924	58.08338	26.64243
+Valguta kergliiklustee L9	1610	58.18458	26.20271
+Valuste tee L9	1099	58.67594	23.82145
+Vana-Klooga maantee L9	467	59.44686	24.37762
+Vana-Narva maantee L9	4	59.45353	24.96899
+Vana-Tuula tee L9	636	59.28636	24.45404
+Vanamõisa kergtee L9	590	59.33596	24.55121
+Vanamõisa tee L9	590	59.33028	24.51337
+Vanamõisa-Matsu tee L9	24	59.36375	24.37058
+Vanasilla tänav L9	601	59.35248	24.63137
+Varamõisa jalgtee L9	1520	58.51431	26.88546
+Varbola kergtee L9	3899	59.04431	24.45432
+Vasakkalda kallasrada L9	255	58.38067	24.53551
+Vatsla tee L9	587	59.40374	24.49985
+Veibri tee L9	306	58.34164	26.79557
+Veski kergtee L9	572	59.37323	24.54180
+Veski tee L9	1301	59.37430	24.84716
+Viljandi tänav L9	609	58.80489	25.42913
+Viru tänav L9	455	58.67970	26.58656
+Voore tee L9	3069	59.25732	24.57320
+Välja kergtee L9	590	59.32115	24.53360
+Välja tee L9	590	59.32050	24.53195
+Äksi-Lähte kergliiklustee L9	712	58.51730	26.68817
+Ämari tee L9	2495	59.24337	24.24356
+Õlleköögi tee L9	29	59.33563	24.83645

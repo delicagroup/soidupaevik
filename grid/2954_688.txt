@@ -1,0 +1,3 @@
+Agusalu looduskaitseala 34	4647	59.09893	27.52594
+Permisküla metskond 20	4647	59.08176	27.52652
+Alutaguse maastikukaitseala 1	3634	59.09477	27.52005

@@ -1,0 +1,4 @@
+Hiiumaa laidude maastikukaitseala 7	1119	58.74018	23.14576
+Ahelaiu	1119	58.74131	23.13140
+Põrna	1119	58.74206	23.13715
+Ankrurahu	1119	58.74275	23.12078

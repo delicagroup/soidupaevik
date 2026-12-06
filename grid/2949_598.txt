@@ -1,0 +1,5 @@
+Piirsalu metskond 123	1783	58.99477	23.94524
+Piirsalu metskond 61	1624	58.99113	23.95917
+Piirsalu metskond 79	1624	58.98142	23.95915
+Piiri-Taibeli	1783	58.99103	23.94247
+Taibelimetsa	1624	58.99621	23.93776

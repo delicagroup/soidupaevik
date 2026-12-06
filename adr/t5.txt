@@ -1,0 +1,754 @@
+1 Tallinn-Narva tee T5	1386	59.39045	27.98325
+1 Tallinn-Narva tee T5	879	59.36486	27.44233
+11 Tallinna ringtee T5	1290	59.32619	24.77869
+11 Tallinna ringtee T5	4048	59.35551	24.88325
+11 Tallinna ringtee T5	590	59.31693	24.51412
+11115 Kurna-Tuhala tee T5	2056	59.35252	24.78679
+11115 Kurna-Tuhala tee T5	29	59.33942	24.82291
+11115 Kurna-Tuhala tee T5	534	59.31616	24.82436
+11290 Tallinn-Lagedi tee T5	726	59.41612	24.87525
+11300 Lagedi-Aruküla-Peningi tee T5	990	59.41246	24.92394
+11334 Raeküla tee T5	13	59.38739	24.84962
+11390 Tallinn-Rannamõisa-Kloogaranna tee T5	40	59.43631	24.58069
+13 Jägala-Käravete tee T5	697	59.27409	25.63086
+13103 Lüganuse-Oandu-Tudu tee T5	307	59.34811	27.01601
+13106 Sillamäe-Viivikonna tee T5	716	59.34848	27.73604
+13109 Narva-Mustajõe tee T5	721	59.32805	27.93536
+13115 Kohtla - Kohtla-Nõmme tee T5	875	59.35401	27.19232
+13148 Narva-Arumäe tee T5	1380	59.35025	28.02931
+13178 Püssi jaama tee T5	390	59.36661	27.04780
+13178 Püssi jaama tee T5	971	59.36104	27.04918
+15 Tallinn-Rapla-Türi tee T5	1290	59.32301	24.76625
+15126 Ambla-Tamsalu tee T5	63	59.19191	25.84113
+15133 Käravete-Aravete tee T5	1248	59.14988	25.75227
+17189 Rakvere sissesõit T5	161	59.35472	26.39026
+18178 Värska-Ulitina tee T5	2692	57.95191	27.64098
+18179 Värska sanatooriumi tee T5	2692	57.96686	27.62861
+19105 Audru tee T5	268	58.41238	24.36505
+19202 Pärnu-Jaagupi - Kergu tee T5	1442	58.62071	24.53731
+19278 Sindi-Lodja-Silla tee T5	274	58.36292	24.60598
+2 Tallinn-Tartu-Võru-Luhamaa tee T5	3834	58.70645	25.89882
+2 Tallinn-Tartu-Võru-Luhamaa tee T5	859	58.23799	26.69066
+2 Tallinn-Tartu-Võru-Luhamaa tee T50	229	58.32787	26.71536
+2 Tallinn-Tartu-Võru-Luhamaa tee T51	973	58.36252	26.67715
+2 Tallinna - Tartu - Võru - Luhamaa tee T5	229	58.34580	26.69645
+2 Tallinna - Tartu - Võru - Luhamaa tee T52	1603	58.29992	26.71945
+2 Tallinna - Tartu - Võru - Luhamaa tee T53	3846	58.27193	26.69911
+22103 Tartu-Ilmatsalu-Rõhu tee T5	2517	58.38730	26.56166
+22129 Tõrvandi-Lemmatsi tee T5	229	58.33344	26.70401
+22132 Ülenurme-Külitse tee T5	234	58.31280	26.71124
+22140 Tõrvandi-Roiu-Uniküla tee T5	229	58.33176	26.71891
+22140 Tõrvandi-Roiu-Uniküla tee T5	296	58.32405	26.79786
+22140 Tõrvandi-Roiu-Uniküla tee T50	2317	58.32763	26.76914
+22140 Tõrvandi-Roiu-Uniküla tee T51	2317	58.32785	26.76922
+22140 Tõrvandi-Roiu-Uniküla tee T52	2317	58.32763	26.76975
+22140 Tõrvandi-Roiu-Uniküla tee T53	2317	58.32782	26.76992
+22140 Tõrvandi-Roiu-Uniküla tee T54	2317	58.32760	26.77037
+22140 Tõrvandi-Roiu-Uniküla tee T55	2317	58.32782	26.77035
+22140 Tõrvandi-Roiu-Uniküla tee T56	2317	58.32782	26.77056
+22140 Tõrvandi-Roiu-Uniküla tee T57	2317	58.32777	26.77099
+22140 Tõrvandi-Roiu-Uniküla tee T58	2317	58.32774	26.77148
+22140 Tõrvandi-Roiu-Uniküla tee T59	1862	58.32749	26.77245
+22154 Aiamaa-Nõo tee T5	380	58.27576	26.53212
+22155 Nõo-Tamsa tee T5	380	58.27787	26.52919
+22195 Külitse - Haage tee T5	1230	58.32421	26.60463
+22252 Lohkva-Kabina-Vanamõisa tee T5	1423	58.34614	26.84364
+24124 Viljandi - Suure-Jaani tee T5	618	58.54074	25.47422
+2700032 Unimäe-Munessoo tee T5	1021	58.29793	22.37776
+3540018 Peraküla tee T5	3691	58.04317	26.88593
+3540022 Melikusoo tee T5	363	58.08458	26.87425
+3540023 Janokjärve tee T5	363	58.09217	26.85178
+3540025 Kõrista tee T5	3942	58.10740	26.89560
+3540046 Liiva tee T5	1184	58.14208	26.84540
+3730104 Nõmpa tee T5	103	58.41008	22.27312
+38 Põltsamaa-Võhma tee T5	2741	58.63402	25.70397
+40 Tartu-Tiksoja tee T5	2116	58.39840	26.68578
+45 Tartu-Räpina-Värska tee T5	1201	58.37326	26.79441
+45 Tartu-Räpina-Värska tee T5	1412	58.10263	27.45495
+45 Tartu-Räpina-Värska tee T5	3191	57.95837	27.62005
+5 Pärnu-Rakvere-Sõmeru tee T5	941	59.36224	26.41529
+51 Viljandi-Põltsamaa tee T5	1490	58.53369	25.94326
+52 Viljandi-Rõngu tee T5	1674	58.35645	25.62775
+52 Viljandi-Rõngu tee T5	2077	58.27980	25.69112
+5650316 Pargi tee T5	1451	58.91298	25.52557
+5680046 Pustuski tee T5	273	58.35856	24.65931
+6 Valga-Uulu tee T5	966	58.14956	25.04475
+6080009 Kuusiku-Tuuleveski tee T5	250	58.09939	26.15018
+6080018 Tinni-Tsoru tee T5	181	58.07204	26.34184
+65 Võru-Räpina tee T5	294	58.01023	27.35371
+72 Sangaste-Tõlliste tee T5	248	57.92548	26.32836
+77 Kuressaare-Sääre tee T5	2542	58.22838	22.38266
+78 Kuressaare-Kihelkonna-Veere tee T5	1337	58.27278	22.45644
+8 Tallinn-Paldiski tee T5	82	59.31636	24.41391
+81 Kärdla-Käina tee T5	3554	58.95019	22.77212
+81 Kärdla-Käina tee T50	4248	58.83710	22.78461
+81 Kärdla-Käina tee T51	209	58.82957	22.77833
+81 Kärdla-Käina tee T52	209	58.82701	22.77545
+81 Kärdla-Käina tee T53	209	58.82680	22.77508
+81 Kärdla-Käina tee T54	209	58.82676	22.77342
+81 Kärdla-Käina tee T55	3747	58.82529	22.76165
+81 Kärdla-Käina tee T56	3747	58.82494	22.76057
+81 Kärdla-Käina tee T57	3747	58.82498	22.76027
+81 Kärdla-Käina tee T58	3747	58.82428	22.75554
+81 Kärdla-Käina tee T59	3747	58.82487	22.74987
+88 Rakvere-Rannapungerja tee T5	1736	59.02521	27.08366
+92 Tartu - Viljandi - Kilingi-Nõmme tee T5	1674	58.36575	25.64461
+92 Tartu - Viljandi - Kilingi-Nõmme tee T5	916	58.36082	26.65279
+9310354 Vana tänav T5	823	58.65227	25.04369
+A. H. Tammsaare tee T5	39	59.40605	24.69713
+A. H. Tammsaare tänav T5	879	59.36199	27.39986
+Aasa tänav T5	850	58.87875	25.56653
+Abara tänav T5	40	59.44019	24.58411
+Ahula-Aravete jalgrattatee T5	1544	59.11989	25.73580
+Aia tänav T5	255	58.38005	24.50470
+Aiaotsa tee T5	505	59.56506	25.65538
+Aisa tänav T5	255	58.37863	24.51122
+Akadeemia tee T5	39	59.39902	24.66093
+Akadeemia tänav T5	254	58.37614	26.72006
+Alasi tänav T5	51	59.45339	24.67810
+Allika tänav T5	785	57.78065	26.04359
+Allika-Kalda tee T5	53	59.47795	25.44273
+Allküla tee T5	3947	59.63685	25.50240
+Altserva tänav T5	1091	59.32023	27.41814
+Anne tänav T50	254	58.37748	26.75524
+Anne tänav T51	254	58.37751	26.75380
+Anne tänav T53	254	58.37429	26.75762
+Annemõisa tee T5	1689	57.89988	26.83037
+Anton Hansen Tammsaare puiestee T5	255	58.37535	24.50845
+Aruheina tee T5	54	59.40143	24.80661
+Astangu tänav T5	40	59.40482	24.62952
+Astla tee T5	50	59.49277	24.87593
+Betooni tänav T5	48	59.42785	24.87471
+Ebavere kergtee T5	1701	59.11026	26.23644
+Edise tee T5	2960	59.36132	27.37084
+Edu tänav T5	850	58.88380	25.52923
+Eduard Vilde tee T5	39	59.40128	24.69124
+Eha tänav T5	379	58.23470	26.42254
+Ehitajate tee T5	255	58.40052	24.51012
+Ehitajate tee T5	39	59.40626	24.66798
+Elektrijaama tee T5	178	59.36028	28.14611
+Elmar Kitse tänav T5	254	58.35926	26.78379
+Endla tänav T5	38	59.42786	24.71127
+Eromaa-Sääse tee T5	869	59.30287	24.87526
+Esplanaadi tänav T5	255	58.38180	24.49191
+Filmi tänav T5	49	59.44083	24.78005
+Filtri tee T5	49	59.42343	24.77915
+Fortuuna tänav T5	254	58.38100	26.73170
+Friedebert Tuglase tänav T5	254	58.38662	26.69577
+Friedrich Reinhold Kreutzwaldi tänav T5	254	58.38811	26.69527
+Gonsiori tänav T5	49	59.43433	24.76784
+Haapsalu maantee T5	255	58.39001	24.46927
+Haavakannu tee T5	1636	58.37094	26.64656
+Hanijala tänav T5	40	59.43470	24.56113
+Hanni tee T5	1689	57.89971	26.83282
+Hansu tänav T5	40	59.43705	24.55840
+Haraka tänav T5	255	58.35874	24.56517
+Hariduse tänav T5	178	59.38021	28.18259
+Hariduse tänav T5	879	59.35030	27.41350
+Harju tänav T5	255	58.35858	24.55947
+Harju-Risti - Riguldi - Võntküla kergtee T5	2072	59.22303	23.69058
+Harkumetsa tee T5	40	59.40097	24.64404
+Hauaneeme tee T5	1272	59.65712	25.71147
+Hiie tänav T5	255	58.34846	24.57389
+Hipodroomi tänav T5	254	58.34628	26.77470
+Hirve tänav T5	255	58.35078	24.57570
+Hirvli ringtee T5	2146	59.43314	25.54677
+Hobuseraua tänav T53	254	58.34736	26.76510
+Hõbekuuse tee T5	50	59.49490	24.84149
+Idaringtee T53	254	58.37194	26.78152
+Idaringtee T57	254	58.37305	26.78176
+Idaringtee T59	254	58.37535	26.78246
+Iisaku kergliiklustee T5	401	59.09006	27.31557
+Ilmatsalu kergliiklustee T5	2517	58.38942	26.55794
+Ilmatsalu tänav T5	254	58.37717	26.68893
+Ilvese tänav T5	255	58.39457	24.50924
+Imanta tänav T5	49	59.42840	24.76322
+Iva tänav T5	850	58.88965	25.53162
+Jaama tänav T5	2656	57.64586	26.65981
+Jaama tänav T5	287	58.06947	27.09164
+Jaama tänav T5	879	59.36117	27.40717
+Jaamaküla tee T5	1867	59.29668	27.39849
+Jaamamõisa tänav T5	254	58.38474	26.75041
+Jaan Kärneri tänav T5	379	58.21854	26.43245
+Jaani tänav T5	255	58.39698	24.48946
+Jahu tänav T5	51	59.44597	24.74440
+Jalaka tänav T59	254	58.34707	26.72342
+Jalgrattatee T5	914	58.70032	22.57976
+Joala tänav T5	178	59.35830	28.18808
+Johann Voldemar Jannseni tänav T5	255	58.39053	24.48678
+Jordi tee T5	1868	59.36672	27.44244
+Juhan Smuuli tee T5	48	59.43072	24.83412
+Juurikaru kergliiklustee T5	832	58.64677	25.06998
+Järva tänav T5	255	58.35764	24.56021
+Järve tee T5	2735	58.39236	26.55522
+Järve tänav T5	38	59.40195	24.72621
+Järvevana tee T5	49	59.41003	24.75349
+Jõe tänav T5	178	59.38402	28.20480
+Jõekääru tänav T5	850	58.88543	25.52639
+Jõeküla tee T5	40	59.44083	24.58801
+Jõeoti tänav T5	40	59.44537	24.58314
+Jõesuu tänav T5	178	59.40856	28.16068
+Jüri Vilmsi tänav T5	49	59.43076	24.77837
+Kaalepi-Seidla kergliiklustee T5	2893	59.09427	25.69096
+Kaare tänav T5	879	59.34697	27.41620
+Kaarma-Tagaküla tee T5	1701	59.10869	26.26210
+Kaasiku tänav T5	879	59.35192	27.40409
+Kadaka puiestee T5	37	59.37708	24.63547
+Kadaka tee T5	39	59.40256	24.65218
+Kadakamarja tänav T5	583	59.31763	24.56059
+Kadakaranna tänav T5	1387	59.52604	25.15295
+Kadastiku tänav T5	178	59.36984	28.15121
+Kaevu tänav T5	255	58.39858	24.50348
+Kakumäe tee T5	40	59.45083	24.58599
+Kalaranna tänav T5	51	59.45094	24.72410
+Kalasadama tänav T5	51	59.44641	24.75158
+Kalda tänav T5	37	59.37903	24.62446
+Kalevi puiestee T5	255	58.35136	24.56468
+Kalevi tänav T59	254	58.37170	26.73294
+Kalmuse tee T5	50	59.46780	24.84348
+Kaluri tänav T5	254	58.37558	26.73529
+Kanali tänav T5	255	58.37758	24.52142
+Kanarbiku tee T5	2932	59.27145	24.89961
+Kanepi tänav T5	255	58.39495	24.52385
+Kangelaste prospekt T5	178	59.38488	28.17967
+Kannikese tänav T5	254	58.37085	26.68411
+Kannusaare tee T5	780	57.74042	26.61884
+Kantsi tänav T5	48	59.42500	24.82260
+Karja tänav T5	255	58.38069	24.51353
+Karja tänav T5	785	57.78338	26.06072
+Karjamaa tänav T5	255	58.37503	24.52372
+Karjatee T5	1991	59.05198	27.05699
+Karusselli tänav T5	255	58.37617	24.51324
+Kase tänav T5	254	58.36747	26.71806
+Kase tänav T5	255	58.39029	24.55425
+Kase tänav T5	50	59.45710	24.83938
+Kasekese tänav T5	850	58.88595	25.53331
+Kasemetsa-Kosu tee T5	61	59.42065	25.47331
+Kasesalu tänav T5	254	58.34859	26.78688
+Kastani tänav T5	1474	59.33358	27.38069
+Kastani tänav T55	254	58.37181	26.71398
+Kasteheina tänav T5	2056	59.35185	24.78653
+Kaubasadama tee T5	276	58.39063	24.44564
+Kaubastu tee T5	2526	59.36562	26.81369
+Kaunase puiestee T5	254	58.37176	26.76657
+Kaunase puiestee T52	254	58.37213	26.77049
+Keevise tänav T5	48	59.42094	24.79799
+Kellassaare-Tagajõe tee T5	3060	59.08383	27.01496
+Kellukese põik T5	234	58.31246	26.70304
+Kergliiklustee T5	2056	59.34706	24.77445
+Kergliiklustee T5	537	59.29329	24.85277
+Kergliiklustee T50	534	59.31491	24.82643
+Kergliiklustee T51	534	59.31396	24.82765
+Kesa tänav T51	254	58.34716	26.69923
+Kesakanni tänav T57	254	58.34593	26.78983
+Kesk tänav T5	255	58.38912	24.46964
+Kesk-Kalamaja tänav T5	51	59.44248	24.73894
+Keskküla tänav T5	40	59.42361	24.61627
+Kibe tee T5	1407	58.24328	25.54717
+Kiigemäe tänav T5	254	58.34818	26.78103
+Kiili tänav T5	39	59.40867	24.69764
+Kiiu-Jaanukse tee T5	898	59.47270	25.37583
+Kilu tänav T5	40	59.44778	24.58673
+Kirsi tänav T5	255	58.39843	24.50795
+Kitse tänav T5	255	58.39597	24.47040
+Kitseküla tänav T5	49	59.40675	24.73053
+Kivi tänav T5	311	57.85812	26.98847
+Kivi tänav T5	879	59.35826	27.39646
+Kivi tänav T53	254	58.38461	26.73366
+Kivi tänav T59	254	58.38411	26.73384
+Kiviaia tee T5	50	59.47161	24.88471
+Kivineeme tänav T5	1387	59.52510	25.14614
+Klaasi tänav T5	254	58.39623	26.67699
+Klaose tänav T5	254	58.40417	26.70269
+Kloostrimetsa tee T5	50	59.47163	24.87925
+Kodasoo-Soodla tee T5	1528	59.41453	25.31128
+Kolde tänav T5	255	58.40349	24.49674
+Kolgaküla-Hara tee T5	672	59.54057	25.69173
+Kooli tänav T5	255	58.37848	24.52439
+Kopa-Kaatsi tee T5	1127	58.21957	26.74835
+Kopli tänav T5	51	59.45108	24.70780
+Kopliranna tänav T5	51	59.45084	24.68121
+Korese tänav T5	40	59.43970	24.60681
+Kose tee T5	50	59.45800	24.85692
+Kosu tee T5	1339	59.42954	25.51365
+Kraavi tänav T5	178	59.38116	28.20171
+Kriidi tänav T5	48	59.42615	24.83010
+Kristalli tänav T5	254	58.35040	26.68239
+Kristeni tänav T5	40	59.43808	24.57565
+Kroomi tänav T5	255	58.41539	24.48726
+Kudjape kergtee T5	80	58.25755	22.52381
+Kukesaba tänav T5	40	59.43571	24.56092
+Kuldala tee T5	54	59.40187	24.80171
+Kullerkupu tänav T5	2056	59.35249	24.77792
+Kullerkupu tänav T5	82	59.32441	24.38244
+Kullerkupu tänav T5	849	58.36898	24.57100
+Kulli tee T5	1636	58.39483	26.61828
+Kuno Veeberi tänav T5	254	58.35838	26.78979
+Kurereha tee T5	50	59.45705	24.88647
+Kurna tee T5	534	59.30961	24.83791
+Kuslapuu tänav T5	229	58.33624	26.72559
+Kuu tänav T51	254	58.36701	26.74164
+Kuukivi tänav T5	48	59.44424	24.85670
+Kuusalu-Aru tee T5	2124	59.42038	25.50393
+Kuusalu-Kursi tee T5	1339	59.44199	25.50080
+Kuusalu-Vanakoolimaja tee T5	1522	59.46054	25.42604
+Kuuseheki tänav T5	583	59.32792	24.56110
+Kvartsi tänav T5	254	58.34855	26.68428
+Käina-Suuremõisa kergliiklustee T500	1596	58.83229	22.81909
+Käo tänav T5	255	58.35295	24.57575
+Kõlviku tee T5	50	59.48288	24.87637
+Kõrgepinge tänav T5	40	59.41783	24.67185
+Köödre tee T5	3223	57.75556	26.53325
+Külavahe tee T5	2854	58.35837	26.62092
+Künnapuu tänav T5	50	59.45418	24.83543
+Küti tee T5	54	59.39697	24.80487
+Küttimi tee T5	1290	59.31654	24.77758
+Kütuse tänav T5	161	59.35519	26.38934
+Küütri tänav T5	254	58.38117	26.72267
+Laagna tee T5	48	59.43997	24.83790
+Laagri-Saue tee T5	605	59.34596	24.59785
+Laane tänav T5	255	58.34714	24.57493
+Laeva tänav T5	49	59.44055	24.75759
+Lagedi tee T5	48	59.44075	24.91104
+Lahepea tänav T5	40	59.43221	24.68603
+Lai tänav T5	255	58.38643	24.51111
+Laki tänav T5	38	59.42110	24.68627
+Lammi tänav T5	254	58.36369	26.77088
+Lammi tänav T5	40	59.43312	24.68354
+Lao tänav T5	380	58.26980	26.52614
+Laseri tänav T5	254	58.35190	26.67856
+Lasnamäe tänav T5	48	59.42895	24.78323
+Lasteaia tänav T5	534	59.30339	24.83817
+Lastekodu tänav T5	49	59.42963	24.77111
+Lauka tänav T5	255	58.39571	24.56120
+Lauri tee T5	50	59.48804	24.84887
+Lehiku tee T5	50	59.48640	24.84702
+Lehola tänav T5	255	58.34997	24.56967
+Lembitu tänav T5	255	58.35470	24.56871
+Lemmatsi tänav T5	254	58.35612	26.70053
+Lennuki tänav T5	255	58.35581	24.56373
+Lepiku tee T5	50	59.47793	24.88413
+Lesta tänav T5	40	59.44918	24.60146
+Liiapeksi-Kemba tee T5	3851	59.44820	25.65013
+Liikuri tänav T5	48	59.44432	24.84180
+Liinivahe tänav T5	51	59.46138	24.67642
+Liiva tänav T5	255	58.38062	24.52176
+Liivalaia tänav T5	49	59.42907	24.75319
+Liivi tee T5	255	58.37323	24.55446
+Lille tänav T5	255	58.39948	24.50093
+Lilleoru tänav T5	161	59.32622	26.35171
+Lina tänav T5	255	58.39849	24.52489
+Linda tänav T5	879	59.36559	27.43436
+Linnamäe tee T5	48	59.45081	24.88604
+Linnu tee T5	38	59.41349	24.70492
+Lipuväljak T5	263	58.05679	26.49742
+Lodumetsa tee T5	50	59.48897	24.86014
+Logi tänav T5	49	59.44808	24.75557
+Loigu tn T5	40	59.44139	24.59606
+Loksa-Risti tee T5	3819	59.56966	25.75203
+Lootuse puiestee T5	37	59.37584	24.69515
+Lubja tänav T5	255	58.39635	24.48605
+Ludvig Puusepa tänav T5	254	58.37049	26.70131
+Luha tänav T5	255	58.38930	24.46181
+Luha tänav T5	311	57.83300	27.03963
+Lydia Koidula tänav T5	49	59.43640	24.78660
+Läike tee T5	54	59.40052	24.82074
+Lääne tänav T5	119	59.35135	24.06341
+Läänemere tee T5	48	59.45192	24.87462
+Lõime tänav T5	51	59.45014	24.68618
+Lõuna tänav T5	778	57.82286	26.52122
+Maarjamõisa kergtee T5	1248	59.13751	25.75067
+Mahla tänav T5	37	59.37703	24.71992
+Mahlamäe tänav T5	379	58.22399	26.43249
+Mahtra tänav T5	48	59.43923	24.87133
+Mai tänav T5	255	58.36601	24.54626
+Maidla-Kiviõli kergliiklustee T5	1176	59.33895	27.00277
+Maidla-Savala jalgtee T5	1176	59.33073	27.01103
+Majaka tänav T5	48	59.42593	24.79359
+Malmi tänav T5	879	59.35867	27.43686
+Malmö tänav T5	255	58.38569	24.50169
+Manufaktuuri tänav T5	51	59.44714	24.70201
+Meeliku tänav T5	48	59.45050	24.84299
+Merekalda tänav T5	255	58.38639	24.46593
+Merimetsa tee T5	51	59.43356	24.70034
+Merimetsa tänav T5	255	58.35895	24.55985
+Merirahu tänav T5	40	59.44523	24.61538
+Merivälja tee T5	50	59.48818	24.83862
+Metsa tänav T5	255	58.36788	24.55015
+Metsamarja põik T5	1387	59.52035	25.15284
+Metsamarja tänav T5	1387	59.52504	25.14708
+Metsmaasika tänav T5	254	58.36014	26.68089
+Monte tee T5	1907	59.49299	25.33222
+Mooni tänav T5	38	59.41619	24.70288
+Muhu kergtee T5	2419	58.60379	23.20718
+Munga tänav T5	254	58.38234	26.72262
+Murru tee T5	1449	58.52661	24.81022
+Mustakivi tee T5	48	59.45067	24.85881
+Mustamäe tee T5	39	59.41096	24.68759
+Mutemetsa tee T5	3062	57.61520	26.76437
+Muti-Tootsi tee T5	1437	58.54824	24.80089
+Muusa tänav T5	254	58.35814	26.78006
+Muuseumi tee T5	254	58.39495	26.74145
+Mäe tänav T5	255	58.39113	24.52503
+Mäepealse tänav T5	39	59.39371	24.64532
+Mähkli tee T5	1840	57.74635	26.48089
+Mändjala kergtee T5	1061	58.22408	22.36404
+Männi tänav T5	254	58.38061	26.75135
+Männiku tee T5	37	59.37258	24.71755
+Männisalu tee T5	2854	58.36769	26.62277
+Mõigu tee T5	54	59.40102	24.81268
+Mõisavahe tänav T53	254	58.36890	26.77328
+Mõisavahe tänav T55	254	58.36759	26.77153
+Möldreoja tee T5	3084	57.78246	26.72393
+Nabala-Patika tee T5	3067	59.29236	24.91550
+Naistevalla tee T5	2914	58.26844	25.36031
+Napu-Kautla tee T5	2328	59.13455	25.46553
+Narva maantee T5	48	59.45195	24.83918
+Narva maantee T5	879	59.35937	27.42408
+Neeme tee T5	989	59.65377	25.73954
+Nelgi tänav T5	254	58.37303	26.69309
+Niidu tänav T5	255	58.39213	24.53728
+Niidu tänav T5	850	58.88473	25.52834
+Nikolai tänav T5	255	58.38267	24.49989
+Nooda tee T5	40	59.44995	24.60272
+Nurme tänav T5	37	59.37873	24.69487
+Näki tee T5	234	58.32050	26.69941
+Näki tee T5	858	58.32032	26.65699
+Nõlva tänav T5	299	58.77524	24.79715
+Nõo-Kambja tee T5	2599	58.26640	26.54814
+Nõo-Kambja tee T5	380	58.26651	26.54506
+Oja tänav T5	255	58.39658	24.49667
+Opmani tee T5	1288	59.32839	24.79863
+Optika tänav T5	254	58.35551	26.67510
+Paadi tee T5	2217	58.98799	27.17687
+Padriku tee T5	50	59.48303	24.84779
+Pae tänav T5	48	59.43087	24.80629
+Paepargi tänav T5	48	59.43406	24.80983
+Paide maantee T5	255	58.35824	24.57617
+Paide maantee kergliiklustee T5	274	58.37258	24.61231
+Palderjani tee T5	50	59.48774	24.86223
+Paldiski maantee T5	40	59.40992	24.63166
+Paldiski maantee T50	40	59.42068	24.63727
+Paldiski maantee T51	40	59.42399	24.64905
+Paldiski maantee T52	40	59.42335	24.64738
+Paldiski maantee T53	40	59.42935	24.68138
+Paldiski maantee T54	38	59.43295	24.71768
+Paldiski maantee T57	40	59.43042	24.68275
+Paljassaare tee T5	51	59.47242	24.71832
+Pallase puiestee T59	254	58.35550	26.78751
+Papiniidu tänav T5	255	58.37082	24.54870
+Papli tänav T5	255	58.37029	24.52387
+Pardi tänav T5	255	58.37668	24.51414
+Pargitähe tee T5	879	59.35658	27.44067
+Parmu tänav T5	255	58.41058	24.49475
+Peedu tee T5	379	58.22415	26.44247
+Peetri tee T5	54	59.39000	24.80558
+Peetri tänav T5	51	59.45290	24.73114
+Peetrijaani-Jõujaama tee T5	1528	59.41877	25.29477
+Peetriturg T5	254	58.38861	26.73342
+Pelguranna tänav T5	51	59.43305	24.68549
+Pendi tänav T5	48	59.43231	24.91412
+Peterburi tee T50	48	59.42507	24.79651
+Peterburi tee T51	48	59.42500	24.79793
+Peterburi tee T52	48	59.42455	24.79721
+Petseri tänav T5	311	57.84729	27.01169
+Piiri tänav T5	255	58.39719	24.49547
+Piiskopi tänav T5	254	58.36083	26.72753
+Pikaliiva tänav T5	40	59.42351	24.62469
+Pikk tänav T5	563	58.20220	24.48165
+Pikk tänav T50	254	58.38153	26.73789
+Pikk tänav T57	254	58.37971	26.73899
+Pikk tänav T59	254	58.37943	26.73947
+Pikkaru tee T5	2415	59.32468	24.80449
+Pille tänav T5	49	59.41830	24.74799
+Pirni põik T5	254	58.35718	26.70096
+Pirni tänav T5	255	58.39467	24.52644
+Priidu tee T5	1288	59.32202	24.81635
+Priisle tee T5	48	59.45474	24.88396
+Printsu tee T5	40	59.42918	24.61134
+Puhkekodu tee T5	50	59.45892	24.88386
+Puiestee tänav T5	254	58.39482	26.71519
+Punane tänav T5	48	59.43758	24.85399
+Puuvilja tänav T5	850	58.89384	25.56792
+Päevakoera tänav T5	50	59.47808	24.87823
+Pärlimõisa tee T5	255	58.40777	24.48930
+Pärnu maantee T5	49	59.41801	24.74099
+Pärnu maantee T50	37	59.35588	24.62898
+Pärnu maantee T53	37	59.38673	24.69411
+Pärnu maantee T54	37	59.36391	24.62929
+Pääsukese tänav T5	119	59.35588	24.06661
+Pääsusilma tänav T5	254	58.35260	26.78426
+Põhja allee T5	117	59.40834	27.28782
+Põhja puiestee T5	51	59.44373	24.75223
+Põlendiku tee T5	4247	59.39566	28.05726
+Põllu tänav T5	879	59.36717	27.42119
+Raadiku tänav T5	48	59.43958	24.88378
+Raba tee T5	2735	58.38351	26.53451
+Raba tänav T5	255	58.39717	24.51362
+Raba tänav T5	37	59.36505	24.64476
+Rabaküla tänav T5	39	59.41256	24.68218
+Raeküla raudtee T5	255	58.35977	24.57213
+Rahu tee T5	48	59.44997	24.85989
+Rahu tänav T5	879	59.36477	27.40914
+Rahumäe tee T5	37	59.38839	24.69968
+Raja tänav T5	119	59.34947	24.17208
+Raja tänav T5	39	59.39549	24.66233
+Randvere tee T5	50	59.48875	24.87255
+Ranna promenaad T5	53	59.48786	25.45537
+Ranna tee T5	254	58.38988	26.71558
+Rannametsa tee T5	255	58.34525	24.57839
+Rannamõisa tee T5	40	59.42929	24.61885
+Raudkivi tee T5	54	59.40438	24.80971
+Raudsepa tee T5	2233	57.64166	26.70927
+Raudtee tänav T5	254	58.36435	26.71689
+Raudtee tänav T5	37	59.38600	24.67884
+Raudtee tänav T5	794	57.82621	26.50787
+Raudtee tänav T5	850	58.87822	25.55076
+Raudtee tänav T5	879	59.36048	27.43940
+Raudtee tänav T56	254	58.35025	26.69944
+Ravila tänav T51	254	58.38256	26.68330
+Ravila tänav T53	254	58.38509	26.68092
+Ravila tänav T57	254	58.38857	26.67869
+Rebase tänav T5	254	58.36788	26.73847
+Rebase-Kõrkküla tee T5	3101	58.19678	26.82139
+Reegoldi-Olustvere tee T5	597	58.55196	25.54798
+Reha tänav T5	40	59.42406	24.62103
+Rehepapi tee T5	229	58.33660	26.70278
+Reidi tee T5	49	59.44336	24.77896
+Reinu tee T5	2	58.34346	25.56982
+Reisijate tänav T5	51	59.44040	24.73256
+Riia maantee T5	2	58.34343	25.57552
+Riia maantee T5	255	58.38050	24.52459
+Riia tänav T59	254	58.36693	26.70534
+Ringi tänav T5	255	58.38216	24.49996
+Ringtee T5	54	59.39770	24.83038
+Ringtee tänav T5	254	58.34335	26.71598
+Ristiku tänav T5	534	59.30516	24.82261
+Ritsiku tänav T5	2656	57.63555	26.64650
+Roheline tänav T5	255	58.39877	24.49925
+Rohu tänav T5	255	58.39786	24.49755
+Roolahe tänav T5	40	59.43771	24.55968
+Roosaare tee T5	54	59.39994	24.81015
+Roosi tänav T5	850	58.88808	25.52881
+Roosi tänav T57	254	58.38772	26.73579
+Roostiku tänav T5	40	59.44085	24.56877
+Rotermanni tänav T5	49	59.43940	24.75685
+Rukkilille tänav T5	2056	59.35304	24.77724
+Rähni tänav T5	255	58.38075	24.51896
+Ränirahnu tee T5	973	58.35612	26.66891
+Räpina maantee T5	311	57.84474	27.02091
+Rästa tänav T5	254	58.35985	26.71137
+Rävala puiestee T5	49	59.43356	24.76039
+Räägu tänav T5	38	59.41834	24.69880
+Rääma tänav T5	255	58.39201	24.50828
+Rõõmu tee T5	254	58.38187	26.76425
+Rüütli tänav T5	255	58.38476	24.50326
+Saekoja tänav T5	254	58.36306	26.73736
+Salme tänav T5	254	58.36845	26.73278
+Salme tänav T5	879	59.36269	27.42868
+Sambla tänav T5	255	58.35210	24.57634
+Sarapi tee T5	1867	59.33147	27.38616
+Sauna tänav T5	254	58.38764	26.72433
+Savastvere-Mäike tee T5	1613	58.61385	27.06979
+Savi tänav T5	255	58.39846	24.52840
+Saviliiva tee T5	40	59.43880	24.60428
+Seidla-Ahula jalgrattatee T5	1544	59.11311	25.72912
+Selleri tänav T5	254	58.38807	26.71141
+Sepa tänav T5	51	59.46177	24.67842
+Sepamäe tee T5	534	59.31183	24.85900
+Sepikoja tänav T5	254	58.34587	26.72060
+Sepise tänav T5	48	59.42115	24.80576
+Seruküla tee T5	1434	58.31314	25.24335
+Side tänav T5	255	58.37833	24.51373
+Sigula ringtee T5	1776	59.43529	25.57310
+Sigula-Kruusaaugu tee T5	1776	59.43741	25.62135
+Sihi tee T5	1387	59.52670	25.15769
+Sihi tänav T5	37	59.37897	24.68817
+Siili tänav T5	254	58.36391	26.74748
+Sika tee T5	927	57.80113	26.58910
+Sikuti tänav T5	40	59.44957	24.59062
+Silgu tänav T5	40	59.44681	24.58571
+Silikaltsiidi tänav T5	37	59.36929	24.72615
+Siniladva tee T5	50	59.48842	24.85671
+Sinimäe tänav T5	48	59.44296	24.90171
+Sipelga tänav T5	39	59.40686	24.69811
+Sirtsi-Hobuala tee T5	1185	58.02652	26.73305
+Sitska tee T5	50	59.48565	24.85011
+Sompa tee T5	50	59.47295	24.87678
+Sompa tänav T5	879	59.35690	27.39747
+Sonda jalgtee T5	407	59.35172	26.84254
+Sonda-Kiviõli jalgtee T5	1691	59.35217	26.85635
+Soo tänav T5	255	58.38807	24.46495
+Soo tänav T5	879	59.36324	27.44450
+Soodi tänav T5	40	59.43064	24.68461
+Sookaera-Nõmme tee T5	2052	59.27204	24.80283
+Soola tänav T5	254	58.37859	26.73569
+Soolahe tee T5	40	59.45824	24.58368
+Staadioni tänav T57	254	58.39117	26.71987
+Supeluse tänav T5	255	58.37646	24.49660
+Suur kaar T55	254	58.36417	26.70256
+Suur-Kaare tänav T5	2	58.37449	25.57661
+Suur-Kuke tänav T5	255	58.37616	24.52682
+Suur-Posti tänav T5	255	58.38068	24.51136
+Suur-Sepa tänav T5	255	58.38061	24.50728
+Suur-Sõjamäe tänav T5	48	59.42079	24.82600
+Suure-Jaani - Olustvere tee T5	3780	58.54024	25.52299
+Suurekivi põik T5	54	59.40003	24.80607
+Suuresere tee T5	2881	57.76020	26.57327
+Suurevälja tänav T5	40	59.44640	24.60073
+Suve tänav T5	51	59.43555	24.72961
+Sädeme tänav T5	40	59.43352	24.61716
+Sõbra tänav T54	254	58.36468	26.74150
+Sõbra tänav T58	254	58.36478	26.74481
+Sõle tänav T5	51	59.45182	24.69415
+Sõpruse puiestee T5	39	59.40291	24.69801
+Sõpruse tänav T5	401	59.09908	27.30597
+Sõrve maantee T5	2542	58.22883	22.39276
+Sõstra tänav T5	2	58.37417	25.62342
+Sügaoru tänav T5	380	58.26649	26.53313
+Tallinna maantee T5	255	58.39691	24.49394
+Taludevahe tänav T5	40	59.43867	24.57273
+Tamme tänav T5	1290	59.33961	24.77124
+Tamme tänav T5	1474	59.33444	27.38531
+Tamme tänav T5	255	58.39367	24.52372
+Tamme-Kangru tee T5	2056	59.34148	24.78492
+Tammetõru tänav T5	254	58.35141	26.69105
+Tammeõie tänav T5	254	58.35170	26.69338
+Tammiku tee T5	82	59.31298	24.36916
+Tammiste raudtee T5	255	58.39738	24.56167
+Tammiste tee T5	255	58.38267	24.54390
+Tanuma tänav T5	40	59.42848	24.63166
+Tartu maantee T5	379	58.22630	26.40723
+Tartu maantee T5	49	59.40509	24.80993
+Tartu tänav T5	380	58.27568	26.53304
+Tarva tänav T5	255	58.35225	24.57276
+Tatari tänav T5	49	59.42862	24.75022
+Teaduspargi tänav T5	39	59.39686	24.65840
+Teemandi tänav T5	254	58.35223	26.68640
+Teguri tänav T51	254	58.35788	26.73898
+Teguri tänav T53	254	58.35883	26.73923
+Teguri tänav T55	254	58.36165	26.74435
+Tehase tänav T5	178	59.35489	28.16676
+Tehnika tänav T5	254	58.35306	26.74384
+Tehnika tänav T5	49	59.41801	24.74731
+Tehnika tänav T5	534	59.31199	24.84235
+Telliskivi tänav T5	51	59.43927	24.72638
+Tervise tänav T5	38	59.39818	24.71563
+Tihase tänav T5	38	59.42332	24.71743
+Tiigi tänav T5	702	59.39177	28.12919
+Tilluvälja tee T5	29	59.34024	24.81729
+Timuti tänav T5	254	58.34791	26.70686
+Tiskre tee T5	40	59.43808	24.58225
+Tiskrevälja tänav T5	40	59.44041	24.57089
+Tondi tänav T5	38	59.40616	24.71956
+Tooma tänav T5	48	59.43296	24.90546
+Toome puiestee T5	37	59.37799	24.62995
+Torila-Haapsipea-Madi tee T5	2681	58.63840	27.14931
+Tornimäe tänav T5	49	59.43263	24.76074
+Triigi kergtee T5	851	59.12728	26.27422
+Trummi tänav T5	37	59.39149	24.65866
+Tulbi tänav T5	255	58.37929	24.50814
+Tule tänav T5	583	59.31973	24.56784
+Tuljaku tänav T5	850	58.88430	25.52845
+Turbuneeme tee T5	41	59.62120	25.77837
+Turu tänav T53	254	58.34448	26.74125
+Tuukri tänav T5	49	59.43969	24.76610
+Tuulemaa tänav T5	51	59.44761	24.69306
+Tähe tänav T5	255	58.39323	24.52982
+Tähe tänav T5	37	59.37339	24.68261
+Tähe tänav T51	254	58.36660	26.72975
+Tähesaju tee T5	48	59.44093	24.84953
+Tähetorni tänav T5	37	59.38693	24.64506
+Tähnase tee T5	54	59.40172	24.82538
+Tõkke tänav T5	583	59.31529	24.53641
+Tööstuse tänav T5	51	59.45104	24.72155
+Tööstuse tänav T5	534	59.31288	24.83673
+Ujula tänav T57	254	58.39263	26.71479
+Uku puiestee T5	255	58.35611	24.56716
+Uraveere tee T5	1758	58.28079	24.58266
+Urge tee T5	475	59.17789	24.77076
+Uueturu tänav T5	254	58.37759	26.72548
+Uuri-Mustametsa tee T5	3607	59.47608	25.58227
+Uuri-Pudisoo tee T5	1008	59.50166	25.55274
+Uus tänav T55	254	58.38000	26.74324
+Uus-Sadama tänav T5	49	59.44116	24.77163
+Uus-Sauga tänav T5	255	58.39485	24.48094
+Uus-Tehase tänav T5	117	59.40845	27.25057
+Uusküla põik T5	178	59.36704	28.18201
+Uusmaa tee T5	54	59.39254	24.79897
+Vaarika tänav T5	254	58.35467	26.69250
+Vaba tänav T51	254	58.36599	26.74149
+Vabaduse puiestee T5	37	59.37735	24.68478
+Vabaduse tänav T5	920	59.00108	22.74333
+Vabaõhumuuseumi tee T5	40	59.44004	24.62303
+Vabriku tänav T5	287	58.06586	27.09046
+Vabriku tänav T5	51	59.44275	24.73208
+Vahe tänav T5	255	58.39596	24.47363
+Vahtramäe tee T5	50	59.48903	24.85574
+Vahtriku tee T5	50	59.48707	24.84902
+Vaikne tänav T5	379	58.21012	26.41993
+Vaksali tänav T53	254	58.38725	26.68860
+Valdeku tänav T5	37	59.37603	24.71405
+Valga maantee T5	379	58.21839	26.39926
+Valge tänav T5	48	59.43584	24.80000
+Valgjärve-Soona-Aiaste-Oru tee T5	4450	58.04982	26.65065
+Valkla tee T5	898	59.45233	25.34568
+Vallamaja tee T5	672	59.52498	25.71795
+Valukoja tänav T5	48	59.42034	24.81662
+Vambola tänav T5	255	58.35168	24.56662
+Vana-Joala tee T5	178	59.35599	28.15515
+Vana-Järveküla tee T5	46	59.38125	24.79749
+Vana-Kalamaja tänav T5	51	59.44856	24.74190
+Vana-Kandi tee T5	2108	58.38537	26.63920
+Vana-Keila maantee T5	583	59.31902	24.55140
+Vana-Koiola - Tammioru tee T5	298	57.96893	27.09809
+Vana-Sauga tänav T5	255	58.39194	24.47381
+Vana-Sonda - Puismaa tee T5	1170	59.32718	26.89280
+Vanaaseme tee T5	895	58.42600	26.62492
+Vanatee T5	2116	58.40342	26.68149
+Vanaveski tee T5	3863	58.36847	25.32000
+Vapramäe tänav T5	254	58.36384	26.69347
+Vapramäe tänav T5	379	58.23559	26.43891
+Vareti-Sillaotsa tee T5	2414	59.26700	24.84679
+Variku tänav T53	254	58.34933	26.70150
+Vasara tänav T5	23	59.41433	24.55352
+Vee tänav T5	255	58.38155	24.49814
+Veerenni tänav T5	49	59.41652	24.75355
+Veerme tänav T5	40	59.39557	24.61019
+Vektori tänav T5	557	58.34937	26.67172
+Vesiroosi tee T5	2108	58.38476	26.67237
+Vesivärava tänav T5	49	59.43428	24.78030
+Veski tänav T5	254	58.37960	26.70958
+Veski tänav T5	380	58.27674	26.51938
+Veski tänav T5	534	59.31010	24.83759
+Veski tänav T5	879	59.36003	27.41453
+Veskijärve tänav T5	854	59.02073	25.70213
+Veskimetsa tänav T5	38	59.42360	24.68205
+Veskitaguse tee T5	1524	59.32368	24.94813
+Viigimarja tänav T5	583	59.31659	24.55976
+Viirpuu tänav T5	973	58.34990	26.65457
+Vikerkaare tänav T57	254	58.37950	26.70298
+Vikerlase tänav T5	48	59.43918	24.84793
+Vilepilli tänav T5	161	59.35773	26.39457
+Vilja tänav T5	850	58.88884	25.52974
+Viljandi maantee T5	37	59.37378	24.74957
+Vingi tänav T5	255	58.38686	24.51091
+Vinkli tänav T5	39	59.39977	24.65138
+Voika tänav T5	380	58.27036	26.52211
+Voorimehe tänav T5	255	58.39734	24.48593
+Vägeva tee T5	54	59.39306	24.81893
+Väike-Posti tänav T5	255	58.37873	24.51455
+Väljamäe põik T5	869	59.32898	24.83539
+Väljaotsa tee T5	46	59.38468	24.79729
+Väo tee T5	1528	59.42376	25.34269
+Väo tee T5	48	59.43965	24.90664
+Värvi tänav T5	38	59.42165	24.67793
+Vääna tänav T5	37	59.38315	24.66370
+Väätsa-Reopalu kergliiklustee T5	2324	58.88377	25.51508
+Võidujooksu tänav T5	48	59.43808	24.81146
+Võru tänav T5	254	58.36963	26.72136
+Võru tänav T55	254	58.36267	26.72054
+Võsa tee T5	50	59.48128	24.85006
+Õuna tänav T5	255	58.39381	24.51800
+Ülemiste tee T5	48	59.42414	24.79732
+Ülesõidu tänav T5	879	59.35920	27.45321

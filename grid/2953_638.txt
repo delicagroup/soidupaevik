@@ -1,0 +1,3 @@
+Muru	1854	59.06430	25.52520
+Kõrvemaa maastikukaitseala 31	1854	59.07682	25.53327
+Kõrvemaa maastikukaitseala 63	1854	59.06599	25.52196

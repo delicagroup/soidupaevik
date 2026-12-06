@@ -1,0 +1,7 @@
+Väätsa metskond 9	1854	59.04969	25.52005
+Rava metskond 265	3037	59.05882	25.54699
+Kõrvemaa maastikukaitseala 32	3037	59.05550	25.52768
+Kõrvemaa maastikukaitseala 65	1854	59.04912	25.53507
+Vana-Veski	3037	59.04568	25.55501
+Männiku	3037	59.05235	25.53442
+Möldri	3037	59.04218	25.55559

@@ -1,0 +1,11 @@
+Kihelkonna metskond 456	499	58.37179	21.90673
+Kihelkonna metskond 457	499	58.37615	21.88954
+Kihelkonna metskond 472	499	58.37672	21.88567
+Kihelkonna metskond 473	499	58.37582	21.89346
+Kihelkonna metskond 474	499	58.37610	21.89879
+Kihelkonna metskond 798	499	58.37591	21.90507
+Kihelkonna metskond 806	499	58.36984	21.91062
+Kihelkonna metskond 807	499	58.36944	21.91263
+Aaba	499	58.37315	21.89997
+Maantee	499	58.37342	21.89334
+Paula	499	58.37374	21.89717

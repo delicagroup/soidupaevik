@@ -1,0 +1,4 @@
+Silikaltsiidi tn 28	37	59.35942	24.72270
+Viimsi metskond 8	2880	59.35452	24.74450
+Viimsi metskond 9	2880	59.35631	24.75259
+Männiku polügoon 1	2880	59.35853	24.73744

@@ -1,0 +1,10 @@
+12118 Nõmba-Silde tee	1589	58.88883	22.66991
+Kärdla metskond 22	1589	58.89694	22.66970
+Kärdla metskond 23	1589	58.88304	22.67093
+Kärdla metskond 288	1589	58.88455	22.67865
+Kärdla metskond 379	1589	58.88285	22.67569
+Pihla-Kaibaldi looduskaitseala 1	1589	58.89856	22.65687
+Pihla-Kaibaldi looduskaitseala 3	1589	58.88682	22.64389
+Tiiru/1	1589	58.88472	22.64037
+Kriiska	1589	58.88841	22.64822
+Teenindusjaama	1589	58.88471	22.64239

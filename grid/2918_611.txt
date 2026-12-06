@@ -1,0 +1,6 @@
+Pärnu tulepaak 871	255	58.37889	24.46569
+Pärnu tulepaak 885	255	58.36861	24.46166
+Pärnu tulepaak 886	255	58.36634	24.46422
+Pärnu muul	255	58.37259	24.47339
+Vana-Pärnu muul	255	58.37297	24.46850
+Vana-Pärnu rannaniit L1	255	58.37689	24.47008

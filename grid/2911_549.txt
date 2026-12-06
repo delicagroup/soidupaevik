@@ -1,0 +1,3 @@
+Kihelkonna metskond 232	1409	58.23908	21.96690
+Kihelkonna metskond 234	1409	58.23047	21.99306
+Kaasiku	1409	58.23988	21.98326

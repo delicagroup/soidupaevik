@@ -1,0 +1,12 @@
+3 Jõhvi-Tartu-Valga tee L18	729	58.93997	27.04458
+3 Jõhvi-Tartu-Valga tee L19	729	58.93920	27.04338
+3 Jõhvi-Tartu-Valga tee L20	729	58.93905	27.04304
+3 Jõhvi-Tartu-Valga tee L21	729	58.93878	27.04262
+3 Jõhvi-Tartu-Valga tee L3	729	58.93978	27.04463
+3 Jõhvi-Tartu-Valga tee L47	729	58.93835	27.04243
+Tammekalda	729	58.93882	27.04016
+Tartu maantee 2 juurdelõige	729	58.93810	27.04233
+Tartu mnt 2	729	58.93822	27.04265
+Avinurme tee 1	729	58.93892	27.04147
+Avinurme tee 5	729	58.93966	27.04281
+Torioja puhkeala 2	729	58.93983	27.04850

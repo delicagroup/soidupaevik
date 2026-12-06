@@ -1,0 +1,3 @@
+Putkaste metskond 42	1589	58.87517	22.51175
+Putkaste metskond 50	646	58.87167	22.49362
+Tihu looduskaitseala 2	1589	58.87673	22.51735

@@ -1,0 +1,15 @@
+Uuevanatoa	2531	59.22182	24.88300
+Nabala-Tuhala looduskaitseala 21	978	59.22579	24.88941
+Nabala-Tuhala looduskaitseala 22	978	59.22791	24.88849
+Nabala-Tuhala looduskaitseala 23	978	59.22813	24.88183
+Nabala-Tuhala looduskaitseala 26	978	59.23427	24.88096
+Paunküla metskond 23	2571	59.22044	24.91171
+Paunküla metskond 411	2571	59.22531	24.91427
+Viimsi metskond 215	3122	59.23646	24.89298
+Viimsi metskond 303	978	59.22961	24.89755
+Viimsi metskond 38	978	59.23243	24.89375
+Kuke	2531	59.22071	24.88042
+Leselehe	2531	59.22050	24.89749
+Tominga	3122	59.23964	24.90062
+Tominga	978	59.22625	24.90045
+Kuusiku	3122	59.23790	24.90799

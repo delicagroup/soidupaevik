@@ -1,0 +1,9 @@
+Elva jõgi V7	1977	58.28635	26.44139
+Emajõgi V7	254	58.38023	26.73449
+Kudruküla kraav V7	178	59.42670	28.07108
+Kudruküla oja V7	178	59.42678	28.06320
+Leekovasoo kraav V7	178	59.42330	28.06347
+Mustvee ranna-ala V7	693	58.82755	26.94605
+Pruuka kraav V7	178	59.42166	28.05195
+Veehoidla saar V7	721	59.28765	27.99877
+Vääska saar V7	178	59.29671	28.04014

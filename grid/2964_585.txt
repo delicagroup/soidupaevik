@@ -1,0 +1,3 @@
+Saare	4494	59.28554	23.41109
+Osmussaare maastikukaitseala 3	4494	59.28076	23.41376
+Osmussaare kalmistu	4494	59.28903	23.40196

@@ -1,0 +1,57 @@
+Ahtme haljasala P3	1091	59.30904	27.45164
+Ahtme park P3	1091	59.32885	27.41484
+Aia haljasala P3	117	59.40484	27.29898
+Aleviku haljasala P3	531	58.33508	23.99060
+Aleviku haljasala P30	531	58.34495	23.99648
+Aleviku haljasala P31	531	58.33003	23.99849
+Aleviku haljasala P32	531	58.33201	23.99606
+Aru haljasala P3	1091	59.34040	27.41392
+Aruserva haljasala P3	198	59.34329	27.30040
+Betooni haljasala P3	198	59.34100	27.28737
+Ehitajate haljasala P3	117	59.37059	27.25437
+Endla haljasala P3	117	59.40349	27.26888
+Haiba park P3	2564	59.12905	24.47246
+Jaama mets P3	255	58.38914	24.56159
+Jordi haljasala P3	1868	59.36753	27.44876
+Kaare haljasala P3	1091	59.34449	27.41587
+Kaevuri haljasala P3	117	59.38316	27.24094
+Kalda haljasala P3	1091	59.32169	27.43273
+Kase haljasala P3	2622	59.37482	27.58077
+Käva haljasala P3	117	59.38282	27.27655
+Kördiööbiku park P3	464	58.65236	25.98053
+Lehe haljasala P3	796	59.39853	27.34559
+Linnapark P3	778	57.82799	26.52755
+Luha haljasala P3	198	59.33728	27.26740
+Lydia Koidula parkla P3	695	59.43563	28.00405
+Marsi haljasala P3	117	59.37822	27.25605
+Metsapargi haljasala P3	117	59.41060	27.28697
+Mustvee jõepark P3	462	58.84694	26.93578
+Niidu haljasala P3	117	59.39523	27.28454
+Niidupark P3	255	58.38575	24.55420
+Olevi haljasala P3	117	59.41211	27.30063
+Paate haljasala P3	796	59.40351	27.34411
+Pioneeri haljasala P3	117	59.39435	27.25766
+Puru haljasala P3	1091	59.34035	27.42649
+Päikese haljasala P3	117	59.37789	27.27831
+Põhja haljasala P3	796	59.40267	27.34954
+Põllu haljasala P3	117	59.39100	27.26741
+Rahvapark P3	117	59.39819	27.26795
+Rannapark P3	255	58.37644	24.49481
+Raudtee haljasala P3	274	58.38157	24.63477
+Raudtee park P3	809	58.40404	24.65918
+Romoti haljasala P3	1091	59.30049	27.48155
+Saviaugu metsapark P3	809	58.39203	24.64218
+Sõpruse park P3	640	59.16014	26.12427
+Sõpruse park P3	809	58.40309	24.64602
+Tammiku haljasala P3	1091	59.33649	27.40133
+Tammiste mets P3	255	58.38001	24.57602
+Tõrvandi haljasala P3	234	58.32459	26.70191
+Uhti haljasala P3	591	58.28587	26.71435
+Ujula park P3	850	58.89228	25.57677
+Uus-Tehase haljasala P3	117	59.40548	27.24453
+Valli haljasala P3	198	59.33516	27.27565
+Vallikääru park P3	255	58.38684	24.49278
+Vilja haljasala P3	1091	59.32389	27.40188
+Voltveti mõisapark P3	966	58.14916	25.04746
+Õnne haljasala P3	796	59.39906	27.34660
+Ülase haljasala P3	198	59.33783	27.30324

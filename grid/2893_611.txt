@@ -1,0 +1,7 @@
+Pärnu-Ikla raudtee 101	246	57.87618	24.44669
+Pärnu-Ikla raudtee 102	246	57.87907	24.44796
+Pärnu-Ikla raudtee 300	246	57.87869	24.44723
+Pärnu-Ikla raudtee 310	246	57.87836	24.44811
+Pärnu-Ikla raudtee 320	246	57.87622	24.44605
+Piirimaa	246	57.87896	24.44925
+Põldme	246	57.87886	24.44634

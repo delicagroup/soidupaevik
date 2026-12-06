@@ -1,0 +1,86 @@
+Elva jõgi V1	379	58.22006	26.43053
+Emajõgi V1	2735	58.42002	26.50385
+Emajõgi V10	254	58.34298	26.76792
+Halliste jõgi V1	2883	58.49450	25.02145
+Heina tänav V1	178	59.39684	28.15743
+Jalaka-Taevasina kraav V1	178	59.42131	28.04565
+Jasmiini-Meedikute kraav V1	178	59.42436	28.05335
+Jugla kraav V1	178	59.41877	28.02886
+Juurdevoolu kanal V1	178	59.34904	28.17496
+Kaalika-Rõõmu kraav V1	178	59.41756	28.05422
+Kalamarja tänav V1	178	59.42887	28.05448
+Kalamarja-Krookuse kraav V1	178	59.42968	28.05607
+Kaldaääre kraav V1	554	59.20288	24.72673
+Kanali lõik V1	1246	59.45400	25.17349
+Kannikese kraav V1	178	59.43336	28.04966
+Keila jõgi V1	1161	59.11094	24.80370
+Keila jõgi V1	1289	59.24233	24.66341
+Kirdepiiri saar V1	721	59.24884	27.91083
+Koreli oja V1	311	57.85008	26.99907
+Kosesaar V1	178	59.34907	28.18489
+Kudruküla oja V1	178	59.41697	28.02599
+Kudruküla oja V10	178	59.42832	28.06582
+Kurtna paisjärv V1	2051	59.22805	24.71702
+Käru jõgi V1	1883	58.82314	25.13941
+Käru paisjärv V1	1883	58.82216	25.14656
+Leekovasoo kraav V1	178	59.42964	28.04834
+Leesika kraav V1	178	59.35108	28.15164
+Lehe-Muru kraav V1	178	59.42264	28.06251
+Lehola oja V1	818	59.29160	24.32050
+Lume kraav V1	178	59.41920	28.06281
+Meedikute-Põldkannikese kraav V1	178	59.42363	28.05512
+Metsavahi saar V1	178	59.29793	28.06073
+Mulla-Lehe kraav V1	178	59.42346	28.06082
+Murdlaine-Kaalika kraav V1	178	59.41872	28.05309
+Muru-Lume kraav V1	178	59.42198	28.06428
+Mustvee ranna-ala V1	462	58.85954	26.95203
+Mustvee ranna-ala V11	693	58.82359	26.94604
+Mustvee ranna-ala V12	693	58.82044	26.94579
+Mustvee ranna-ala V15	693	58.81882	26.94689
+Mustvee ranna-ala V18	693	58.81639	26.94745
+Mustvee ranna-ala V19	693	58.81576	26.94769
+Mõnuvere jõgi V1	938	58.51452	24.58739
+Navesti jõgi V1	815	58.48485	24.91409
+Parve kraav V1	178	59.36127	28.08741
+Porijõgi V1	233	58.31310	26.73438
+Pruuka kraav V10	178	59.42053	28.05466
+Pruuka kraav V11	178	59.41980	28.05640
+Pruuka kraav V12	178	59.41905	28.05813
+Pruuka kraav V13	178	59.41833	28.05985
+Pruuka kraav V14	178	59.41944	28.05736
+Pruuka kraav V15	178	59.41769	28.06142
+Pärnu jõgi V1	1010	58.85362	25.50018
+Pärnu jõgi V1	2607	58.76221	25.37177
+Pärnu jõgi V1	602	58.82889	25.46534
+Pärnu jõgi V1	609	58.79888	25.42957
+Pärnu jõgi V1	857	58.41249	24.65864
+Põlevkivi tänav V1	178	59.34382	28.13675
+Raudna jõgi V1	2883	58.45774	24.98869
+Roostiku saar V1	178	59.34120	28.13477
+Rõõmu-Unistuse kraav V1	178	59.41675	28.05579
+Sauga jõgi V1	1435	58.40961	24.45124
+Sausti peakraav V1	2415	59.31648	24.77873
+Savijõgi V1	296	58.33087	26.78272
+Soodla veehoidla V1	684	59.38681	25.48399
+Sookalda V1	3	59.51961	24.82770
+Taevasina-Aniliini kraav V1	178	59.42064	28.04725
+Tammeoja V1	809	58.39448	24.64431
+Tormi-Tõusu kraav V1	178	59.43589	28.06579
+Unistuse kraav V1	178	59.41596	28.05746
+Valgejõgi V1	11	59.58335	25.71246
+Vaniku tänav V1	178	59.34874	28.17985
+Vaskjala-Ülemiste kanal V1	49	59.40985	24.81790
+Veehoidla saar V1	721	59.28182	28.00059
+Veehoidla saar V10	721	59.28771	28.00578
+Veehoidla saar V11	721	59.28713	28.00512
+Veehoidla saar V12	721	59.28500	28.00808
+Veehoidla saar V13	721	59.29522	28.01772
+Veehoidla saar V15	721	59.29628	28.02108
+Veehoidla saar V17	721	59.29631	28.02624
+Veehoidla saar V18	721	59.29699	28.02878
+Veehoidla saar V19	721	59.29252	28.02742
+Viktoria-Jasmiini kraav V1	178	59.42516	28.05178
+Vääska saar V1	178	59.29738	28.04689
+Vääska saar V10	178	59.29717	28.04505
+Võerdla peakraav V1	4	59.47627	25.02957
+Võhandu jõgi V1	3274	58.04458	27.30219

@@ -1,0 +1,187 @@
+*Imara küla	3844	58.12381	22.24830
+*Imastu küla	4783	59.27348	26.00985
+*Imatu küla	4763	59.10481	27.49885
+*Imavere küla	3844	58.49786	22.88316
+*Imavere küla	4741	58.73441	25.77970
+*Imste küla	4590	58.26491	27.06761
+*Imukvere küla	4733	58.73102	26.63412
+*Imukvere küla	4751	58.95818	26.50878
+15164 Imavere-Kiigevere tee	1509	58.73026	25.81483
+17144 Imastu tee	1105	59.27711	25.99162
+17144 Imastu tee	3949	59.27305	26.00517
+24101 Pilistvere-Imavere	1213	58.67103	25.76719
+24101 Pilistvere-Imavere tee	1509	58.72584	25.80485
+24101 Pilistvere-Imavere tee	2053	58.70045	25.79039
+49 Imavere - Karksi-Nuia tee	328	58.18268	25.59346
+49 Imavere - Karksi-Nuia tee	336	58.10727	25.55438
+49 Imavere - Karksi-Nuia tee L1	336	58.10512	25.54679
+49 Imavere - Karksi-Nuia tee L10	328	58.10854	25.56391
+49 Imavere - Karksi-Nuia tee L10	336	58.10527	25.54693
+49 Imavere - Karksi-Nuia tee L11	328	58.11004	25.56694
+49 Imavere - Karksi-Nuia tee L11	336	58.10498	25.54734
+49 Imavere - Karksi-Nuia tee L12	328	58.10828	25.56397
+49 Imavere - Karksi-Nuia tee L13	328	58.10928	25.56610
+49 Imavere - Karksi-Nuia tee L14	328	58.10867	25.56480
+49 Imavere - Karksi-Nuia tee L15	328	58.11055	25.56872
+49 Imavere - Karksi-Nuia tee L16	328	58.11260	25.57121
+49 Imavere - Karksi-Nuia tee L17	328	58.11267	25.57175
+49 Imavere - Karksi-Nuia tee L18	328	58.11442	25.57391
+49 Imavere - Karksi-Nuia tee L19	328	58.11555	25.57536
+49 Imavere - Karksi-Nuia tee L2	336	58.10682	25.54674
+49 Imavere - Karksi-Nuia tee L20	328	58.11669	25.57705
+49 Imavere - Karksi-Nuia tee L3	336	58.10844	25.54743
+49 Imavere - Karksi-Nuia tee L4	336	58.10855	25.54649
+49 Imavere - Karksi-Nuia tee L5	336	58.10839	25.54817
+49 Imavere - Karksi-Nuia tee L6	336	58.10745	25.55623
+49 Imavere - Karksi-Nuia tee L7	336	58.10716	25.56035
+49 Imavere - Karksi-Nuia tee L8	336	58.10747	25.55168
+49 Imavere - Karksi-Nuia tee L9	336	58.10747	25.56241
+49 Imavere - Karksi-Nuia tee lõik 21	328	58.11819	25.57994
+49 Imavere - Karksi-Nuia tee lõik 22	328	58.10821	25.56349
+49 Imavere - Viljandi - Karksi-Nuia tee	1186	58.37913	25.56157
+49 Imavere - Viljandi - Karksi-Nuia tee	1509	58.73209	25.76703
+49 Imavere - Viljandi - Karksi-Nuia tee	1683	58.35373	25.56005
+49 Imavere - Viljandi - Karksi-Nuia tee	1816	58.70520	25.74128
+49 Imavere - Viljandi - Karksi-Nuia tee	1997	58.29757	25.57597
+49 Imavere - Viljandi - Karksi-Nuia tee	2013	58.47210	25.59631
+49 Imavere - Viljandi - Karksi-Nuia tee	2251	58.57163	25.57107
+49 Imavere - Viljandi - Karksi-Nuia tee	2602	58.26472	25.58565
+49 Imavere - Viljandi - Karksi-Nuia tee	2713	58.66022	25.61392
+49 Imavere - Viljandi - Karksi-Nuia tee	3112	58.63158	25.57174
+49 Imavere - Viljandi - Karksi-Nuia tee	3281	58.28424	25.58533
+49 Imavere - Viljandi - Karksi-Nuia tee	3284	58.42238	25.59846
+49 Imavere - Viljandi - Karksi-Nuia tee	3294	58.51616	25.58551
+49 Imavere - Viljandi - Karksi-Nuia tee	3409	58.67062	25.64952
+49 Imavere - Viljandi - Karksi-Nuia tee	3451	58.20962	25.62146
+49 Imavere - Viljandi - Karksi-Nuia tee	3585	58.62897	25.57109
+49 Imavere - Viljandi - Karksi-Nuia tee	365	58.46161	25.59306
+49 Imavere - Viljandi - Karksi-Nuia tee	3711	58.38981	25.56314
+49 Imavere - Viljandi - Karksi-Nuia tee	3767	58.43783	25.59476
+49 Imavere - Viljandi - Karksi-Nuia tee	4014	58.66859	25.64185
+49 Imavere - Viljandi - Karksi-Nuia tee	4151	58.52331	25.58676
+49 Imavere - Viljandi - Karksi-Nuia tee	4288	58.64106	25.57726
+49 Imavere - Viljandi - Karksi-Nuia tee	457	58.52561	25.58663
+49 Imavere - Viljandi - Karksi-Nuia tee	680	58.39562	25.57471
+49 Imavere - Viljandi - Karksi-Nuia tee	870	58.24611	25.59277
+49 Imavere - Viljandi - Karksi-Nuia tee	897	58.30800	25.57350
+49 Imavere - Viljandi - Karksi-Nuia tee	922	58.32972	25.57627
+49 Imavere - Viljandi - Karksi-Nuia tee L1	897	58.30943	25.57265
+49 Imavere - Viljandi - Karksi-Nuia tee L2	897	58.30836	25.57285
+49 Imavere - Viljandi - Karksi-Nuia tee L3	897	58.30684	25.57313
+49 Imavere - Viljandi - Karksi-Nuia tee L4	897	58.30710	25.57373
+49 Imavere - Viljandi - Karksi-Nuia tee T1	2	58.35826	25.55795
+49 Imavere - Viljandi - Karksi-Nuia tee T2	2	58.35827	25.55817
+49 Imavere - Viljandi - Karksi-Nuia tee T3	2	58.34040	25.56821
+49 Imavere - Viljandi - Karksi-Nuia tee T4	2	58.33967	25.56845
+Imani	4140	58.46557	23.89806
+Imanta	1541	58.32205	22.54190
+Imanta tn 3	49	59.42998	24.76037
+Imanta tn 5	49	59.42925	24.76199
+Imanta tn 6	49	59.42906	24.76085
+Imanta tn 6b	49	59.42919	24.76098
+Imanta tn 6c	49	59.42915	24.76085
+Imanta tn 8	49	59.42884	24.76162
+Imanta tänav T1	49	59.42917	24.76169
+Imanta tänav T2	49	59.42987	24.76018
+Imanta tänav T3	49	59.42862	24.76260
+Imanta tänav T4	49	59.42870	24.76242
+Imanta tänav T5	49	59.42840	24.76322
+Imanta-Illi	1177	58.47761	25.43127
+Imapalu	2907	57.92762	25.81815
+Imara	2968	59.52464	25.92264
+Imara-Kaugatoma tee	1910	58.12801	22.24225
+Imara/1	2968	59.52478	25.92239
+Imaraoja	2968	59.52576	25.92284
+Imarapõllu	2968	59.52342	25.92396
+Imaru	2636	57.81769	27.26810
+Imarumaa	2636	57.80961	27.26434
+Imarumetsa	2636	57.81393	27.26851
+Imarumäe	2636	57.81047	27.26435
+Imarupõllu	2636	57.81557	27.26814
+Imastu	2296	58.26760	22.82965
+Imastu keskus	3949	59.27192	26.00597
+Imastu keskus 11	3949	59.27191	26.00598
+Imastu keskus 6	3949	59.27271	26.00087
+Imastu mõis	3949	59.27327	26.00324
+Imastu mõis/1	3949	59.27191	26.00480
+Imatu põik	3634	59.10200	27.49300
+Imatu tee	743	59.11680	27.41418
+Imatu tee T1	3634	59.11127	27.47963
+Imatu tee T2	3634	59.09623	27.50176
+Imavere	1757	58.22816	26.36205
+Imavere	2758	59.27272	25.69011
+Imavere alajaam	1509	58.74327	25.76609
+Imavere jaotusalajaam	1509	58.74325	25.76524
+Imavere mõis	1509	58.72925	25.80588
+Imavere piirkonnaalajaam	1509	58.74318	25.76582
+Imavere tee	1509	58.73132	25.80246
+Imaverepõllu	2758	59.27275	25.69433
+Imbi	129	58.34509	22.30211
+Imbi	1504	59.50779	26.16035
+Imbi	1587	59.47847	26.24675
+Imbi	1678	58.14203	25.98524
+Imbi	2274	58.30391	26.99303
+Imbi	2969	59.22111	24.03836
+Imbi	3302	57.60304	26.47481
+Imbi-Ale	989	59.64089	25.75156
+Imbvälja	313	57.85012	27.01160
+Imbväljaku	543	58.12067	26.46584
+Ime	2792	59.02098	25.72301
+Imeliku	1789	58.43140	25.97321
+Imeliku	3120	59.25231	27.23534
+Imeliku	3240	58.16728	22.15601
+Imeliku	3490	58.25462	26.40874
+Imeliku	3571	58.78542	26.38700
+Imeliku	974	59.13686	27.80194
+Imeliku tuulik	814	58.58913	24.70183
+Imemetsa	1101	58.85116	22.64686
+Imemäe	685	59.01440	25.57146
+Imeniidi	1871	58.94335	22.52376
+Imesaare	716	59.34606	27.72697
+Imesalu	1906	59.27796	25.12445
+Imesalu	239	58.22282	24.93921
+Imetähe	3268	58.95329	22.56700
+Iminõgese	1600	59.03005	26.69556
+Iminõgese	553	59.04733	25.10706
+Imma	2013	58.49589	25.60451
+Imma	366	58.24085	27.04587
+Imma/1	2013	58.49531	25.60342
+Imma/2	2013	58.49587	25.60357
+Imma/3	2013	58.49502	25.60431
+Immasoo	1679	58.04259	26.72018
+Immasoo tee	1679	58.04380	26.72344
+Immassoo	4227	58.45243	22.17242
+Immaste	603	58.84379	25.09422
+Immosaare	602	58.82810	25.42134
+Immudi	1294	58.22106	22.07292
+Immudi	2715	58.24834	22.09264
+Immutusväljak	3091	59.11296	26.33697
+Imperiali	598	59.28827	24.52633
+Imre	1501	57.80086	26.30307
+Imre	3838	58.04207	27.50264
+Imre	399	57.79172	26.99977
+Imre/1	399	57.79578	26.99215
+Imsi	616	58.86467	24.99391
+Imsi järve tee	616	58.86240	24.99034
+Imsi turbatootmisala	616	58.85073	24.95383
+Imsi-Turba	616	58.84831	24.96141
+Imukvere soo	1859	58.73342	26.63320
+Imuti	58	59.13214	25.09583
+Imutlaid	382	58.14839	23.93108
+Imutlao suardu	382	58.14782	23.93511
+Imäsilla	984	57.61827	26.60929
+Käru-Imukvere tee	3921	58.96413	26.48369
+Käru-Imukvere tee	418	58.95771	26.45418
+Läätsa-Imara tee	1910	58.14119	22.24920
+Mardi-Imbi	98	58.28388	22.71835
+Mardi-Imbi/1	98	58.28400	22.71799
+Rääbise-Imukvere tee	1707	58.76617	26.64319
+Rääbise-Imukvere tee	1859	58.74302	26.64741
+Salu-Imavere tee L1	3718	58.50659	22.89814
+Salu-Imavere tee L2	1567	58.49945	22.88912
+Salu-Imavere tee L3	1567	58.50411	22.89427
+Uus-Imavere	2758	59.27363	25.69224
+Vana-Imavere	2758	59.27425	25.69233
+Vana-Immuti	58	59.12835	25.08486
+Virila-Imavere tee	1757	58.22873	26.35916
+Väike-Imavere	1757	58.22843	26.35838

@@ -1,0 +1,4 @@
+Ninaotsa lautrikoht	192	58.99082	22.43838
+Paope looduskaitseala 10	192	58.99891	22.43872
+Paope looduskaitseala 8	192	58.99604	22.42719
+Paope looduskaitseala 9	192	58.99646	22.42810

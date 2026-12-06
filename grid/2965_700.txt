@@ -1,0 +1,3 @@
+Narva metskond 137	721	59.30113	28.02901
+Narva metskond 80	178	59.30394	28.03381
+Kulgu kanal	178	59.31606	28.02562

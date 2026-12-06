@@ -1,0 +1,3 @@
+Alatskivi metskond 222	3430	58.45232	27.24520
+Liivanina paadisadam	3430	58.45263	27.24356
+Liivanina tee	3430	58.45417	27.24309

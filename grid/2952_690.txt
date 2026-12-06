@@ -1,0 +1,11 @@
+Agusalu looduskaitseala 13	1212	59.04780	27.61377
+Agusalu looduskaitseala 20	643	59.05558	27.61212
+Agusalu looduskaitseala 37	1212	59.04918	27.61271
+Agusalu looduskaitseala 38	1212	59.04676	27.61777
+Agusalu looduskaitseala 39	1212	59.04161	27.62163
+Agusalu looduskaitseala 8	1212	59.04434	27.61979
+Agusalu looduskaitseala 9	1212	59.05100	27.61161
+Metskonna	1212	59.04432	27.60891
+Permisküla metskond 56	1212	59.04461	27.61079
+Mesilase	1212	59.04532	27.60983
+Kungla	643	59.05798	27.61326

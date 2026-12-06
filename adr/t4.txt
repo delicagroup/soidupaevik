@@ -1,0 +1,977 @@
+1 Tallinn-Narva tee T4	1384	59.37494	27.94565
+1 Tallinn-Narva tee T4	879	59.36553	27.43731
+11 Tallinna ringtee T4	1290	59.32497	24.77347
+11 Tallinna ringtee T4	4048	59.35568	24.88597
+11 Tallinna ringtee T40	726	59.41359	24.91900
+11 Tallinna ringtee T41	726	59.40334	24.91432
+11 Tallinna ringtee T42	726	59.40348	24.91462
+11 Tallinna ringtee T43	726	59.40348	24.91420
+11 Tallinna ringtee T44	726	59.40387	24.91316
+11 Tallinna ringtee T45	726	59.40374	24.91380
+11 Tallinna ringtee T46	726	59.40484	24.91342
+11115 Kurna-Tuhala tee T4	2056	59.35264	24.78640
+11115 Kurna-Tuhala tee T4	29	59.33415	24.82385
+11115 Kurna-Tuhala tee T4	534	59.31561	24.82507
+11202 Vaida-Urge tee T4	1529	59.27816	24.99979
+11290 Tallinn-Lagedi tee T4	726	59.41222	24.90577
+11300 Lagedi-Aruküla-Peningi tee T4	990	59.40708	24.93270
+11334 Raeküla tee T4	13	59.38572	24.85758
+11390 Tallinn-Rannamõisa-Kloogaranna tee T4	40	59.43609	24.58162
+12 Kose-Jägala tee T4	825	59.18635	25.16690
+13 Jägala-Käravete tee T4	2154	59.18827	25.76447
+13 Jägala-Käravete tee T4	697	59.28234	25.61373
+13103 Lüganuse-Oandu-Tudu tee T4	307	59.34880	27.01731
+13106 Sillamäe-Viivikonna tee T4	716	59.35163	27.74253
+13107 Müdiküla-Sirgala tee T4	716	59.30957	27.77501
+13109 Narva-Mustajõe tee T4	721	59.33684	27.97042
+13115 Kohtla - Kohtla-Nõmme tee T4	875	59.36116	27.17581
+13133 Saka-Ontika-Toila tee T4	1469	59.42208	27.50702
+13145 Hiiemetsa-Auvere tee T4	721	59.33057	27.92270
+13148 Narva-Arumäe tee T4	1805	59.36090	28.04759
+13178 Püssi jaama tee T4	390	59.36894	27.04746
+13178 Püssi jaama tee T4	971	59.36294	27.04864
+15 Tallinn-Rapla-Türi tee T4	1290	59.32375	24.76710
+15126 Ambla-Tamsalu tee T4	63	59.19070	25.84827
+15133 Käravete-Aravete tee T4	1248	59.14845	25.75239
+17149 Rakvere-Jõepere tee T4	2550	59.33120	26.29379
+17189 Rakvere sissesõit T4	161	59.35446	26.38873
+18178 Värska-Ulitina tee T4	2692	57.95149	27.64123
+18179 Värska sanatooriumi tee T4	2692	57.96642	27.62865
+19105 Audru tee T4	268	58.41360	24.36391
+19202 Pärnu-Jaagupi - Kergu tee T4	1442	58.62057	24.53689
+19278 Sindi-Lodja-Silla tee T4	274	58.36547	24.60279
+2 Tallinn-Tartu-Võru-Luhamaa tee T4	229	58.33720	26.71296
+2 Tallinn-Tartu-Võru-Luhamaa tee T4	3834	58.70643	25.89828
+2 Tallinn-Tartu-Võru-Luhamaa tee T4	859	58.23849	26.69000
+2 Tallinn-Tartu-Võru-Luhamaa tee T40	233	58.30859	26.71820
+2 Tallinn-Tartu-Võru-Luhamaa tee T41	233	58.30859	26.71763
+2 Tallinn-Tartu-Võru-Luhamaa tee T42	233	58.30741	26.71745
+2 Tallinn-Tartu-Võru-Luhamaa tee T43	233	58.30775	26.71804
+2 Tallinn-Tartu-Võru-Luhamaa tee T44	233	58.30787	26.71748
+2 Tallinn-Tartu-Võru-Luhamaa tee T45	1116	58.37043	26.67788
+2 Tallinn-Tartu-Võru-Luhamaa tee T46	1116	58.37126	26.67787
+2 Tallinn-Tartu-Võru-Luhamaa tee T47	1603	58.29344	26.71818
+2 Tallinn-Tartu-Võru-Luhamaa tee T48	229	58.33006	26.71474
+2 Tallinn-Tartu-Võru-Luhamaa tee T49	229	58.32895	26.71507
+22103 Tartu-Ilmatsalu-Rõhu tee T4	2517	58.38700	26.56175
+22128 Lemmatsi-Leilovi tee T4	973	58.35037	26.65142
+22129 Tõrvandi-Lemmatsi tee T4	229	58.33360	26.70651
+22133 Reola-Unipiha tee T4	1603	58.29352	26.71261
+22140 Tõrvandi-Roiu-Uniküla tee T4	229	58.33183	26.71845
+22140 Tõrvandi-Roiu-Uniküla tee T4	296	58.32408	26.79757
+22140 Tõrvandi-Roiu-Uniküla tee T40	296	58.32198	26.82711
+22140 Tõrvandi-Roiu-Uniküla tee T41	296	58.32149	26.82784
+22140 Tõrvandi-Roiu-Uniküla tee T42	296	58.32116	26.82887
+22140 Tõrvandi-Roiu-Uniküla tee T43	1276	58.31501	26.83941
+22140 Tõrvandi-Roiu-Uniküla tee T44	2441	58.30035	26.86649
+22140 Tõrvandi-Roiu-Uniküla tee T45	2441	58.30014	26.86621
+22140 Tõrvandi-Roiu-Uniküla tee T46	2317	58.32766	26.76498
+22140 Tõrvandi-Roiu-Uniküla tee T47	2317	58.32763	26.76809
+22140 Tõrvandi-Roiu-Uniküla tee T48	2317	58.32763	26.76853
+22140 Tõrvandi-Roiu-Uniküla tee T49	2317	58.32785	26.76853
+22154 Aiamaa-Nõo tee T4	380	58.27268	26.52436
+22155 Nõo-Tamsa tee T4	380	58.27427	26.53282
+22195 Külitse - Haage tee T4	1230	58.32335	26.60485
+22252 Lohkva-Kabina-Vanamõisa tee T4	1423	58.34504	26.81774
+24124 Viljandi - Suure-Jaani tee T4	618	58.53802	25.46988
+24165 Paistu-Holstre tee T4	2077	58.27780	25.68697
+2700032 Unimäe-Munessoo tee T4	1560	58.29410	22.39226
+2700052 Metsa talutee T4	1541	58.30165	22.52523
+2820068 Suuremäe tee T4	3101	58.19588	26.78913
+3 Jõhvi-Tartu-Valga tee T4	1230	58.31868	26.61765
+3540022 Melikusoo tee T4	363	58.08430	26.86777
+3540046 Liiva tee T4	1184	58.13920	26.84878
+3540053 Sireli tee T4	1418	58.06251	26.89619
+3540063 Cista tee T4	1418	58.06074	26.90670
+3730104 Nõmpa tee T4	103	58.40290	22.25789
+3730110 Jõempa sootee T4	75	58.33542	22.25625
+38 Põltsamaa-Võhma tee T4	2741	58.63342	25.70780
+40 Tartu-Tiksoja tee T4	2116	58.39807	26.68614
+43 Aovere-Kallaste-Omedu tee T4	238	58.66086	27.15223
+4400004 Männiku-Vahva tee T4	4011	58.29065	21.96802
+45 Tartu-Räpina-Värska tee T4	1412	58.10338	27.45247
+45 Tartu-Räpina-Värska tee T4	3191	57.95751	27.62269
+49 Imavere - Viljandi - Karksi-Nuia tee T4	2	58.33967	25.56845
+5 Pärnu-Rakvere-Sõmeru tee T4	161	59.35229	26.33820
+5 Pärnu-Rakvere-Sõmeru tee T4	941	59.35803	26.40461
+51 Viljandi-Põltsamaa tee T4	1490	58.53376	25.94295
+52 Viljandi-Rõngu tee T4	1674	58.35652	25.62854
+5650316 Pargi tee T4	1451	58.91083	25.52369
+5680045 Pustuski tee T4	273	58.35852	24.66107
+6 Valga-Uulu tee T4	966	58.14949	25.04411
+6080009 Kuusiku-Tuuleveski tee T4	1148	58.09415	26.16626
+6080018 Tinni-Tsoru tee T4	181	58.06530	26.33303
+6080026 Oti-Soka tee T4	2630	58.03372	26.26608
+65 Räpina-Võru tee T4	1412	58.09158	27.45794
+65 Võru-Räpina tee T4	294	58.01325	27.35927
+72 Sangaste-Tõlliste tee T4	248	57.92556	26.32926
+77 Kuressaare-Sääre tee T4	2542	58.22857	22.38293
+78 Kuressaare-Kihelkonna-Veere tee T4	1337	58.27261	22.45653
+8 Tallinn-Paldiski tee T4	82	59.32066	24.39905
+81 Kärdla-Käina tee T4	3554	58.95127	22.77197
+81 Kärdla-Käina tee T40	242	58.90788	22.79116
+81 Kärdla-Käina tee T41	242	58.90684	22.79084
+81 Kärdla-Käina tee T42	242	58.90677	22.79082
+81 Kärdla-Käina tee T43	242	58.90674	22.79124
+81 Kärdla-Käina tee T44	242	58.90429	22.79008
+81 Kärdla-Käina tee T45	242	58.90337	22.78984
+81 Kärdla-Käina tee T46	242	58.90320	22.79023
+81 Kärdla-Käina tee T47	242	58.90196	22.78943
+81 Kärdla-Käina tee T48	242	58.90037	22.78896
+81 Kärdla-Käina tee T49	242	58.90064	22.78948
+88 Rakvere-Rannapungerja tee T4	1736	59.02585	27.08341
+92 Tartu - Viljandi - Kilingi-Nõmme tee T4	1674	58.36551	25.64427
+9310163 Nurme tänav T4	823	58.65738	25.04375
+9310353 Vana tänav T4	823	58.64960	25.03411
+A. H. Tammsaare tee T4	39	59.40406	24.70453
+A. H. Tammsaare tänav T4	879	59.36406	27.40259
+Aasa tänav T4	1674	58.36062	25.65021
+Aasa tänav T4	850	58.87889	25.56726
+Abara tänav T4	40	59.44059	24.58558
+Aedvere tänav T4	40	59.43356	24.61461
+Ahula-Aravete jalgrattatee T4	1544	59.11857	25.73519
+Ahvena tänav T4	40	59.44708	24.59348
+Aia tänav T4	255	58.38110	24.50583
+Aia tänav T4	82	59.30035	24.41406
+Aiandi tänav T4	39	59.41188	24.67867
+Aida tänav T4	255	58.38701	24.49799
+Aigo tee T4	2191	58.10001	25.87423
+Ainja-Tauli tee T4	1508	58.09728	25.64387
+Aisa tänav T4	255	58.37869	24.51003
+Akadeemia tee T4	40	59.40761	24.64931
+Alasi tänav T4	51	59.45348	24.67820
+Alemaa tänav T4	40	59.43407	24.61303
+Allika tänav T4	255	58.39362	24.50417
+Allika tänav T4	785	57.77861	26.04598
+Alliste tee T4	951	57.71713	26.71322
+Allveelaeva tänav T4	51	59.45317	24.72856
+Altserva tänav T4	1091	59.31954	27.41825
+Anne tänav T46	254	58.37758	26.75429
+Anne tänav T48	254	58.37845	26.75428
+Annemõisa tee T4	1689	57.89934	26.82722
+Anton Hansen Tammsaare puiestee T4	255	58.37639	24.50446
+Aretuse tänav T4	916	58.36314	26.64468
+Aru tee T4	1900	59.38492	25.15779
+Aruheina tee T4	54	59.40211	24.80358
+Astangu tänav T4	40	59.40497	24.62643
+Auli tänav T4	255	58.37737	24.50835
+Barsbütteli tänav T4	82	59.30880	24.39529
+Betooni tänav T4	48	59.42599	24.86567
+Ebavere kergtee T4	1701	59.11089	26.23718
+Edu tänav T4	850	58.88396	25.52954
+Eduard Vilde tee T4	39	59.40244	24.66225
+Eha tänav T4	379	58.23450	26.42272
+Ehitaja tänav T41	254	58.36358	26.69108
+Ehitajate tee T4	255	58.40418	24.50169
+Ehitajate tee T4	39	59.40208	24.67014
+Elektrijaama tee T4	178	59.36106	28.14696
+Endla tänav T4	38	59.42828	24.71002
+Erika tänav T4	51	59.45233	24.71753
+Eromaa-Sääse tee T4	534	59.30129	24.86466
+Esplanaadi tänav T4	255	58.38118	24.49443
+Filtri tee T4	49	59.42221	24.77225
+Friedebert Tuglase tänav T4	254	58.38680	26.69641
+Friedrich Reinhold Kreutzwaldi tänav T4	254	58.38762	26.69620
+Friedrich Reinhold Kreutzwaldi tänav T4	311	57.84021	27.00272
+Gonsiori tänav T4	49	59.43501	24.76231
+Haapsalu maantee T4	255	58.39275	24.46372
+Haaslava-Aadami-Uniküla tee T4	1879	58.26042	26.89158
+Haavakannu tee T4	1636	58.36963	26.64800
+Haavakannu-Sepa tee T4	3897	59.46603	25.27778
+Hanijala tänav T4	40	59.43549	24.56033
+Hanni tee T4	1689	57.89874	26.83351
+Hansu tänav T4	40	59.43669	24.55842
+Haraka tänav T4	255	58.35805	24.56622
+Hariduse tänav T4	879	59.34944	27.41458
+Harju tänav T4	255	58.35893	24.56156
+Harju-Kroogi tee T4	1132	58.74899	22.63837
+Harju-Risti - Riguldi - Võntküla kergtee T4	2072	59.22303	23.68963
+Heina tänav T4	51	59.44618	24.71364
+Herne tänav T45	254	58.38795	26.70972
+Hiie tänav T4	255	58.34931	24.57595
+Hirve tänav T4	255	58.35083	24.57453
+Hirvli ringtee T4	2146	59.43426	25.54691
+Hobuse tänav T4	255	58.39703	24.48414
+Hobuseraua tänav T46	254	58.34600	26.76355
+Hobuseraua tänav T47	254	58.34782	26.76495
+Hospidali tänav T4	255	58.38207	24.50344
+Härgmäe tänav T4	40	59.39677	24.60466
+Härma tänav T4	255	58.40576	24.47942
+Hõbekuuse tee T4	50	59.49772	24.83028
+Hõbeoru tänav T4	380	58.26468	26.53433
+Ida tänav T45	254	58.38606	26.76235
+Idaringtee T49	254	58.36908	26.77957
+Iisaku kergliiklustee T4	401	59.09169	27.31498
+Ilmatsalu kergliiklustee T4	2517	58.38854	26.55775
+Ilvese tänav T4	255	58.39470	24.50540
+Imanta tänav T4	49	59.42870	24.76242
+Iva tänav T4	850	58.88955	25.53159
+Jaama tänav T4	255	58.39385	24.58005
+Jaama tänav T4	879	59.36102	27.40586
+Jaamaküla tee T4	1867	59.29870	27.39943
+Jaan Kärneri tänav T4	379	58.22032	26.42810
+Jaan Poska tänav T4	49	59.43830	24.78492
+Jaani tänav T4	255	58.39565	24.48793
+Jakobi tänav T44	254	58.38248	26.71317
+Jalaka tänav T4	537	59.29424	24.86499
+Jalgrattatee T4	914	58.70153	22.58311
+Joaveski tee T4	3198	59.50654	25.78936
+Johann Voldemar Jannseni tänav T4	255	58.38995	24.48243
+Juhan Kunderi põik T4	49	59.43101	24.77101
+Juhan Kunderi tänav T4	49	59.43283	24.77069
+Juhan Smuuli tee T4	48	59.43186	24.83303
+Juurikaru kergliiklustee T4	832	58.65191	25.06486
+Järva tänav T4	255	58.35757	24.56064
+Järve tee T4	2517	58.38831	26.56276
+Järve tänav T4	38	59.39468	24.71733
+Järveotsa tee T4	40	59.41328	24.65479
+Järvevana tee T4	49	59.41352	24.75888
+Jõe tänav T4	254	58.37013	26.73778
+Jõe tänav T4	621	59.01198	27.42665
+Jõekääru tänav T4	850	58.88560	25.52664
+Jõeoti tänav T4	40	59.44511	24.58314
+Jõerahu tänav T4	895	58.42939	26.66236
+Jõesaare tänav T4	48	59.44282	24.91126
+Jõesuu tänav T4	178	59.40142	28.18019
+Jüri Vilmsi tänav T4	49	59.43766	24.77522
+Kaalepi-Seidla kergliiklustee T4	2545	59.09295	25.68726
+Kaare tänav T4	37	59.37371	24.68687
+Kaare tänav T4	879	59.34747	27.41101
+Kaarma-Tagaküla tee T4	1701	59.11309	26.26602
+Kaasiku tänav T4	879	59.35192	27.40549
+Kabeli tänav T4	920	58.98540	22.74410
+Kadaka puiestee T4	37	59.37412	24.63392
+Kadaka tee T4	39	59.40670	24.65993
+Kadaka tänav T4	185	58.21105	26.40555
+Kadakamarja tänav T4	583	59.31830	24.56305
+Kadakaranna tänav T4	1387	59.52516	25.15297
+Kadastiku tänav T4	178	59.36898	28.14298
+Kadri tänav T4	255	58.39744	24.49187
+Kaevu tänav T4	255	58.39716	24.50336
+Kakumäe tee T4	40	59.44404	24.59278
+Kalaranna tänav T4	51	59.45107	24.72700
+Kalda tee T4	254	58.37447	26.75349
+Kalda tee T49	254	58.36649	26.76824
+Kalda tänav T4	37	59.37096	24.62227
+Kalda-Sõitme tee T4	53	59.47161	25.47950
+Kalevi puiestee T4	255	58.35300	24.56230
+Kanali tänav T4	255	58.37662	24.51976
+Kanepi tänav T4	255	58.39535	24.52301
+Kangelaste prospekt T4	178	59.38343	28.17754
+Kannikese tänav T4	80	58.25274	22.52171
+Kannimäe tee T4	791	57.83182	26.60779
+Kannusaare tee T4	780	57.74216	26.62439
+Karja tänav T4	255	58.38194	24.51080
+Karja tänav T4	377	57.99924	25.93353
+Karja tänav T4	785	57.78425	26.05967
+Karja tänav T4	850	58.88337	25.56980
+Karjamaa tänav T4	255	58.37607	24.52531
+Karusselli tänav T4	255	58.37691	24.51113
+Kase tänav T4	255	58.38888	24.55253
+Kase tänav T4	287	58.06332	27.07749
+Kase tänav T4	50	59.45433	24.83207
+Kase tänav T41	50	59.45562	24.83274
+Kase tänav T43	50	59.45559	24.83328
+Kasekese tänav T4	850	58.88584	25.53307
+Kasesalu tänav T4	583	59.32192	24.56916
+Kaskede puiestee T4	37	59.35315	24.62647
+Kassikäpa tee T4	50	59.47072	24.90088
+Kastani tänav T4	1474	59.33245	27.38078
+Kastani tänav T4	850	58.88267	25.54861
+Kastani tänav T43	254	58.37353	26.71273
+Kasteheina tänav T4	2056	59.35209	24.78572
+Kastevarre tee T4	50	59.48824	24.85799
+Kaubasadama tee T4	276	58.38891	24.44899
+Kaubaveo T4	3142	59.35544	27.34896
+Kaunase puiestee T40	254	58.37343	26.77075
+Kaunase puiestee T46	254	58.37160	26.77036
+Keevise tänav T4	48	59.41934	24.79924
+Kellukese põik T4	234	58.31250	26.70298
+Kentmanni tänav T4	49	59.42955	24.75349
+Kergliiklustee T4	1290	59.32740	24.77137
+Kergliiklustee T4	2056	59.34637	24.77441
+Kergliiklustee T4	537	59.29338	24.85254
+Kergliiklustee T41	1288	59.32396	24.81950
+Kergliiklustee T42	1288	59.32288	24.81897
+Kergliiklustee T45	1288	59.31804	24.82211
+Kergliiklustee T46	1288	59.31751	24.82298
+Kergliiklustee T47	534	59.31687	24.82389
+Kergliiklustee T48	534	59.31622	24.82479
+Kergliiklustee T49	534	59.31557	24.82563
+Kergtee T4	1442	58.61826	24.50805
+Kesa põik T4	254	58.34539	26.70758
+Kesa tänav T4	287	58.05776	27.05316
+Kesk tänav T4	255	58.38852	24.47178
+Kesk-Kalamaja tänav T4	51	59.44242	24.73914
+Keskküla tänav T4	40	59.42378	24.61581
+Keskuse põik T4	597	58.56406	25.54142
+Kiili tänav T4	39	59.40966	24.69807
+Kilgi tänav T4	255	58.40261	24.49665
+Kilu tänav T4	40	59.44584	24.58076
+Kirde tänav T4	879	59.36399	27.42955
+Kirikumõisa tee T4	1203	58.14535	25.42451
+Kirilase tänav T4	50	59.47646	24.88132
+Kirnu tee T4	2913	58.23341	25.35338
+Kirsi tänav T4	255	58.39700	24.50788
+Kitsarööpa tee T4	37	59.39049	24.70820
+Kitsas tänav T4	850	58.88807	25.56546
+Kitse tänav T4	255	58.39488	24.47356
+Kitseküla tänav T4	49	59.40745	24.73111
+Kivi tänav T4	311	57.85928	26.98659
+Kivi tänav T4	879	59.35845	27.39413
+Kivineeme tänav T4	1387	59.52520	25.14426
+Kivipõllu tänav T4	583	59.31464	24.53760
+Kloostrimetsa tee T4	50	59.46873	24.86938
+Koidu tänav T4	49	59.42413	24.73301
+Kolde puiestee T4	51	59.44129	24.69163
+Kolde tänav T4	255	58.40305	24.49669
+Kolgaküla-Suurekõrve tee T4	672	59.52494	25.67343
+Kooli tee T4	778	57.83522	26.53235
+Kooli tänav T4	255	58.37816	24.52602
+Kopa-Kaatsi tee T4	3265	58.22720	26.74626
+Kopa-Peeda tee T4	3267	58.21863	26.66335
+Kopli tee T4	54	59.39362	24.79900
+Kopli tänav T4	51	59.44709	24.71487
+Korese tänav T4	40	59.44038	24.61009
+Kose tee T4	50	59.45914	24.84628
+Kosu tee T4	1339	59.43124	25.51348
+Kotinuka-Edise tee T4	1868	59.38491	27.38810
+Kotkapoja tänav T4	38	59.42439	24.72587
+Kraavi tänav T4	282	58.08301	27.54156
+Kraavi tänav T4	37	59.36597	24.71025
+Kraavikalda tänav T41	254	58.35414	26.77529
+Kreegi tänav T4	255	58.40403	24.51254
+Kriidi tänav T4	48	59.42749	24.82896
+Kristeni tänav T4	40	59.43854	24.57986
+Kroomi tänav T4	255	58.41534	24.48752
+Kruusamäe tänav T41	254	58.39911	26.71929
+Kudjape kergtee T4	80	58.25732	22.52335
+Kukesaba tänav T4	40	59.43511	24.56149
+Kuldala tee T4	54	59.40178	24.80148
+Kullerkupu tänav T4	2056	59.35248	24.77774
+Kullerkupu tänav T4	82	59.32568	24.37557
+Kullerkupu tänav T4	849	58.36868	24.57130
+Kulli tee T4	1636	58.38957	26.61848
+Kungla tänav T4	785	57.77982	26.06150
+Kuninga tänav T4	255	58.38388	24.50432
+Kupra tee T4	50	59.48534	24.87910
+Kurereha tee T4	50	59.45834	24.88615
+Kurtna kergliiklustee T4	2740	59.26397	27.51432
+Kurtna tee T4	2740	59.27326	27.52494
+Kuslapuu tänav T4	229	58.33622	26.73120
+Kuu tänav T4	255	58.39370	24.52223
+Kuukivi tänav T4	48	59.44367	24.85411
+Kuuseheki tänav T4	583	59.33037	24.56823
+Käina-Suuremõisa kergliiklustee T400	4236	58.84328	22.84828
+Käo tänav T4	255	58.35289	24.57670
+Käo tänav T4	38	59.40766	24.71448
+Kärbi tänav T4	37	59.36527	24.64928
+Kõdesi-Ringi tee T4	231	58.62182	27.13663
+Kõrgepinge tänav T4	40	59.42187	24.67674
+Külatee T4	1000	59.56179	25.79821
+Külavahe tee T4	2854	58.35852	26.62239
+Künka tee T4	1066	59.33305	26.32085
+Küti tee T4	54	59.39762	24.80946
+Küttimi tee T4	2415	59.31697	24.77874
+Kütuse tänav T4	161	59.35528	26.38988
+Laagna tee T4	48	59.43938	24.82488
+Laane tänav T4	255	58.34694	24.57564
+Laeva tänav T4	49	59.44125	24.75915
+Lagedi tee T4	48	59.43154	24.91896
+Lahepea tänav T4	51	59.43128	24.68737
+Lahepera-Rupsi tee T4	2975	58.57302	27.13561
+Lai tänav T4	255	58.38774	24.50732
+Lai tänav T4	850	58.88483	25.54168
+Laiaküla tee T4	50	59.47176	24.89521
+Lammi tänav T4	40	59.43245	24.68350
+Lanna-Turumõisa tee T4	791	57.84148	26.61169
+Lao tänav T4	380	58.27042	26.53001
+Lasnamäe tänav T4	48	59.42789	24.78193
+Lasteaia tänav T4	534	59.30662	24.83684
+Lastekodu tänav T4	49	59.42864	24.77101
+Lauka tänav T4	255	58.39441	24.56581
+Lauliku tänav T4	37	59.37306	24.63940
+Laulupeo tänav T4	49	59.43213	24.77646
+Lauri tee T4	50	59.48493	24.84821
+Lehe tänav T4	38	59.41984	24.71594
+Lehiku tee T4	50	59.48625	24.84823
+Lehola tänav T4	255	58.35033	24.56826
+Lembitu tänav T4	255	58.35548	24.56931
+Lemmiku tänav T4	37	59.36425	24.65948
+Lennuki tänav T4	255	58.35741	24.56583
+Lennuvälja tee T4	276	58.39619	24.45486
+Lepiku tee T4	50	59.47564	24.88272
+Lesta tänav T4	40	59.44960	24.59956
+Liblika tänav T4	255	58.39860	24.54007
+Liikuri tänav T4	48	59.44355	24.83067
+Liinivahe tänav T4	51	59.46163	24.67554
+Liiva tee T4	890	58.20538	25.34266
+Liiva tänav T4	255	58.38205	24.52397
+Liiva tänav T41	254	58.39207	26.72503
+Liivalaia tänav T4	49	59.42916	24.75320
+Liivi tee T4	255	58.36245	24.56440
+Lille tänav T4	255	58.39938	24.49578
+Lilleoru tänav T4	161	59.32712	26.35603
+Lina tänav T4	255	58.39608	24.52232
+Lina tänav T4	287	58.05656	27.07288
+Linda tänav T4	879	59.36093	27.43761
+Linnamäe tee T4	48	59.45165	24.87603
+Linnu tee T4	0	59.40314	24.94358
+Linnu tee T4	38	59.41198	24.71111
+Lipuväljak T4	263	58.05670	26.49721
+Lodjapuu tee T4	50	59.49287	24.86248
+Lodumetsa tee T4	50	59.48804	24.86052
+Logi tänav T4	49	59.44672	24.75566
+Loigu tänav T4	40	59.44190	24.59726
+Loovälja tee T4	534	59.31105	24.84622
+Lossi tänav T4	2	58.36745	25.60223
+Lubja tänav T4	255	58.39484	24.48431
+Luha tänav T4	255	58.38897	24.46365
+Luha tänav T4	311	57.82960	27.04621
+Luha-Salu tee T4	2415	59.30244	24.79078
+Lydia Koidula tänav T4	311	57.84937	26.99633
+Lydia Koidula tänav T4	49	59.43688	24.78618
+Läike tee T4	54	59.39443	24.82797
+Lääne tänav T4	119	59.35041	24.06446
+Lääne tänav T4	254	58.38445	26.75211
+Lääne tänav T4	255	58.35797	24.55688
+Läänemere tee T4	48	59.45087	24.86224
+Lääneringtee T40	254	58.35267	26.68885
+Lääneringtee T41	254	58.35336	26.68717
+Lääneringtee T42	254	58.35265	26.68802
+Lõime tänav T4	51	59.44963	24.68716
+Lõimise tänav T4	40	59.44176	24.60322
+Lõokese tänav T4	850	58.88775	25.53168
+Lõuna tänav T4	778	57.82318	26.52225
+Lõuna-Kudruküla tee T4	178	59.42167	28.06276
+Maarjaheina tänav T4	49	59.44943	24.81189
+Maarjamäe tänav T4	49	59.44919	24.81231
+Maarjamõisa kergtee T4	1248	59.13743	25.75067
+Madissoo tee T4	793	57.85257	26.44258
+Mahla tänav T4	37	59.37919	24.71909
+Mahlamäe tänav T4	379	58.22827	26.43184
+Mahtra tänav T4	48	59.44179	24.87000
+Mai tänav T4	255	58.36895	24.54073
+Maidla-Kiviõli kergliiklustee T4	1176	59.33869	27.00455
+Maidla-Savala jalgtee T4	1176	59.33178	27.01108
+Majaka tänav T4	48	59.42721	24.79202
+Maleva tänav T4	1091	59.33113	27.41645
+Malmi tänav T4	879	59.35898	27.43322
+Malmö tänav T4	255	58.38563	24.50073
+Manufaktuuri tänav T4	51	59.44738	24.70209
+Mardi tänav T4	49	59.42905	24.76622
+Masti tänav T4	50	59.46574	24.82796
+Merekalda tänav T4	255	58.38577	24.47030
+Mereraja kergliiklustee T4	1525	59.49381	25.37407
+Merimetsa tee T4	51	59.43766	24.69591
+Merimetsa tänav T4	255	58.35980	24.55827
+Merirahu tänav T4	40	59.44463	24.61696
+Merivälja tee T4	50	59.48284	24.84125
+Mesila tänav T4	37	59.37715	24.63675
+Metsa tänav T4	255	58.36815	24.54904
+Metsa tänav T4	37	59.38046	24.67446
+Metsa tänav T4	534	59.30098	24.82306
+Metsa-Nigula tee T4	614	59.59814	25.60010
+Metsamarja põik T4	1387	59.52076	25.15220
+Metsamarja tänav T4	1387	59.52455	25.15512
+Metsavahi tee T4	50	59.47038	24.84590
+Metshaldja tänav T41	254	58.35211	26.77727
+Miku tee T4	1288	59.32201	24.82042
+Mikuhansu tee T4	1288	59.33548	24.80605
+Monte tee T4	1907	59.49272	25.33185
+Mooni tänav T4	38	59.42318	24.70844
+Mugula tee T4	50	59.48806	24.86528
+Muhu kergtee T4	2419	58.60338	23.20429
+Muide tee T4	895	58.41639	26.66372
+Muraka-Soone tee T4	3087	58.56205	24.88326
+Mureli tänav T4	255	58.40337	24.51540
+Mureli tänav T4	879	59.36518	27.43034
+Murksi-Parksi tee T4	3849	59.49764	25.73722
+Murru tee T4	1449	58.52273	24.81343
+Mustakivi tee T4	48	59.45077	24.85983
+Mustamäe tee T4	38	59.41634	24.69262
+Mustjõe tänav T4	38	59.42307	24.68377
+Mutemetsa tee T4	3062	57.62052	26.77157
+Muti-Tootsi tee T4	3971	58.53658	24.83200
+Muuseumi tee T4	1526	59.38834	24.95476
+Muuseumi tee T4	254	58.39505	26.74154
+Mäe tänav T4	255	58.39139	24.52142
+Mäeküla tänav T4	40	59.39676	24.61490
+Mäepealse tänav T4	39	59.39451	24.64569
+Mähe tee T4	50	59.48074	24.84309
+Mähe-Kaasiku tee T4	50	59.48424	24.83977
+Mähkli tee T4	1840	57.73712	26.48203
+Mändjala kergtee T4	1061	58.22000	22.34462
+Männi tänav T4	255	58.39499	24.51555
+Männi tänav T4	621	59.01208	27.43277
+Männiku tee T4	37	59.36688	24.71761
+Männiliiva tänav T4	39	59.39559	24.67900
+Männimetsa tee T47	254	58.34636	26.78760
+Männisalu tee T4	2854	58.36554	26.62787
+Mänspe-Õngu tee T4	646	58.84200	22.46431
+Mõigu tee T4	54	59.40193	24.81293
+Mõisavahe tänav T4	254	58.37128	26.77116
+Mõisavahe tänav T42	254	58.37291	26.77901
+Mõisavahe tänav T45	254	58.37240	26.77951
+Mõrra tänav T4	255	58.39152	24.46208
+Mõõnaste tee T4	1407	58.22393	25.53711
+Mündi tänav T4	850	58.87831	25.56036
+Nabala-Patika tee T4	3067	59.29096	24.91607
+Naelavere-Rupsi tee T4	2975	58.57298	27.11567
+Naistevalla tee T4	2914	58.26613	25.36328
+Napu-Kautla tee T4	2328	59.13473	25.46182
+Narva maantee T4	48	59.44905	24.83106
+Narva maantee T4	702	59.39453	28.13101
+Narva maantee T4	879	59.35880	27.42074
+Neemiku tänav T4	48	59.44992	24.82084
+Niidu tänav T4	255	58.39059	24.53566
+Niidu tänav T4	850	58.88492	25.52877
+Niine tänav T4	255	58.40112	24.49649
+Nikolai Lunini tänav T48	254	58.37535	26.69555
+Nikolai tänav T4	255	58.38353	24.49973
+Nina-Uusnina tee T4	2514	58.60587	27.19589
+Nisumäe tee T4	2136	59.54839	25.55678
+Nooda tee T4	40	59.44989	24.60300
+Nooruse tänav T4	879	59.36074	27.41055
+Nurgakivi tänav T4	583	59.31326	24.53981
+Nurme tänav T4	255	58.39736	24.48861
+Nurme tänav T41	254	58.40104	26.72310
+Näki tee T4	229	58.31996	26.69138
+Näki tee T4	858	58.32248	26.65203
+Nõlva tänav T4	299	58.77526	24.79457
+Nõlva tänav T4	51	59.45650	24.70886
+Nõmme tee T4	38	59.40937	24.71348
+Nõo-Kambja tee T4	2599	58.26644	26.54566
+Nõo-Kambja tee T4	380	58.26646	26.54509
+Ohtu tee T4	82	59.30173	24.41720
+Oja tänav T4	255	58.39645	24.49500
+Opmani tee T4	1288	59.32807	24.79946
+Optika tänav T4	254	58.35430	26.67787
+Paali-Siimu tee T4	3067	59.29467	24.90259
+Padriku tee T4	50	59.48536	24.85447
+Pae tänav T4	48	59.43609	24.81861
+Paepargi tänav T4	48	59.43166	24.80839
+Pahnimäe tee T4	1899	59.39638	26.30123
+Paide maantee T4	255	58.36570	24.59132
+Paide maantee kergliiklustee T4	274	58.37107	24.60844
+Palderjani tee T4	50	59.48659	24.86109
+Paldiski maantee T4	40	59.41638	24.63606
+Paldiski maantee T40	40	59.40938	24.63156
+Paldiski maantee T41	40	59.41316	24.63450
+Paldiski maantee T42	38	59.42974	24.70807
+Paldiski maantee T43	40	59.42721	24.66208
+Paldiski maantee T44	40	59.41580	24.63579
+Paldiski maantee T45	40	59.41502	24.63504
+Paldiski maantee T46	40	59.40743	24.62206
+Paldiski maantee T47	40	59.39661	24.59773
+Paldiski maantee T48	40	59.39633	24.59698
+Paldiski maantee T49	40	59.40674	24.61854
+Paljassaare raudtee T4	51	59.46666	24.70837
+Paljassaare tee T4	51	59.46829	24.71554
+Pallase puiestee T43	254	58.35781	26.78857
+Pallasti tänav T4	48	59.43446	24.79939
+Papiniidu tänav T4	255	58.36961	24.54648
+Papli tänav T4	255	58.37459	24.50794
+Pardi tänav T4	255	58.37641	24.51417
+Pargi tänav T4	379	58.21767	26.41574
+Pargitähe tee T4	879	59.35567	27.44385
+Parmu tänav T4	255	58.41100	24.49514
+Paul Pinna tänav T4	48	59.43644	24.83944
+Peedu tee T4	379	58.23106	26.44885
+Peetri tee T4	54	59.39446	24.81403
+Peetri tänav T4	255	58.38738	24.46177
+Peetri tänav T4	51	59.45099	24.72845
+Peetri tänav T49	254	58.38849	26.73553
+Peetrijaani-Jõujaama tee T4	1528	59.42014	25.29697
+Pelguranna tänav T4	51	59.43855	24.68468
+Pendi tänav T4	48	59.43388	24.91288
+Peterburi tee T47	48	59.42455	24.79119
+Petseri tänav T4	311	57.84649	27.01079
+Piiri tänav T4	255	58.39539	24.49663
+Piiri tänav T4	311	57.83929	27.01711
+Piiri tänav T4	37	59.38900	24.68330
+Pika tee T4	794	57.82288	26.49340
+Pikaliiva tänav T4	40	59.42432	24.62359
+Pikk tänav T4	563	58.20418	24.48163
+Pikk tänav T4	785	57.77220	26.06307
+Pikk tänav T4	920	58.99836	22.73750
+Pikk tänav T40	254	58.38247	26.73594
+Pikkaru tee T4	1288	59.32312	24.80514
+Pille tänav T4	49	59.42060	24.75013
+Pilve tänav T4	255	58.35573	24.56132
+Pirni tänav T4	255	58.39336	24.52496
+Plasti tänav T4	48	59.43482	24.84736
+Pori tee T4	180	58.07189	25.86739
+Posti tänav T4	778	57.82905	26.51978
+Poti-Kuke tee T4	3267	58.20865	26.67772
+Prangli-Raanitsa tee T4	1402	58.19177	26.73547
+Priidu tee T4	1288	59.31986	24.81307
+Priisle tee T4	48	59.44958	24.90396
+Prillimäe ringtee T4	1657	59.17731	24.80895
+Printsu tee T4	40	59.42923	24.61040
+Pruuli tee T4	2108	58.38130	26.65826
+Puidu tänav T4	583	59.31811	24.54369
+Puiestee tänav T43	254	58.39047	26.72616
+Puiestee tänav T49	254	58.38841	26.73193
+Punane tänav T4	48	59.43620	24.84538
+Punasoo tee T4	931	58.32888	25.31279
+Purekari tee T4	1272	59.66601	25.70148
+Puru tee T4	879	59.34785	27.41951
+Pusu-Kuksina tee T4	2836	58.08553	26.69955
+Päevakoera tänav T4	50	59.47848	24.88048
+Pärlimõisa tee T4	255	58.40823	24.48474
+Pärna tänav T4	778	57.82323	26.51604
+Pärnamäe tee T4	50	59.48229	24.88752
+Pärnasalu tänav T4	583	59.32294	24.56016
+Pärnu maantee T4	49	59.42063	24.74271
+Pärnu maantee T40	49	59.42949	24.74397
+Pärnu maantee T41	49	59.42859	24.74441
+Pärnu maantee T42	37	59.35612	24.63124
+Pärnu maantee T43	49	59.42968	24.74422
+Pärnu maantee T44	38	59.39802	24.72615
+Pärnu maantee T45	49	59.42616	24.74319
+Pärnu maantee T46	37	59.37007	24.63788
+Pärnu maantee T47	49	59.41140	24.73852
+Pärnu maantee T48	49	59.41162	24.73850
+Pääsukese tänav T4	119	59.35421	24.06981
+Põdra tee T4	591	58.27961	26.72577
+Põhja allee T4	117	59.40928	27.28507
+Põhja puiestee T4	49	59.44401	24.74779
+Põhja puiestee T41	254	58.38735	26.75908
+Põlde tänav T4	40	59.44389	24.58615
+Põlendiku tee T4	4247	59.39721	28.05791
+Põllu tänav T4	379	58.22252	26.39896
+Põllu tänav T4	879	59.36579	27.42210
+Pühavaimu tänav T4	255	58.38218	24.50188
+Püssi tänav T4	255	58.39237	24.47988
+Raadiku tänav T4	48	59.44204	24.88483
+Raatuse tänav T47	254	58.38323	26.73573
+Raba tee T4	2735	58.38828	26.53888
+Raba tänav T4	255	58.39525	24.51164
+Raba tänav T4	37	59.36481	24.64386
+Raba tänav T4	82	59.30050	24.41018
+Raeküla raudtee T4	255	58.35880	24.57456
+Rahu tänav T4	1412	58.09462	27.46164
+Rahu tänav T4	299	58.77220	24.80696
+Rahu tänav T4	879	59.36363	27.40676
+Rahula tee T4	80	58.26600	22.52098
+Rahumäe tee T4	37	59.39063	24.70513
+Raja tänav T4	119	59.34877	24.16984
+Raja tänav T4	255	58.36344	24.54496
+Raja tänav T4	39	59.39519	24.66216
+Randvere tee T4	50	59.48679	24.86404
+Ranna promenaad T4	53	59.48739	25.45611
+Ranna tänav T4	920	59.00440	22.75571
+Rannametsa tee T4	255	58.34749	24.58371
+Rannamõisa tee T4	40	59.42943	24.61657
+Raua tänav T4	255	58.41260	24.49525
+Raudkivi tee T4	54	59.40402	24.80905
+Raudsepa tee T4	2233	57.64026	26.70485
+Raudtee tänav T4	37	59.38632	24.68482
+Raudtee tänav T4	794	57.82579	26.51090
+Raudtee tänav T4	850	58.88715	25.54083
+Raudtee tänav T4	879	59.35965	27.43389
+Raudtee tänav T41	254	58.35332	26.70567
+Raudteeääre tee T4	1473	59.30537	27.36816
+Ravila tänav T43	254	58.37629	26.68337
+Ravila tänav T49	254	58.37990	26.68425
+Rebase-Kõrkküla tee T4	4381	58.20575	26.82906
+Reegoldi-Olustvere tee T4	597	58.55356	25.54614
+Reha tänav T4	40	59.42539	24.62045
+Rehe-Oore tee T4	3019	58.47071	24.76838
+Rehepapi tee T4	229	58.33603	26.70311
+Reidi tee T4	49	59.44306	24.77758
+Reile-Järve tee T4	1414	57.80702	26.56527
+Reinu tee T4	2	58.34367	25.57074
+Reisijate tänav T4	51	59.44023	24.73398
+Ridaküla tee T4	705	59.38947	27.90546
+Ridaküla tee T4	719	59.38149	27.87888
+Riia maantee T4	2	58.34929	25.58072
+Riia maantee T4	255	58.38166	24.52167
+Riia tänav T43	254	58.36976	26.71170
+Riia tänav T47	254	58.36901	26.71038
+Ringi tänav T4	255	58.38270	24.50340
+Ringtee T4	54	59.39706	24.82799
+Ringtee tänav T4	254	58.34449	26.71604
+Ringtee tänav T45	254	58.34220	26.74100
+Ristiku tänav T4	119	59.35250	24.07942
+Ristiku tänav T4	534	59.30465	24.82422
+Roheline tänav T4	255	58.39871	24.49859
+Rohu tänav T4	255	58.39777	24.49459
+Roolahe tänav T4	40	59.43678	24.56071
+Roopa tänav T41	254	58.34725	26.69641
+Roopa tänav T43	254	58.34563	26.70052
+Roosaare tee T4	54	59.40041	24.80834
+Roosi tänav T4	785	57.78302	26.05727
+Roosi tänav T4	850	58.88797	25.52867
+Roostiku tänav T4	40	59.43968	24.56498
+Rootsiküla-Jõe tee T4	1605	58.62677	27.18360
+Roseni tänav T4	49	59.43950	24.75559
+Rotermanni tänav T4	49	59.43843	24.75776
+Rukkilille tänav T4	2056	59.35343	24.77671
+Rähni tänav T4	255	58.38157	24.52002
+Räime tänav T4	40	59.44546	24.57638
+Ränirahnu tee T4	973	58.35544	26.66860
+Räpina maantee T4	311	57.84338	27.01961
+Rävala puiestee T4	49	59.43361	24.76077
+Rääma tänav T4	255	58.39190	24.50319
+Rõugu tänav T4	255	58.39754	24.48207
+Rüütli tänav T4	255	58.38465	24.50089
+Saare tänav T4	255	58.35907	24.55452
+Saaremaa puiestee T4	48	59.45335	24.86585
+Sadama tänav T4	594	59.51786	26.54847
+Sadulametsa tee T4	780	57.73862	26.63651
+Sahkari tänav T4	534	59.29894	24.83754
+Sakala tänav T4	1674	58.36055	25.64453
+Sakala tänav T4	49	59.43207	24.74886
+Salme tänav T4	879	59.36330	27.43501
+Salu tänav T4	850	58.88490	25.52694
+Sambla tänav T4	255	58.35176	24.57541
+Sangla tänav T45	254	58.37023	26.68552
+Sarapi tee T4	1867	59.33134	27.39034
+Sarra tänav T4	40	59.43106	24.60583
+Saugamõisa tee T4	1435	58.40508	24.46357
+Saustimõisa-Laane tee T4	2415	59.29552	24.76910
+Savastvere-Mäike tee T4	1613	58.61359	27.07021
+Savi tänav T4	255	58.40682	24.50655
+Savi tänav T49	254	58.35400	26.68915
+Savilöövi tee T4	3084	57.76589	26.69697
+Savipaju tee T4	296	58.33318	26.80269
+Seidla-Ahula jalgrattatee T4	1544	59.11169	25.72643
+Selja-Muti tee T4	1449	58.52639	24.82294
+Sepa tänav T4	51	59.46182	24.67389
+Sepamäe tee T4	534	59.31355	24.84555
+Sepise tänav T4	48	59.41879	24.80674
+Seruküla tee T4	1434	58.31119	25.24735
+Side tänav T4	255	58.37702	24.51314
+Side tänav T4	379	58.22705	26.42465
+Sihi tee T4	1387	59.52721	25.15845
+Siigu tee T4	1150	58.11531	25.89924
+Siili tänav T4	254	58.36440	26.74748
+Sika tee T4	1414	57.79753	26.57621
+Sikuti tänav T4	40	59.45282	24.59129
+Silikaltsiidi tänav T4	37	59.37304	24.72521
+Simuna kergtee T4	403	59.04841	26.38923
+Siniladva tee T4	50	59.48752	24.85606
+Sinimäe tänav T4	48	59.44276	24.90179
+Sipelga tänav T4	39	59.40632	24.70043
+Sirtsi-Hobuala tee T4	1185	58.03464	26.74232
+Soldina tänav T4	178	59.37909	28.16440
+Sompa tee T4	50	59.47821	24.87694
+Sompa tänav T4	879	59.35714	27.39959
+Sonda jalgtee T4	407	59.35163	26.84568
+Sonda-Kiviõli jalgtee T4	1691	59.35199	26.85312
+Soo tänav T4	255	58.38754	24.46673
+Soo tänav T4	879	59.36321	27.44115
+Soodi tänav T4	40	59.43100	24.68538
+Sookaera-Nõmme tee T4	2052	59.27138	24.80240
+Soolahe tee T4	40	59.45478	24.57628
+Soome tee T4	4164	57.78422	26.56384
+Soovõha tee T4	50	59.48803	24.85925
+Spektri tänav T4	254	58.35389	26.68293
+Supeluse tänav T4	255	58.37736	24.49797
+Suur-Kaare tänav T4	2	58.37387	25.57355
+Suur-Kuke tänav T4	255	58.37739	24.52359
+Suur-Posti tänav T4	255	58.38178	24.51281
+Suur-Sepa tänav T4	255	58.38176	24.50854
+Suur-Sõjamäe tänav T4	48	59.42301	24.81314
+Suure-Jaani - Olustvere tee T4	3780	58.53990	25.52099
+Suurekivi põik T4	54	59.40126	24.80524
+Suurevälja tänav T4	40	59.44582	24.59832
+Suve tänav T4	51	59.43523	24.73073
+Sädeme tänav T4	40	59.43283	24.61893
+Sääse tänav T4	39	59.40855	24.69049
+Sõbra tänav T4	37	59.36627	24.66103
+Sõeru tänav T4	255	58.39321	24.53174
+Sõle tänav T4	51	59.44684	24.70033
+Sõpruse puiestee T4	39	59.40761	24.70324
+Sõpruse tänav T4	401	59.09915	27.30665
+Sõrve maantee T4	2542	58.22888	22.39388
+Sõstra tänav T4	2	58.37388	25.62223
+Sügaoru tänav T4	380	58.26830	26.53800
+Tagajõe-Vanasilla tee T4	1991	59.05862	27.06342
+Tallinna maantee T4	178	59.38231	28.16659
+Tallinna maantee T4	255	58.39537	24.49411
+Tallinna maantee T4	311	57.85051	26.99096
+Taludevahe tänav T4	40	59.43861	24.57227
+Tamme puiestee T43	254	58.36095	26.69958
+Tamme tänav T4	1474	59.33434	27.38364
+Tamme tänav T4	255	58.39423	24.52182
+Tamme-Kangru tee T4	2056	59.34124	24.78322
+Tammetalu tänav T4	1290	59.32858	24.78061
+Tammetõru tänav T4	583	59.31690	24.54613
+Tammiku tee T4	82	59.32391	24.37396
+Tammiste raudtee T4	255	58.39646	24.56173
+Tammiste tee T4	255	58.38562	24.53491
+Tani tee T4	811	58.51325	24.87549
+Tanni tee T4	270	58.34810	26.55617
+Tarkuse tee T4	3982	58.18274	25.53002
+Tartu maantee T4	379	58.23178	26.40790
+Tartu maantee T4	49	59.41016	24.80372
+Tartu tänav T4	380	58.27576	26.53308
+Tartu tänav T4	612	58.28361	27.04586
+Tarva tänav T4	255	58.35276	24.57513
+Teaduspargi tänav T4	39	59.39889	24.65733
+Teaduspargi tänav T42	39	59.39878	24.65581
+Tedre tn T4	38	59.41523	24.73031
+Teemandi tänav T4	254	58.35182	26.68825
+Teguri tänav T43	254	58.35697	26.73440
+Tehase tänav T4	178	59.35594	28.16126
+Tehnika tänav T4	49	59.42111	24.73758
+Tehnika tänav T4	534	59.31235	24.84134
+Telliskivi tänav T4	255	58.40348	24.49555
+Telliskivi tänav T4	51	59.44098	24.73042
+Telliskivi tänav T4	850	58.88562	25.55946
+Tihase tänav T4	38	59.42371	24.71511
+Tihniku tänav T4	37	59.38547	24.63375
+Tiigi tänav T4	702	59.39545	28.12491
+Tiiu tänav T4	49	59.42062	24.74689
+Tiskre tee T4	40	59.43738	24.58695
+Tiskrevälja tänav T4	40	59.43995	24.56968
+Tondi tänav T4	38	59.40547	24.71853
+Toom-Kuninga tänav T4	49	59.42814	24.73582
+Tooma tänav T4	48	59.43734	24.90830
+Toominga tänav T4	534	59.30293	24.84657
+Tooni tee T4	1700	58.34203	25.30322
+Torila-Haapsipea-Madi tee T4	2681	58.64161	27.14331
+Tormi tänav T4	534	59.31309	24.81626
+Tornimäe tänav T4	49	59.43239	24.75854
+Triigi kergtee T4	851	59.12784	26.27055
+Trummi tänav T4	37	59.39069	24.65259
+Tuisu tee T4	3122	59.25329	24.87782
+Tuisu tänav T4	38	59.40106	24.70826
+Tulbi tänav T4	255	58.37691	24.50578
+Tule tänav T4	583	59.31341	24.56588
+Tuljaku tänav T4	850	58.88445	25.52879
+Turba tänav T4	255	58.41198	24.50092
+Turu tänav T41	254	58.35614	26.74073
+Turu tänav T43	254	58.35281	26.74091
+Turu tänav T45	254	58.34857	26.74108
+Tuukri tänav T4	49	59.43974	24.76561
+Tuule tänav T4	380	58.27810	26.52782
+Tuulemaa tänav T4	51	59.44804	24.69297
+Tähe tänav T4	255	58.39217	24.52866
+Tähe tänav T4	37	59.37706	24.67880
+Tähesaju tee T4	48	59.44130	24.84912
+Tähetorni tänav T4	40	59.39209	24.60742
+Tähnase tee T4	54	59.40074	24.82773
+Tõdva-Hageri kergtee T4	305	59.21719	24.66495
+Tõivu tänav T4	48	59.42527	24.82060
+Tõkke tänav T4	583	59.31740	24.53870
+Tööstuse tänav T4	51	59.45061	24.72235
+Tööstuse tänav T4	534	59.31335	24.83826
+Ugala tänav T4	37	59.37230	24.67357
+Ugandi tänav T4	255	58.35144	24.56977
+Ujula tänav T43	254	58.39155	26.71644
+Uku puiestee T4	255	58.35638	24.56679
+Uku põik T4	255	58.35555	24.56831
+Upa-Lilbi kergtee T4	3532	58.28686	22.55345
+Uraveere tee T4	1758	58.28076	24.58198
+Urge tee T4	475	59.17723	24.76948
+Uuri-Kahala tee T4	1534	59.47459	25.55863
+Uuri-Mustametsa tee T4	3607	59.48102	25.57312
+Uus-Sadama tänav T4	49	59.44096	24.77288
+Uus-Tehase tänav T4	117	59.40707	27.24723
+Uusmaa tee T4	54	59.39331	24.80223
+Vaba tänav T41	254	58.36593	26.73935
+Vabaduse puiestee T4	37	59.37964	24.69560
+Vabaduse tänav T4	920	58.99763	22.73863
+Vabaõhukooli tee T4	50	59.45700	24.89173
+Vabaõhumuuseumi tee T4	40	59.43412	24.62944
+Vabe tänav T4	40	59.44657	24.60256
+Vabriku tänav T4	287	58.06628	27.09586
+Vaela kergliiklustee T4	1288	59.32505	24.81956
+Vaela kergliiklustee T40	1288	59.32486	24.81997
+Vaela kergliiklustee T43	1288	59.31933	24.81998
+Vahe tänav T4	255	58.39538	24.47541
+Vahtramäe tee T4	50	59.48859	24.85543
+Vahtriku tee T4	50	59.48732	24.84814
+Vaikla-Kaatermu tee T4	3634	59.11096	27.52814
+Vaikne tänav T4	379	58.21277	26.42372
+Vaksali tänav T41	254	58.37950	26.69827
+Vaksali tänav T43	254	58.38262	26.69291
+Vaksiku tänav T4	50	59.47916	24.88206
+Valdeku tänav T4	37	59.37741	24.70784
+Valga maantee T4	379	58.21199	26.39207
+Valgjärve-Soona-Aiaste-Oru tee T4	4450	58.05439	26.66085
+Valguse tänav T4	37	59.37679	24.69067
+Valkla-Mäepea jalgtee T4	898	59.48694	25.33878
+Valli tee T4	1288	59.33621	24.79975
+Valukoja tänav T4	48	59.41943	24.81691
+Vambola tänav T4	255	58.35249	24.56850
+Vana-Joala tee T4	178	59.35474	28.16178
+Vana-Järveküla tee T4	46	59.38141	24.79865
+Vana-Kalamaja tänav T4	51	59.44766	24.74047
+Vana-Kandi tee T4	2108	58.38430	26.65185
+Vana-Keila maantee T4	583	59.31882	24.54496
+Vana-Koiola - Tammioru tee T4	298	57.96891	27.08789
+Vana-Kuuli tänav T4	48	59.44484	24.82868
+Vana-Mustamäe tänav T4	37	59.38826	24.66071
+Vana-Rannamõisa tee T4	40	59.43151	24.62142
+Vana-Sauga tänav T4	255	58.39339	24.47263
+Vana-Sonda - Puismaa tee T4	2373	59.34894	26.87006
+Vanaaseme tee T4	895	58.42372	26.61931
+Vanamõisa tee T4	2725	58.04842	25.92829
+Vanatee T4	2116	58.40397	26.68002
+Vanemuise tänav T45	254	58.37265	26.71244
+Vanemuise tänav T48	254	58.37257	26.71622
+Vapramäe tänav T4	379	58.23817	26.44347
+Vareti-Sillaotsa tee T4	2414	59.26788	24.85229
+Variku tänav T41	254	58.35040	26.70351
+Vasara tänav T4	23	59.41473	24.55356
+Vasara tänav T4	51	59.45388	24.67866
+Vastlu tee T4	1150	58.11709	25.91407
+Vee tänav T4	255	58.38253	24.49797
+Veerenni tänav T4	49	59.41489	24.75590
+Veeriku tänav T41	254	58.37409	26.68650
+Veerise tänav T4	40	59.44023	24.60626
+Vektori tänav T4	254	58.35249	26.67640
+Vesiroosi tee T4	2108	58.38715	26.67466
+Vesiroosi tänav T4	255	58.38612	24.52259
+Vesiveski tänav T4	50	59.46406	24.87132
+Vesivärava tänav T4	49	59.43234	24.77966
+Veski tee T4	3338	58.09156	25.97843
+Veski tänav T4	380	58.27490	26.51735
+Veski tänav T4	534	59.30961	24.83775
+Veski tänav T4	879	59.35937	27.41379
+Veskijärve tänav T4	854	59.02096	25.70244
+Veskitaguse tee T4	7	59.34158	24.96089
+Vete tänav T4	37	59.38823	24.62885
+Vihasoo-Tammispea tee T4	56	59.55500	25.82923
+Vihu tänav T4	40	59.42875	24.61150
+Viige tänav T4	40	59.44117	24.60434
+Viigimarja tänav T4	583	59.31452	24.56199
+Viimsi tee T4	50	59.49505	24.82984
+Viirpuu tänav T4	2056	59.34693	24.78107
+Viirpuu tänav T4	973	58.35180	26.66602
+Vilepilli tänav T4	161	59.35693	26.39148
+Vilja tänav T4	850	58.88871	25.52956
+Viljandi maantee T4	37	59.37862	24.74403
+Vingi tänav T4	255	58.38499	24.51186
+Vinkli tänav T4	39	59.39891	24.65231
+Virtsu-Tõruvere tee T4	1964	58.62196	27.11006
+Virve tee T4	614	59.58897	25.60468
+Visase tänav T4	48	59.41987	24.85544
+Voore tee T4	895	58.43387	26.65504
+Voorimehe tänav T4	255	58.39729	24.48313
+Vormsi ringtee T4	1502	58.98416	23.31060
+Vuti tänav T4	38	59.41524	24.70516
+Vägeva tee T4	54	59.39220	24.81535
+Väike-Kuke tänav T4	255	58.37977	24.51955
+Väike-Posti tänav T4	255	58.37954	24.51180
+Väike-Sõjamäe tänav T4	48	59.41693	24.82655
+Väljamäe põik T4	869	59.32895	24.83475
+Väljamäe tee T4	1288	59.32523	24.82209
+Väljaotsa tee T4	46	59.38545	24.79823
+Värvi tänav T4	38	59.42279	24.68124
+Väätsa-Reopalu kergliiklustee T4	2324	58.88341	25.51593
+Võidu tänav T4	161	59.34214	26.38032
+Võidujooksu tänav T4	48	59.43637	24.81439
+Võlli-Vabrikuküla tee T4	816	58.42491	24.85158
+Võru tänav T4	785	57.76043	26.09864
+Võsa tee T4	50	59.48127	24.85113
+Õngu tee T4	272	58.38120	26.56767
+Õnne tänav T43	254	58.36822	26.73358
+Õuna tänav T4	255	58.39493	24.51862
+Ülemiste tee T4	48	59.42399	24.79648
+Ülesõidu tänav T4	879	59.35933	27.45701

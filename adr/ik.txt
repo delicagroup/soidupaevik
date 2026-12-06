@@ -1,0 +1,407 @@
+*Ikla küla	4776	57.88195	24.39805
+19331 Rannametsa-Ikla tee	1328	57.99679	24.43162
+19331 Rannametsa-Ikla tee	190	58.04634	24.47421
+19331 Rannametsa-Ikla tee	2267	57.90312	24.37762
+19331 Rannametsa-Ikla tee	2454	57.95516	24.39810
+19331 Rannametsa-Ikla tee	246	57.88023	24.36398
+19331 Rannametsa-Ikla tee	2589	57.96652	24.40776
+19331 Rannametsa-Ikla tee	2991	58.12436	24.50845
+19331 Rannametsa-Ikla tee	666	58.08022	24.49931
+19331 Rannametsa-Ikla tee	776	57.96646	24.40724
+19348 Ikla-Piiri tee	246	57.87843	24.38472
+2760166 Lepiku-Ikko tee L1	2117	58.66651	24.77938
+4 Tallinn-Pärnu-Ikla tee	1086	58.31743	24.60103
+4 Tallinn-Pärnu-Ikla tee	1316	58.90992	24.45620
+4 Tallinn-Pärnu-Ikla tee	1320	58.88986	24.45332
+4 Tallinn-Pärnu-Ikla tee	1433	58.54164	24.54384
+4 Tallinn-Pärnu-Ikla tee	1435	58.44006	24.49905
+4 Tallinn-Pärnu-Ikla tee	1436	58.65823	24.47208
+4 Tallinn-Pärnu-Ikla tee	1442	58.61721	24.51213
+4 Tallinn-Pärnu-Ikla tee	1476	58.59666	24.51220
+4 Tallinn-Pärnu-Ikla tee	1749	58.08368	24.50966
+4 Tallinn-Pärnu-Ikla tee	1756	58.69311	24.43294
+4 Tallinn-Pärnu-Ikla tee	1758	58.28385	24.57650
+4 Tallinn-Pärnu-Ikla tee	1764	58.81367	24.41369
+4 Tallinn-Pärnu-Ikla tee	1779	58.87802	24.44799
+4 Tallinn-Pärnu-Ikla tee	1850	58.47857	24.52820
+4 Tallinn-Pärnu-Ikla tee	1898	58.45564	24.51118
+4 Tallinn-Pärnu-Ikla tee	204	58.25055	24.52280
+4 Tallinn-Pärnu-Ikla tee	2079	58.91924	24.42766
+4 Tallinn-Pärnu-Ikla tee	211	57.99564	24.47458
+4 Tallinn-Pärnu-Ikla tee	2304	58.92641	24.46092
+4 Tallinn-Pärnu-Ikla tee	2309	58.85940	24.43513
+4 Tallinn-Pärnu-Ikla tee	2454	57.93766	24.42978
+4 Tallinn-Pärnu-Ikla tee	246	57.87450	24.38135
+4 Tallinn-Pärnu-Ikla tee	255	58.34606	24.58531
+4 Tallinn-Pärnu-Ikla tee	2567	58.82919	24.41663
+4 Tallinn-Pärnu-Ikla tee	2701	58.53905	24.54518
+4 Tallinn-Pärnu-Ikla tee	2706	58.18444	24.49226
+4 Tallinn-Pärnu-Ikla tee	2762	58.86946	24.44108
+4 Tallinn-Pärnu-Ikla tee	2763	58.93936	24.46469
+4 Tallinn-Pärnu-Ikla tee	2767	58.83073	24.41755
+4 Tallinn-Pärnu-Ikla tee	2817	58.03671	24.50682
+4 Tallinn-Pärnu-Ikla tee	2885	58.50076	24.53095
+4 Tallinn-Pärnu-Ikla tee	2991	58.14309	24.50617
+4 Tallinn-Pärnu-Ikla tee	3123	59.12407	24.48705
+4 Tallinn-Pärnu-Ikla tee	3327	58.29166	24.59434
+4 Tallinn-Pärnu-Ikla tee	3360	58.57964	24.51204
+4 Tallinn-Pärnu-Ikla tee	3899	59.07950	24.45580
+4 Tallinn-Pärnu-Ikla tee	3977	58.58909	24.51271
+4 Tallinn-Pärnu-Ikla tee	4091	58.87160	24.44243
+4 Tallinn-Pärnu-Ikla tee	4100	58.56782	24.51357
+4 Tallinn-Pärnu-Ikla tee	4205	58.61933	24.50984
+4 Tallinn-Pärnu-Ikla tee	563	58.21792	24.48775
+4 Tallinn-Pärnu-Ikla tee	574	59.33691	24.61013
+4 Tallinn-Pärnu-Ikla tee	575	58.95032	24.46746
+4 Tallinn-Pärnu-Ikla tee	638	58.78383	24.41345
+4 Tallinn-Pärnu-Ikla tee	666	58.08145	24.50998
+4 Tallinn-Pärnu-Ikla tee	837	58.41511	24.49665
+4 Tallinn-Pärnu-Ikla tee	972	59.01168	24.45573
+4 Tallinn-Pärnu-Ikla tee L1	1086	58.32454	24.59789
+4 Tallinn-Pärnu-Ikla tee L1	563	58.20635	24.48520
+4 Tallinn-Pärnu-Ikla tee L1	574	59.34462	24.62108
+4 Tallinn-Pärnu-Ikla tee L1	575	58.99137	24.46689
+4 Tallinn-Pärnu-Ikla tee L1	601	59.33368	24.60474
+4 Tallinn-Pärnu-Ikla tee L1	844	58.43129	24.49997
+4 Tallinn-Pärnu-Ikla tee L10	574	59.34198	24.61729
+4 Tallinn-Pärnu-Ikla tee L10	601	59.33144	24.60086
+4 Tallinn-Pärnu-Ikla tee L11	574	59.34031	24.61499
+4 Tallinn-Pärnu-Ikla tee L11	598	59.28431	24.53367
+4 Tallinn-Pärnu-Ikla tee L12	1341	59.24465	24.49407
+4 Tallinn-Pärnu-Ikla tee L12	2455	59.30914	24.57041
+4 Tallinn-Pärnu-Ikla tee L13	1341	59.24355	24.49425
+4 Tallinn-Pärnu-Ikla tee L14	1341	59.24193	24.49394
+4 Tallinn-Pärnu-Ikla tee L15	1341	59.24090	24.49348
+4 Tallinn-Pärnu-Ikla tee L16	1341	59.24058	24.49355
+4 Tallinn-Pärnu-Ikla tee L17	1341	59.23886	24.49148
+4 Tallinn-Pärnu-Ikla tee L18	1341	59.24212	24.49059
+4 Tallinn-Pärnu-Ikla tee L19	1341	59.24506	24.49324
+4 Tallinn-Pärnu-Ikla tee L2	563	58.20820	24.48503
+4 Tallinn-Pärnu-Ikla tee L2	574	59.34434	24.62097
+4 Tallinn-Pärnu-Ikla tee L2	601	59.34841	24.62595
+4 Tallinn-Pärnu-Ikla tee L2	844	58.43107	24.50007
+4 Tallinn-Pärnu-Ikla tee L20	2436	59.24158	24.48735
+4 Tallinn-Pärnu-Ikla tee L21	2104	59.21307	24.49592
+4 Tallinn-Pärnu-Ikla tee L22	601	59.35027	24.62683
+4 Tallinn-Pärnu-Ikla tee L23	601	59.35111	24.62896
+4 Tallinn-Pärnu-Ikla tee L24	601	59.35035	24.62800
+4 Tallinn-Pärnu-Ikla tee L25	601	59.35133	24.62880
+4 Tallinn-Pärnu-Ikla tee L26	1341	59.23412	24.49249
+4 Tallinn-Pärnu-Ikla tee L27	2104	59.22807	24.49364
+4 Tallinn-Pärnu-Ikla tee L28	2104	59.22747	24.49377
+4 Tallinn-Pärnu-Ikla tee L29	2104	59.22791	24.49294
+4 Tallinn-Pärnu-Ikla tee L3	574	59.34420	24.62099
+4 Tallinn-Pärnu-Ikla tee L3	601	59.34615	24.62315
+4 Tallinn-Pärnu-Ikla tee L3	844	58.43097	24.50017
+4 Tallinn-Pärnu-Ikla tee L30	2104	59.22693	24.49320
+4 Tallinn-Pärnu-Ikla tee L31	2104	59.22595	24.49417
+4 Tallinn-Pärnu-Ikla tee L32	2104	59.22422	24.49435
+4 Tallinn-Pärnu-Ikla tee L33	2104	59.22609	24.49334
+4 Tallinn-Pärnu-Ikla tee L34	2104	59.21633	24.49487
+4 Tallinn-Pärnu-Ikla tee L35	2104	59.21604	24.49481
+4 Tallinn-Pärnu-Ikla tee L36	2104	59.21556	24.49595
+4 Tallinn-Pärnu-Ikla tee L37	1759	59.20281	24.49738
+4 Tallinn-Pärnu-Ikla tee L38	2104	59.20162	24.49809
+4 Tallinn-Pärnu-Ikla tee L39	739	59.19318	24.49888
+4 Tallinn-Pärnu-Ikla tee L4	574	59.34357	24.61940
+4 Tallinn-Pärnu-Ikla tee L4	601	59.34285	24.61709
+4 Tallinn-Pärnu-Ikla tee L4	844	58.42635	24.49566
+4 Tallinn-Pärnu-Ikla tee L40	2104	59.19221	24.49969
+4 Tallinn-Pärnu-Ikla tee L41	739	59.19208	24.49907
+4 Tallinn-Pärnu-Ikla tee L42	739	59.19087	24.49929
+4 Tallinn-Pärnu-Ikla tee L43	739	59.18884	24.49964
+4 Tallinn-Pärnu-Ikla tee L44	2104	59.18668	24.50063
+4 Tallinn-Pärnu-Ikla tee L45	2253	59.18483	24.50091
+4 Tallinn-Pärnu-Ikla tee L46	2253	59.18345	24.50117
+4 Tallinn-Pärnu-Ikla tee L47	2253	59.18121	24.50155
+4 Tallinn-Pärnu-Ikla tee L48	2253	59.18147	24.50093
+4 Tallinn-Pärnu-Ikla tee L49	2253	59.17547	24.50265
+4 Tallinn-Pärnu-Ikla tee L5	574	59.34353	24.61944
+4 Tallinn-Pärnu-Ikla tee L5	601	59.34248	24.61571
+4 Tallinn-Pärnu-Ikla tee L5	844	58.43092	24.49992
+4 Tallinn-Pärnu-Ikla tee L50	2253	59.17433	24.50211
+4 Tallinn-Pärnu-Ikla tee L51	2253	59.16988	24.50344
+4 Tallinn-Pärnu-Ikla tee L52	2253	59.16891	24.50365
+4 Tallinn-Pärnu-Ikla tee L53	1778	59.16488	24.50349
+4 Tallinn-Pärnu-Ikla tee L54	1778	59.16293	24.50380
+4 Tallinn-Pärnu-Ikla tee L55	2104	59.22831	24.49278
+4 Tallinn-Pärnu-Ikla tee L58	1778	59.15892	24.50523
+4 Tallinn-Pärnu-Ikla tee L59	1778	59.15705	24.50555
+4 Tallinn-Pärnu-Ikla tee L6	574	59.34344	24.61952
+4 Tallinn-Pärnu-Ikla tee L6	601	59.33975	24.61242
+4 Tallinn-Pärnu-Ikla tee L6	844	58.43156	24.50014
+4 Tallinn-Pärnu-Ikla tee L60	1778	59.15463	24.50683
+4 Tallinn-Pärnu-Ikla tee L61	1778	59.15358	24.50628
+4 Tallinn-Pärnu-Ikla tee L62	1778	59.15649	24.50380
+4 Tallinn-Pärnu-Ikla tee L63	1778	59.15361	24.50451
+4 Tallinn-Pärnu-Ikla tee L64	1778	59.15432	24.50335
+4 Tallinn-Pärnu-Ikla tee L66	1778	59.15288	24.50429
+4 Tallinn-Pärnu-Ikla tee L67	1778	59.15161	24.50428
+4 Tallinn-Pärnu-Ikla tee L67	856	59.11671	24.47604
+4 Tallinn-Pärnu-Ikla tee L68	1778	59.15027	24.50323
+4 Tallinn-Pärnu-Ikla tee L68	2104	59.22682	24.49390
+4 Tallinn-Pärnu-Ikla tee L69	1778	59.14879	24.50119
+4 Tallinn-Pärnu-Ikla tee L7	574	59.34286	24.61839
+4 Tallinn-Pärnu-Ikla tee L7	601	59.33614	24.60756
+4 Tallinn-Pärnu-Ikla tee L70	1778	59.14802	24.50085
+4 Tallinn-Pärnu-Ikla tee L71	1778	59.14729	24.49969
+4 Tallinn-Pärnu-Ikla tee L72	1778	59.14546	24.49708
+4 Tallinn-Pärnu-Ikla tee L74	3123	59.14228	24.49243
+4 Tallinn-Pärnu-Ikla tee L76	3123	59.13674	24.48452
+4 Tallinn-Pärnu-Ikla tee L77	3123	59.13118	24.47980
+4 Tallinn-Pärnu-Ikla tee L78	3123	59.12968	24.47971
+4 Tallinn-Pärnu-Ikla tee L79	2564	59.12825	24.47757
+4 Tallinn-Pärnu-Ikla tee L8	574	59.34281	24.61845
+4 Tallinn-Pärnu-Ikla tee L8	601	59.33484	24.60573
+4 Tallinn-Pärnu-Ikla tee L81	3123	59.12805	24.48150
+4 Tallinn-Pärnu-Ikla tee L82	2564	59.12677	24.47938
+4 Tallinn-Pärnu-Ikla tee L83	2564	59.11893	24.47667
+4 Tallinn-Pärnu-Ikla tee L85	856	59.11573	24.47598
+4 Tallinn-Pärnu-Ikla tee L86	856	59.11454	24.47517
+4 Tallinn-Pärnu-Ikla tee L88	1778	59.15915	24.50391
+4 Tallinn-Pärnu-Ikla tee L89	1778	59.16141	24.50392
+4 Tallinn-Pärnu-Ikla tee L9	574	59.34203	24.61720
+4 Tallinn-Pärnu-Ikla tee L9	601	59.33297	24.60307
+4 Tallinn-Pärnu-Ikla tee L90	598	59.28544	24.53441
+4 Tallinn-Pärnu-Ikla tee L91	856	59.10779	24.47267
+4 Tallinn-Pärnu-Ikla tee L92	856	59.10821	24.47380
+4 Tallinn-Pärnu-Ikla tee T1	1442	58.61526	24.51245
+4 Tallinn-Pärnu-Ikla tee lõik 14	1764	58.80655	24.41303
+4 Tallinn-Pärnu-Ikla tee lõik 15	1764	58.80655	24.41233
+4 Tallinn-Pärnu-Ikla tee lõik 16	1764	58.80636	24.41310
+4 Tallinn-Pärnu-Ikla tee lõik 17	1764	58.80630	24.41222
+4 Tallinn-Pärnu-Ikla tee lõik 18	1764	58.80312	24.41298
+4 Tallinn-Pärnu-Ikla tee lõik 19	1764	58.80307	24.41249
+4 Tallinn-Pärnu-Ikla tee lõik 20	1764	58.79987	24.41257
+4 Tallinn-Pärnu-Ikla tee lõik 23	1764	58.79626	24.41265
+4 Tallinn-Pärnu-Ikla tee lõik 3	1764	58.81428	24.41221
+4 Tallinn-Pärnu-Ikla tee lõik 4	1764	58.81272	24.41338
+4 Tallinn-Pärnu-Ikla tee lõik 8	1764	58.81174	24.41290
+4 Tallinn-Pärnu-Ikla tee lõik 9	1764	58.81033	24.41290
+4 Tallinna-Pärnu-Ikla tee	1442	58.61856	24.51007
+4 Tallinna-Pärnu-Ikla tee	1476	58.59423	24.51179
+4 Tallinna-Pärnu-Ikla tee	1764	58.79451	24.41148
+4 Tallinna-Pärnu-Ikla tee	204	58.24691	24.51759
+4 Tallinna-Pärnu-Ikla tee	2304	58.92610	24.45032
+4 Tallinna-Pärnu-Ikla tee	2593	58.74273	24.42303
+4 Tallinna-Pärnu-Ikla tee	3186	58.73853	24.42390
+4 Tallinna-Pärnu-Ikla tee	3360	58.58101	24.51181
+4 Tallinna-Pärnu-Ikla tee	3977	58.59362	24.51565
+4 Tallinna-Pärnu-Ikla tee	4100	58.55067	24.53333
+4 Tallinna-Pärnu-Ikla tee	4205	58.63156	24.50042
+4 Tallinna-Pärnu-Ikla tee	575	58.97905	24.46599
+4 Tallinna-Pärnu-Ikla tee	638	58.78277	24.41380
+4 Tallinna-Pärnu-Ikla tee L13	2455	59.30885	24.56992
+4 Tallinna-Pärnu-Ikla tee L14	2455	59.30708	24.56723
+4 Tallinna-Pärnu-Ikla tee L15	2455	59.30560	24.56507
+4 Tallinna-Pärnu-Ikla tee L16	1338	59.30385	24.56351
+Ikaruse	305	59.21655	24.66067
+Ikaruse põik	305	59.21783	24.65825
+Ikaruse põik 1	305	59.21762	24.65977
+Ikaruse põik 10	305	59.21809	24.65824
+Ikaruse põik 11	305	59.21756	24.65788
+Ikaruse põik 12	305	59.21805	24.65786
+Ikaruse põik 14	305	59.21824	24.65746
+Ikaruse põik 16	305	59.21804	24.65713
+Ikaruse põik 18	305	59.21791	24.65667
+Ikaruse põik 2	305	59.21809	24.65976
+Ikaruse põik 20	305	59.21824	24.65649
+Ikaruse põik 3	305	59.21757	24.65938
+Ikaruse põik 4	305	59.21828	24.65923
+Ikaruse põik 5	305	59.21757	24.65901
+Ikaruse põik 6	305	59.21805	24.65904
+Ikaruse põik 7	305	59.21757	24.65862
+Ikaruse põik 8	305	59.21798	24.65860
+Ikaruse põik 9	305	59.21754	24.65828
+Ikaruse tee 1	305	59.21669	24.66362
+Ikaruse tee 10	305	59.21715	24.65826
+Ikaruse tee 11	305	59.21677	24.65780
+Ikaruse tee 12	305	59.21711	24.65786
+Ikaruse tee 13	305	59.21663	24.65563
+Ikaruse tee 14	305	59.21726	24.65719
+Ikaruse tee 15	305	59.21698	24.65561
+Ikaruse tee 16	305	59.21736	24.65674
+Ikaruse tee 17	305	59.21724	24.65534
+Ikaruse tee 18	305	59.21737	24.65636
+Ikaruse tee 19	305	59.21740	24.65559
+Ikaruse tee 2	305	59.21711	24.65977
+Ikaruse tee 20	305	59.21850	24.65633
+Ikaruse tee 21	305	59.21761	24.65558
+Ikaruse tee 21/1	305	59.21767	24.65579
+Ikaruse tee 22	305	59.21864	24.65668
+Ikaruse tee 23	305	59.21783	24.65569
+Ikaruse tee 24	305	59.21861	24.65701
+Ikaruse tee 25	305	59.21804	24.65572
+Ikaruse tee 26	305	59.21835	24.65750
+Ikaruse tee 27	305	59.21827	24.65546
+Ikaruse tee 28	305	59.21860	24.65777
+Ikaruse tee 29	305	59.21846	24.65520
+Ikaruse tee 3	305	59.21672	24.66299
+Ikaruse tee 30	305	59.21850	24.65822
+Ikaruse tee 31	305	59.21861	24.65574
+Ikaruse tee 32	305	59.21851	24.65860
+Ikaruse tee 33	305	59.21898	24.65548
+Ikaruse tee 34	305	59.21835	24.65905
+Ikaruse tee 35	305	59.21899	24.65589
+Ikaruse tee 36	305	59.21851	24.65937
+Ikaruse tee 37	305	59.21902	24.65632
+Ikaruse tee 38	305	59.21851	24.65975
+Ikaruse tee 39	305	59.21913	24.65685
+Ikaruse tee 4	305	59.21711	24.65946
+Ikaruse tee 40	305	59.21851	24.66014
+Ikaruse tee 41	305	59.21895	24.65716
+Ikaruse tee 42	305	59.21809	24.66015
+Ikaruse tee 43	305	59.21902	24.65750
+Ikaruse tee 44	305	59.21758	24.66016
+Ikaruse tee 45	305	59.21920	24.65799
+Ikaruse tee 46	305	59.21704	24.66018
+Ikaruse tee 47	305	59.21900	24.65823
+Ikaruse tee 49	305	59.21894	24.65862
+Ikaruse tee 5	305	59.21677	24.66256
+Ikaruse tee 51	305	59.21904	24.65902
+Ikaruse tee 53	305	59.21916	24.65957
+Ikaruse tee 55	305	59.21899	24.65984
+Ikaruse tee 57	305	59.21922	24.66065
+Ikaruse tee 59	305	59.21880	24.66088
+Ikaruse tee 6	305	59.21716	24.65902
+Ikaruse tee 61	305	59.21859	24.66124
+Ikaruse tee 63	305	59.21837	24.66090
+Ikaruse tee 65	305	59.21815	24.66090
+Ikaruse tee 67	305	59.21793	24.66091
+Ikaruse tee 69	305	59.21776	24.66121
+Ikaruse tee 7	305	59.21670	24.65907
+Ikaruse tee 71	305	59.21752	24.66124
+Ikaruse tee 73	305	59.21728	24.66092
+Ikaruse tee 75	305	59.21707	24.66079
+Ikaruse tee 8	305	59.21716	24.65864
+Ikaruse tee 9	305	59.21669	24.65845
+Ikaruse tee L1	305	59.21691	24.66199
+Ikaruse tee L2	305	59.21690	24.65807
+Ikaspalu	44	59.23588	25.02801
+Ike	1086	58.31865	24.59932
+Ike	2278	58.55661	26.62148
+Ikimäe	653	58.27434	22.57007
+Ikka	1875	58.77061	22.60822
+Ikla	1756	58.71749	24.42578
+Ikla	2454	57.94095	24.39699
+Ikla bussijaam	246	57.87730	24.36255
+Ikla motell	246	57.87822	24.38351
+Ikla motell/1	246	57.87817	24.38327
+Ikla piiripunkt	246	57.87591	24.38302
+Ikla pumbajaam	246	57.87883	24.36201
+Ikmeti	488	58.02366	27.47634
+Iko	2117	58.65657	24.78696
+Ikodori	3708	58.46453	26.65585
+Ikomixi	2924	58.08303	26.64572
+Iksi	1816	58.71237	25.75032
+Pärnu-Ikla raudtee	1086	58.35598	24.57742
+Pärnu-Ikla raudtee 10	1477	58.32774	24.61579
+Pärnu-Ikla raudtee 100	1477	58.32404	24.62693
+Pärnu-Ikla raudtee 100	2589	57.96822	24.47757
+Pärnu-Ikla raudtee 101	246	57.87618	24.44669
+Pärnu-Ikla raudtee 102	246	57.87907	24.44796
+Pärnu-Ikla raudtee 103	246	57.88146	24.44857
+Pärnu-Ikla raudtee 104	246	57.88452	24.44938
+Pärnu-Ikla raudtee 105	246	57.88597	24.44934
+Pärnu-Ikla raudtee 106	246	57.88911	24.44906
+Pärnu-Ikla raudtee 107	246	57.89204	24.44840
+Pärnu-Ikla raudtee 108	246	57.89397	24.44792
+Pärnu-Ikla raudtee 110	1477	58.32297	24.62837
+Pärnu-Ikla raudtee 120	2267	57.90984	24.44320
+Pärnu-Ikla raudtee 123	2589	57.97466	24.48237
+Pärnu-Ikla raudtee 130	2267	57.90848	24.44388
+Pärnu-Ikla raudtee 130	3394	58.29320	24.65330
+Pärnu-Ikla raudtee 140	3394	58.29266	24.65435
+Pärnu-Ikla raudtee 150	718	58.29089	24.65394
+Pärnu-Ikla raudtee 15001	2267	57.90663	24.44386
+Pärnu-Ikla raudtee 15002	2267	57.90304	24.44514
+Pärnu-Ikla raudtee 15003	2267	57.90072	24.44606
+Pärnu-Ikla raudtee 160	2267	57.90552	24.44466
+Pärnu-Ikla raudtee 170	2267	57.90174	24.44558
+Pärnu-Ikla raudtee 170	718	58.26789	24.65057
+Pärnu-Ikla raudtee 171	968	58.26603	24.65115
+Pärnu-Ikla raudtee 180	2267	57.89817	24.44688
+Pärnu-Ikla raudtee 180	968	58.26618	24.65045
+Pärnu-Ikla raudtee 190	246	57.89534	24.44693
+Pärnu-Ikla raudtee 20	1477	58.32696	24.61692
+Pärnu-Ikla raudtee 20	2589	57.97481	24.48202
+Pärnu-Ikla raudtee 200	246	57.89552	24.44911
+Pärnu-Ikla raudtee 200	968	58.26532	24.65014
+Pärnu-Ikla raudtee 210	246	57.89469	24.44916
+Pärnu-Ikla raudtee 21001	968	58.26480	24.65059
+Pärnu-Ikla raudtee 21002	968	58.26161	24.65155
+Pärnu-Ikla raudtee 2110	1086	58.35773	24.57751
+Pärnu-Ikla raudtee 220	246	57.89337	24.44746
+Pärnu-Ikla raudtee 220	968	58.26487	24.65125
+Pärnu-Ikla raudtee 230	246	57.89134	24.44911
+Pärnu-Ikla raudtee 23001	968	58.26432	24.64985
+Pärnu-Ikla raudtee 23002	968	58.26178	24.65009
+Pärnu-Ikla raudtee 240	246	57.88937	24.44845
+Pärnu-Ikla raudtee 240	968	58.26335	24.65069
+Pärnu-Ikla raudtee 250	246	57.88947	24.44952
+Pärnu-Ikla raudtee 250	968	58.26241	24.65128
+Pärnu-Ikla raudtee 260	246	57.88611	24.44869
+Pärnu-Ikla raudtee 260	968	58.26192	24.65155
+Pärnu-Ikla raudtee 270	246	57.88624	24.44983
+Pärnu-Ikla raudtee 270	968	58.25908	24.65203
+Pärnu-Ikla raudtee 280	246	57.88296	24.44955
+Pärnu-Ikla raudtee 290	246	57.88192	24.44820
+Pärnu-Ikla raudtee 290	2906	58.23379	24.67150
+Pärnu-Ikla raudtee 30	2589	57.97478	24.48309
+Pärnu-Ikla raudtee 300	246	57.87869	24.44723
+Pärnu-Ikla raudtee 300	2906	58.23313	24.67189
+Pärnu-Ikla raudtee 310	246	57.87836	24.44811
+Pärnu-Ikla raudtee 320	246	57.87622	24.44605
+Pärnu-Ikla raudtee 320	2906	58.23123	24.67306
+Pärnu-Ikla raudtee 330	2906	58.23058	24.67301
+Pärnu-Ikla raudtee 340	2906	58.22705	24.67296
+Pärnu-Ikla raudtee 350	2906	58.22552	24.67238
+Pärnu-Ikla raudtee 360	2906	58.22521	24.67329
+Pärnu-Ikla raudtee 370	2906	58.22425	24.67350
+Pärnu-Ikla raudtee 380	2906	58.22198	24.67328
+Pärnu-Ikla raudtee 390	2906	58.22328	24.67375
+Pärnu-Ikla raudtee 40	1477	58.32593	24.62241
+Pärnu-Ikla raudtee 40	2589	57.97404	24.48202
+Pärnu-Ikla raudtee 400	2906	58.22235	24.67402
+Pärnu-Ikla raudtee 410	2906	58.22099	24.67446
+Pärnu-Ikla raudtee 420	2906	58.22015	24.67488
+Pärnu-Ikla raudtee 440	2906	58.21984	24.67497
+Pärnu-Ikla raudtee 450	2906	58.21787	24.67574
+Pärnu-Ikla raudtee 460	2906	58.21520	24.67798
+Pärnu-Ikla raudtee 470	2906	58.20578	24.69054
+Pärnu-Ikla raudtee 480	2906	58.20098	24.70203
+Pärnu-Ikla raudtee 50	1477	58.32533	24.62273
+Pärnu-Ikla raudtee 50	2589	57.97288	24.48095
+Pärnu-Ikla raudtee 510	3645	58.19068	24.71416
+Pärnu-Ikla raudtee 520	3645	58.18955	24.71479
+Pärnu-Ikla raudtee 530	3645	58.18375	24.71987
+Pärnu-Ikla raudtee 540	3645	58.18146	24.72133
+Pärnu-Ikla raudtee 55001	3645	58.18017	24.72215
+Pärnu-Ikla raudtee 55002	3645	58.18144	24.72530
+Pärnu-Ikla raudtee 570	3645	58.18073	24.72713
+Pärnu-Ikla raudtee 580	1622	58.16983	24.72608
+Pärnu-Ikla raudtee 590	1622	58.16813	24.72643
+Pärnu-Ikla raudtee 60	2589	57.97184	24.47953
+Pärnu-Ikla raudtee 600	1622	58.15902	24.72582
+Pärnu-Ikla raudtee 610	1622	58.15860	24.72505
+Pärnu-Ikla raudtee 620	1622	58.15629	24.72500
+Pärnu-Ikla raudtee 630	1622	58.15439	24.72437
+Pärnu-Ikla raudtee 640	1622	58.15244	24.72344
+Pärnu-Ikla raudtee 680	2413	58.11811	24.68518
+Pärnu-Ikla raudtee 690	2413	58.11667	24.68314
+Pärnu-Ikla raudtee 70	1477	58.32484	24.62382
+Pärnu-Ikla raudtee 70	2589	57.97123	24.48041
+Pärnu-Ikla raudtee 700	2413	58.11580	24.68252
+Pärnu-Ikla raudtee 710	2413	58.11610	24.68025
+Pärnu-Ikla raudtee 730	2413	58.11358	24.68076
+Pärnu-Ikla raudtee 740	2413	58.10966	24.67421
+Pärnu-Ikla raudtee 780	2190	58.08525	24.64377
+Pärnu-Ikla raudtee 79001	2190	58.08114	24.63965
+Pärnu-Ikla raudtee 79002	2190	58.08493	24.64311
+Pärnu-Ikla raudtee 80	1477	58.32474	24.62442
+Pärnu-Ikla raudtee 80	2589	57.97091	24.47929
+Pärnu-Ikla raudtee 810	2190	58.08304	24.64079
+Pärnu-Ikla raudtee 90	1477	58.32516	24.62527
+Tallinn-Pärnu-Ikla kergliiklustee lõik 6	3123	59.13267	24.49856
+Tallinn-Pärnu-Ikla tee	1850	58.50163	24.54009
+Vana-Ikla	246	57.87491	24.36175

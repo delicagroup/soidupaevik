@@ -1,0 +1,5 @@
+Merikajakarahu	1606	58.68594	23.40244
+Põhja-Merikajakarahu	1606	58.68630	23.40291
+Põhja-Röövtiirurahu	1606	58.68401	23.40073
+Röövtiirurahu	1606	58.68299	23.40123
+Papilaid	1606	58.68457	23.40565

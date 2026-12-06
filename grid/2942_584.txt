@@ -1,0 +1,21 @@
+Härjamaa keskrahuke	1056	58.84421	23.36215
+Sõmeri läänerahuke	1056	58.84084	23.37739
+Põhja-Liia	1056	58.84110	23.39352
+Lõuna-Pudurahu	1056	58.84264	23.39585
+Lõuna-Pudurahu põhjaots	1056	58.84301	23.39623
+Põhja-Pudurahu	1056	58.84452	23.39613
+Põhja-Pudurahu idaots	1056	58.84437	23.39732
+Härjamaa põhjarahuke	1056	58.84585	23.36205
+Sõmeri põhjarahuke	1056	58.84231	23.37666
+Väike-Härjamaa põhjaots	1056	58.84736	23.36139
+Sõmeri idarahuke	1056	58.84109	23.38105
+Väike-Härjamaa	1056	58.84675	23.36150
+Härjamaa edelarahuke	1056	58.84298	23.36074
+Sõmeri edelarahuke	1056	58.84268	23.37662
+Sõmeri alaots	1056	58.84384	23.38388
+Sõmeri kagurahuke	1056	58.84305	23.37798
+Sõmeri kirderahuke	1056	58.84298	23.37871
+Sõmeri looderahuke	1056	58.84164	23.37493
+Sõmeri lõunaots	1056	58.84117	23.38474
+Sõmeri ülaots	1056	58.84558	23.38182
+Härjamaa kagurahuke	1056	58.84334	23.36341

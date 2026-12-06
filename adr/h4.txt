@@ -1,0 +1,6 @@
+Joodi haljasala H4	850	58.88262	25.53105
+Kaevu haljasala H4	850	58.89268	25.57066
+Kooli haljasala H4	2032	59.23276	24.20404
+Mündi haljasala H4	3226	58.88216	25.57990
+Sõpruse park H4	3	59.50347	24.82767
+Tollimetsa haljasala H4	609	58.81610	25.41980

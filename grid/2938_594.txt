@@ -1,0 +1,5 @@
+Kullamaa metskond 125	3152	58.77870	23.76013
+Kullamaa metskond 126	2539	58.77527	23.77234
+Tõkkemätta	2778	58.76752	23.76498
+Matsalu rahvuspark 363	2778	58.76008	23.79358
+Matsalu rahvuspark 364	2778	58.76942	23.79614

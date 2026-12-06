@@ -1,0 +1,6 @@
+Vormsi maastikukaitseala 27	1167	58.95154	23.28020
+Vormsi maastikukaitseala 29	1167	58.95762	23.29448
+Vormsi maastikukaitseala 33	1167	58.94619	23.28347
+Vormsi maastikukaitseala 39	1167	58.95067	23.31335
+Vormsi maastikukaitseala 40	1167	58.95935	23.29594
+Vormsi metskond 33	1167	58.94214	23.28203

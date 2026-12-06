@@ -1,0 +1,12 @@
+Kolga metskond 48	61	59.42221	25.42370
+Kolga metskond 52	61	59.43415	25.40057
+Kolga metskond 53	472	59.43775	25.41848
+Kolga metskond 55	61	59.43552	25.42223
+Metsaääre	472	59.43952	25.42072
+Kuusalu-Rehatse tee T2	61	59.43759	25.42616
+Kuusalu liivakarjäär 3	61	59.42795	25.42354
+Kuusalu liivakarjäär 4	61	59.43292	25.42287
+Karu	472	59.43688	25.42079
+Karusaba	472	59.43749	25.42080
+Kuusalu-Külmaallika tee T1	61	59.43273	25.41290
+Teedelõpe	472	59.43743	25.42230

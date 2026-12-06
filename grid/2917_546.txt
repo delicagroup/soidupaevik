@@ -1,0 +1,8 @@
+Kihelkonna metskond 229	2876	58.35018	21.86852
+Kihelkonna metskond 230	2876	58.35180	21.87203
+Kihelkonna metskond 231	2876	58.35674	21.87485
+Kihelkonna metskond 818	2876	58.34792	21.86861
+Paadelaiu	2876	58.34683	21.87709
+Punasekivirahu	2876	58.35019	21.85538
+Ussirahu	2876	58.34615	21.86498
+Suur Kolmekivirahu	2876	58.35725	21.85400

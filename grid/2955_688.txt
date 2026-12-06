@@ -1,0 +1,21 @@
+Uus-Sahkani	4647	59.10364	27.53021
+Agusalu looduskaitseala 23	4647	59.10821	27.54704
+Agusalu looduskaitseala 24	4647	59.10729	27.55077
+Agusalu looduskaitseala 25	4647	59.10456	27.55104
+Agusalu looduskaitseala 27	4647	59.10676	27.54132
+Tamme	4647	59.11554	27.55911
+Alajõe metskond 45	3634	59.11051	27.52433
+Alajõe metskond 49	3634	59.10829	27.52847
+Permisküla metskond 11	3634	59.11956	27.52053
+Permisküla metskond 13	4647	59.11518	27.54545
+Permisküla metskond 14	4647	59.10708	27.54611
+Permisküla metskond 15	4647	59.10107	27.54608
+Permisküla metskond 153	4647	59.10247	27.52942
+Permisküla metskond 154	4647	59.10455	27.53023
+Permisküla metskond 155	4647	59.11806	27.53889
+Kassisaare-Kamarna tee L2	4647	59.11841	27.55518
+Vaikla-Kaatermu tee T4	3634	59.11096	27.52814
+Otsa-Sahkani	4647	59.10111	27.52871
+Tikaskõrve	4647	59.11896	27.55566
+Viinamäe	3634	59.11824	27.52994
+Kamarna	4647	59.11585	27.55314

@@ -1,0 +1,6 @@
+Mäetaguse metskond 29	322	59.28550	27.30036
+Mäetaguse metskond 30	322	59.28193	27.31787
+Viru kaevandus 10	322	59.29811	27.30084
+Viru kaevandus 11	4582	59.29392	27.29156
+Viru kaevandus 8	322	59.28934	27.31278
+Viru kaevandus 9	322	59.28826	27.31066

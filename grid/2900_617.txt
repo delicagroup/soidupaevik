@@ -1,0 +1,5 @@
+Uue-Järve	1098	58.00198	24.71326
+Laiksaare metskond 77	1098	58.00278	24.71879
+Nigula looduskaitseala	2350	58.01048	24.68146
+Nigula looduskaitseala 6	2499	58.01184	24.71439
+Järvevälja	1098	58.01121	24.71743

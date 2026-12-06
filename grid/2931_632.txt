@@ -1,0 +1,4 @@
+Kabala metskond 17	71	58.62446	25.31026
+Kasemetsa	71	58.62585	25.31942
+Vanapagana	71	58.62008	25.31527
+Vanapagana/2	71	58.63437	25.28540

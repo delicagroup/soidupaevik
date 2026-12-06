@@ -1,0 +1,4 @@
+Aegviidu metskond 81	684	59.31178	25.71853
+Aegviidu metskond 89	684	59.30170	25.71488
+Koitjärve metskond 23	684	59.30360	25.68856
+Põhja-Kõrvemaa looduskaitseala 14	684	59.31261	25.70781

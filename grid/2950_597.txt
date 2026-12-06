@@ -1,0 +1,5 @@
+Piirsalu metskond 5	1953	59.00582	23.90309
+Piirsalu metskond 68	1953	59.01246	23.88440
+Lakenõmme liivakarjäär	1953	59.01858	23.89342
+Lakenõmme liivakarjäär 2	1953	59.01846	23.90048
+Vanakubja	1953	59.00295	23.89206

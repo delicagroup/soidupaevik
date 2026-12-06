@@ -1,0 +1,6 @@
+Koorküla metskond 15	1149	57.89497	25.79476
+Koorküla metskond 21	1362	57.89942	25.79135
+Koorküla metskond 52	1149	57.89988	25.79813
+Koorküla metskond 65	1149	57.89848	25.78849
+Piirimetsa	1149	57.88981	25.79714
+Nihujärve-Oomuli tee	1149	57.89562	25.78887

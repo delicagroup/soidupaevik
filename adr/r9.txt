@@ -1,0 +1,6 @@
+Majaka raudteeharu R9	119	59.35974	24.05587
+Sadama raudtee R9	703	59.39080	27.74971
+Supelrand R9	695	59.45498	28.02552
+Supelrand R91	695	59.45461	28.02638
+Tapa-Narva raudtee R9	385	59.35998	27.10152
+Tapa-Tartu raudtee R9	2691	58.62633	26.56122

@@ -1,0 +1,3 @@
+Soomaa metskond 4	2286	58.42639	25.05162
+Soomaa rahvuspark 49	2286	58.43219	25.04161
+Soomaa rahvuspark 76	2286	58.42855	25.04117

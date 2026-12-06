@@ -1,0 +1,7 @@
+Kalmistu K2	80	58.26616	22.52594
+Narva-Jõesuu kraav K2	695	59.44002	28.01178
+Pärnamäe kraav K2	2239	59.50062	24.86546
+Selgise liivakarjäär K2	3996	58.56780	26.97507
+Veriora-Pahtpää kergtee K2	294	58.01105	27.35513
+Veriora-Viluste kergtee K2	294	58.00314	27.34409
+Välgi liivakarjäär K2	3996	58.57070	26.95911

@@ -1,0 +1,3 @@
+Roosa metskond 1	3962	57.62943	26.73942
+Roosa metskond 58	3962	57.62333	26.75002
+Roosa metskond 63	3962	57.62285	26.75324

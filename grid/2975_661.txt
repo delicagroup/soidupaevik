@@ -1,0 +1,174 @@
+Jõeaasa	201	59.51090	26.45200
+Kaliküla vkt	201	59.50400	26.46537
+Kaliküla vkt	3881	59.50400	26.46537
+Kaliküla vkt 1	201	59.50477	26.46170
+Kaliküla vkt 10	201	59.50394	26.46531
+Kaliküla vkt 11	201	59.50373	26.46577
+Kaliküla vkt 12	201	59.50339	26.46590
+Kaliküla vkt 13	201	59.50328	26.46622
+Kaliküla vkt 14	201	59.50305	26.46621
+Kaliküla vkt 15	201	59.50303	26.46681
+Kaliküla vkt 16	201	59.50302	26.46725
+Kaliküla vkt 17	201	59.50281	26.46731
+Kaliküla vkt 18	201	59.50266	26.46754
+Kaliküla vkt 19	201	59.50237	26.46773
+Kaliküla vkt 2	201	59.50453	26.46260
+Kaliküla vkt 20	201	59.50245	26.46818
+Kaliküla vkt 21	201	59.50496	26.46103
+Kaliküla vkt 22	201	59.50519	26.46216
+Kaliküla vkt 23	201	59.50514	26.46310
+Kaliküla vkt 24	201	59.50487	26.46363
+Kaliküla vkt 25	201	59.50469	26.46418
+Kaliküla vkt 26	201	59.50474	26.46489
+Kaliküla vkt 27	201	59.50450	26.46508
+Kaliküla vkt 28	201	59.50430	26.46595
+Kaliküla vkt 29	201	59.50396	26.46662
+Kaliküla vkt 3	201	59.50414	26.46263
+Kaliküla vkt 30	201	59.50406	26.46747
+Kaliküla vkt 31	201	59.50363	26.46754
+Kaliküla vkt 32	201	59.50337	26.46810
+Kaliküla vkt 33	201	59.50319	26.46865
+Kaliküla vkt 34	201	59.50279	26.46890
+Kaliküla vkt 35	201	59.50243	26.46918
+Kaliküla vkt 36	201	59.50220	26.46849
+Kaliküla vkt 37	201	59.50406	26.46245
+Kaliküla vkt 4	201	59.50429	26.46347
+Kaliküla vkt 5	201	59.50409	26.46368
+Kaliküla vkt 6	201	59.50392	26.46388
+Kaliküla vkt 7	201	59.50420	26.46452
+Kaliküla vkt 8	201	59.50375	26.46445
+Kaliküla vkt 9	201	59.50374	26.46481
+Muda tee	3076	59.50149	26.44531
+Mudika	201	59.51198	26.44543
+Mustamäemetsa	201	59.50742	26.44799
+Aiamaa alajaam	201	59.50469	26.46234
+17170 Võle-Vainupea-Kunda tee	3881	59.50536	26.47593
+Sireli	201	59.50246	26.45644
+Tammetõru	201	59.50696	26.45831
+Tammiku	201	59.50690	26.45971
+Ollipõllu	3076	59.50115	26.45523
+Ollisaare	3076	59.50067	26.44835
+Mäe	201	59.51563	26.44975
+Mäepealse	201	59.50292	26.45410
+Kunda metskond 34	3881	59.50645	26.46979
+Kunda metskond 62	201	59.50772	26.46084
+Metsaniidu	3881	59.50653	26.47743
+Metsantsu	432	59.51657	26.45852
+Metsaraja	201	59.50604	26.45933
+Pilpaküla	201	59.50301	26.46154
+Mesimetsa	201	59.50554	26.46137
+Tarna	201	59.50483	26.45210
+17172 Kunda-Selja tee	201	59.50243	26.45382
+Triigi	201	59.50296	26.45211
+Lallumäe	201	59.50297	26.45123
+Saunakopli	432	59.51694	26.46010
+Liivakalda	3881	59.50115	26.47203
+Linnamäe	432	59.51957	26.46976
+Toolse liivakarjäär	3881	59.50811	26.47144
+Õnneallika	201	59.50398	26.45517
+Viltukalda	3881	59.50000	26.47536
+Suur-Kaliküla ühistu	201	59.50516	26.45794
+Suur-Kaliküla ühistu 1	201	59.50660	26.45708
+Suur-Kaliküla ühistu 10	201	59.50587	26.45845
+Suur-Kaliküla ühistu 11	201	59.50603	26.45813
+Suur-Kaliküla ühistu 12	201	59.50599	26.45777
+Suur-Kaliküla ühistu 13	201	59.50612	26.45749
+Suur-Kaliküla ühistu 14	201	59.50631	26.45677
+Suur-Kaliküla ühistu 15	201	59.50607	26.45631
+Suur-Kaliküla ühistu 15/1	201	59.50613	26.45653
+Suur-Kaliküla ühistu 16	201	59.50595	26.45681
+Suur-Kaliküla ühistu 17	201	59.50595	26.45734
+Suur-Kaliküla ühistu 18	201	59.50579	26.45610
+Suur-Kaliküla ühistu 19	201	59.50570	26.45669
+Suur-Kaliküla ühistu 2	201	59.50637	26.45745
+Suur-Kaliküla ühistu 20	201	59.50569	26.45704
+Suur-Kaliküla ühistu 21	201	59.50565	26.45732
+Suur-Kaliküla ühistu 22	201	59.50565	26.45782
+Suur-Kaliküla ühistu 22/1	201	59.50571	26.45766
+Suur-Kaliküla ühistu 23	201	59.50568	26.45814
+Suur-Kaliküla ühistu 24	201	59.50556	26.45823
+Suur-Kaliküla ühistu 25	201	59.50547	26.45875
+Suur-Kaliküla ühistu 26	201	59.50546	26.45909
+Suur-Kaliküla ühistu 27	201	59.50536	26.45924
+Suur-Kaliküla ühistu 28	201	59.50534	26.45950
+Suur-Kaliküla ühistu 29	201	59.50542	26.45982
+Suur-Kaliküla ühistu 3	201	59.50634	26.45799
+Suur-Kaliküla ühistu 30	201	59.50539	26.46025
+Suur-Kaliküla ühistu 31	201	59.50530	26.46046
+Suur-Kaliküla ühistu 32	201	59.50499	26.45970
+Suur-Kaliküla ühistu 33	201	59.50505	26.45932
+Suur-Kaliküla ühistu 34	201	59.50511	26.45910
+Suur-Kaliküla ühistu 35	201	59.50524	26.45850
+Suur-Kaliküla ühistu 36	201	59.50509	26.45828
+Suur-Kaliküla ühistu 37	201	59.50526	26.45805
+Suur-Kaliküla ühistu 38	201	59.50536	26.45725
+Suur-Kaliküla ühistu 39	201	59.50545	26.45689
+Suur-Kaliküla ühistu 4	201	59.50623	26.45761
+Suur-Kaliküla ühistu 40	201	59.50555	26.45647
+Suur-Kaliküla ühistu 41	201	59.50521	26.45636
+Suur-Kaliküla ühistu 42	201	59.50519	26.45683
+Suur-Kaliküla ühistu 43	201	59.50510	26.45706
+Suur-Kaliküla ühistu 44	201	59.50489	26.45853
+Suur-Kaliküla ühistu 45	201	59.50481	26.45916
+Suur-Kaliküla ühistu 46	201	59.50449	26.45990
+Suur-Kaliküla ühistu 47	201	59.50466	26.45951
+Suur-Kaliküla ühistu 48	201	59.50458	26.45925
+Suur-Kaliküla ühistu 49	201	59.50463	26.45889
+Suur-Kaliküla ühistu 49a	201	59.50467	26.45861
+Suur-Kaliküla ühistu 5	201	59.50621	26.45844
+Suur-Kaliküla ühistu 50	201	59.50482	26.45825
+Suur-Kaliküla ühistu 51	201	59.50493	26.45757
+Suur-Kaliküla ühistu 52	201	59.50496	26.45736
+Suur-Kaliküla ühistu 53	201	59.50498	26.45702
+Suur-Kaliküla ühistu 54	201	59.50492	26.45670
+Suur-Kaliküla ühistu 55	201	59.50508	26.45635
+Suur-Kaliküla ühistu 56	201	59.50444	26.45609
+Suur-Kaliküla ühistu 57	201	59.50431	26.45630
+Suur-Kaliküla ühistu 58	201	59.50439	26.45654
+Suur-Kaliküla ühistu 59	201	59.50430	26.45670
+Suur-Kaliküla ühistu 6	201	59.50619	26.45815
+Suur-Kaliküla ühistu 60	201	59.50426	26.45689
+Suur-Kaliküla ühistu 61	201	59.50398	26.45695
+Suur-Kaliküla ühistu 62	201	59.50411	26.45723
+Suur-Kaliküla ühistu 63	201	59.50421	26.45747
+Suur-Kaliküla ühistu 64	201	59.50421	26.45766
+Suur-Kaliküla ühistu 65	201	59.50421	26.45785
+Suur-Kaliküla ühistu 66	201	59.50420	26.45811
+Suur-Kaliküla ühistu 67	201	59.50405	26.45827
+Suur-Kaliküla ühistu 68	201	59.50416	26.45868
+Suur-Kaliküla ühistu 69	201	59.50423	26.45900
+Suur-Kaliküla ühistu 7	201	59.50606	26.45888
+Suur-Kaliküla ühistu 70	201	59.50427	26.45917
+Suur-Kaliküla ühistu 71	201	59.50408	26.45932
+Suur-Kaliküla ühistu 72	201	59.50404	26.45981
+Suur-Kaliküla ühistu 73	201	59.50461	26.46094
+Suur-Kaliküla ühistu 74	201	59.50438	26.46121
+Suur-Kaliküla ühistu 75	201	59.50442	26.46171
+Suur-Kaliküla ühistu 76	201	59.50410	26.46158
+Suur-Kaliküla ühistu 77	201	59.50429	26.46105
+Suur-Kaliküla ühistu 78	201	59.50428	26.46032
+Suur-Kaliküla ühistu 79	201	59.50473	26.45993
+Suur-Kaliküla ühistu 8	201	59.50580	26.45916
+Suur-Kaliküla ühistu 80	201	59.50370	26.46033
+Suur-Kaliküla ühistu 81	201	59.50376	26.46134
+Suur-Kaliküla ühistu 9	201	59.50564	26.45944
+Männikäbi	201	59.50587	26.46093
+Pajukalda	3881	59.50010	26.46973
+Karjamaa	432	59.51874	26.46301
+Haavamäe	201	59.50348	26.44090
+Orgu	3881	59.50125	26.46893
+Oru	432	59.51457	26.45304
+Alajaama tee	201	59.50455	26.46225
+Kulla	3881	59.50738	26.46241
+Kullenga	201	59.50716	26.45607
+Suvila tee	3881	59.50116	26.46969
+Sepapaja	201	59.50720	26.45264
+Nõlva	201	59.51670	26.44974
+Nõlvaku	432	59.51866	26.44901
+Kaldapealse	432	59.51366	26.45324
+Kõmemäe	201	59.50280	26.45079
+Kuusepõllu	201	59.50297	26.45265
+Kuusevälja	201	59.50257	26.45350
+Ruudu	3076	59.50091	26.44278
+Lodjapuu	201	59.50678	26.44165
+Kilmi	432	59.51633	26.45643

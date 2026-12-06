@@ -1,0 +1,6 @@
+Kasesoo turbatootmisala 1	2987	59.13742	27.64745
+Permisküla metskond 54	2220	59.12519	27.67131
+Permisküla metskond 90	2220	59.13034	27.64266
+Permisküla metskond 94	2220	59.12470	27.64366
+Lepiku	2220	59.12809	27.64651
+Puraviku	2220	59.13293	27.64724

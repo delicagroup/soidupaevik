@@ -1,0 +1,1350 @@
+*Uhe küla	4763	59.20969	27.32902
+*Uhmardu küla	4735	58.62573	26.78270
+*Uhti küla	4774	58.28228	26.72658
+*Uhtjärve küla	4747	57.88900	26.54832
+*Uhtna alevik	4641	59.39534	26.56185
+*Ühtri küla	4591	58.81817	22.64041
+1105 Kahala ühendustee	1534	59.45549	25.51593
+1106 Assaku ühendustee L1	54	59.38012	24.83905
+1106 Assaku ühendustee L2	1301	59.37567	24.84970
+1106 Assaku ühendustee L3	1301	59.37522	24.84945
+1110 Ääsmäe ühendustee	1341	59.24267	24.49421
+1110 Ääsmäe ühendustee	2436	59.24131	24.48721
+1116 Lagedi ühendustee L1	726	59.40605	24.91438
+1118 Patika ühendustee	60	59.31512	24.93185
+1118 Patika ühendustee L1	60	59.31370	24.93303
+1118 Patika ühendustee L2	60	59.31400	24.93272
+1118 Patika ühendustee L3	60	59.31432	24.93242
+12126 Käina-Ühtri-Aadma-Kuriste tee	1121	58.83738	22.66567
+12126 Käina-Ühtri-Aadma-Kuriste tee	3747	58.83194	22.72940
+12127 Ühtri-Lelu tee	3860	58.81904	22.63391
+12127 Ühtri-Lelu tee	3990	58.81638	22.62096
+1318 Aseri ühendustee	1556	59.44048	26.83042
+14209 Tabivere-Uhmardu tee	1378	58.61116	26.74316
+14209 Tabivere-Uhmardu tee	2278	58.55937	26.60671
+14209 Tabivere-Uhmardu tee	2948	58.58969	26.69066
+14209 Tabivere-Uhmardu tee	713	58.56352	26.62915
+14209 Tabivere-Uhmardu tee	714	58.59035	26.70280
+14209 Tabivere-Uhmardu tee	715	58.57641	26.68385
+1505 Mäo ühendustee	2686	58.91773	25.61017
+1590043 Poldri ühendustee	1153	58.39118	24.32729
+1702 Muuga ühendustee	1072	59.10164	26.61878
+1703 Kabala ühendustee	1108	59.35267	26.67513
+1705 Arkna ühendustee	3422	59.38891	26.39412
+1901 Valgu ristmiku ühendustee	1436	58.65850	24.47261
+1903 Pärnu-Jaagupi ühendustee	4205	58.61960	24.50968
+1947 Põldeotsa ühendustee	3204	58.40585	24.30746
+1960 Sanga ühendustee	268	58.41269	24.37314
+1975 Aluste ühendustee	1447	58.62637	24.92349
+2201 Siniküla ühendustee	3497	58.51326	26.32405
+2252 Võnnu ühendustee	612	58.28164	27.05294
+23245 Uhendi-Aedniku tee	925	58.06377	25.99502
+3540 Saku ühendustee	4374	59.31662	24.68459
+3547 Patika ühendustee	60	59.30818	24.93963
+3547 Patika ühendustee L1	60	59.30852	24.93925
+3547 Patika ühendustee L2	60	59.30710	24.94072
+3547 Patika ühendustee L3	60	59.30779	24.94006
+3547 Patika ühendustee L4	60	59.30908	24.93867
+3547 Patika ühendustee L5	60	59.30659	24.92593
+3547 Patika ühendustee L6	60	59.30651	24.92571
+3547 Patika ühendustee L7	60	59.30301	24.92630
+8260301 Uhuri tee	1780	58.29351	24.06791
+Aakre ühislaut	1148	58.09607	26.20420
+Delfiini ühismaa	629	59.24779	24.65646
+Heina ühismaa	1674	58.36005	25.64743
+Jõe ühismaa	629	59.25043	24.64398
+Jõesuu ühistu	18	59.47461	25.15421
+Kabrise ühistu	1543	59.49922	25.30110
+Kabrise ühistu 1	1543	59.49913	25.29729
+Kabrise ühistu 10	1543	59.49960	25.30258
+Kabrise ühistu 11	1543	59.49841	25.30140
+Kabrise ühistu 12	1543	59.49877	25.29961
+Kabrise ühistu 13	1543	59.49926	25.29988
+Kabrise ühistu 14	1543	59.49902	25.30110
+Kabrise ühistu 15	1543	59.49988	25.30126
+Kabrise ühistu 17	1543	59.49965	25.30135
+Kabrise ühistu 18	1543	59.49997	25.30226
+Kabrise ühistu 20	1543	59.49926	25.30278
+Kabrise ühistu 21	1543	59.49897	25.30352
+Kabrise ühistu 22	1543	59.49958	25.30318
+Kabrise ühistu 23	1543	59.49930	25.30380
+Kabrise ühistu 24	1543	59.49976	25.30404
+Kabrise ühistu 24a	1543	59.49991	25.30491
+Kabrise ühistu 25	1543	59.50020	25.30008
+Kabrise ühistu 26	1543	59.50036	25.30239
+Kabrise ühistu 27	1543	59.50073	25.30184
+Kabrise ühistu 28	1543	59.50100	25.30358
+Kabrise ühistu 29	1543	59.50064	25.30365
+Kabrise ühistu 29a	1543	59.50037	25.30316
+Kabrise ühistu 3	1543	59.49939	25.29865
+Kabrise ühistu 30	1543	59.50029	25.30393
+Kabrise ühistu 4	1543	59.49875	25.29736
+Kabrise ühistu 5	1543	59.49845	25.29812
+Kabrise ühistu 6	1543	59.49872	25.29894
+Kabrise ühistu 7	1543	59.49909	25.30188
+Kabrise ühistu 8	1543	59.49845	25.29985
+Kabrise ühistu 9	1543	59.49836	25.30090
+Kadaka ühistu	865	59.45250	25.60882
+Kadaka ühistu 1	865	59.45334	25.60798
+Kadaka ühistu 10	865	59.45242	25.60822
+Kadaka ühistu 11	865	59.45276	25.60857
+Kadaka ühistu 12	865	59.45314	25.60878
+Kadaka ühistu 13	865	59.45266	25.60916
+Kadaka ühistu 14	865	59.45241	25.60903
+Kadaka ühistu 15	865	59.45217	25.60889
+Kadaka ühistu 16	865	59.45201	25.60896
+Kadaka ühistu 17	865	59.45193	25.60964
+Kadaka ühistu 18	865	59.45225	25.60973
+Kadaka ühistu 19	865	59.45241	25.61010
+Kadaka ühistu 2	865	59.45303	25.60798
+Kadaka ühistu 20	865	59.45268	25.61005
+Kadaka ühistu 3	865	59.45271	25.60747
+Kadaka ühistu 4	865	59.45253	25.60758
+Kadaka ühistu 5	865	59.45226	25.60749
+Kadaka ühistu 6	865	59.45206	25.60731
+Kadaka ühistu 7	865	59.45175	25.60746
+Kadaka ühistu 8	865	59.45204	25.60811
+Kasekese ühistu	1635	58.38429	24.13505
+Kasekese ühistu 1	1635	58.38377	24.13368
+Kasekese ühistu 10	1635	58.38450	24.13472
+Kasekese ühistu 11	1635	58.38433	24.13531
+Kasekese ühistu 12	1635	58.38375	24.13664
+Kasekese ühistu 13	1635	58.38353	24.13710
+Kasekese ühistu 14	1635	58.38331	24.13744
+Kasekese ühistu 15	1635	58.38314	24.13779
+Kasekese ühistu 16	1635	58.38295	24.13831
+Kasekese ühistu 18	1635	58.38270	24.13777
+Kasekese ühistu 19	1635	58.38288	24.13726
+Kasekese ühistu 2	1635	58.38371	24.13319
+Kasekese ühistu 20	1635	58.38314	24.13699
+Kasekese ühistu 21	1635	58.38326	24.13656
+Kasekese ühistu 22	1635	58.38353	24.13632
+Kasekese ühistu 22a	1635	58.38394	24.13635
+Kasekese ühistu 23	1635	58.38393	24.13509
+Kasekese ühistu 24	1635	58.38377	24.13457
+Kasekese ühistu 25	1635	58.38369	24.13409
+Kasekese ühistu 26	1635	58.38329	24.13200
+Kasekese ühistu 27	1635	58.38481	24.13552
+Kasekese ühistu 28	1635	58.38419	24.13609
+Kasekese ühistu 29	1635	58.38371	24.13579
+Kasekese ühistu 3	1635	58.38349	24.13265
+Kasekese ühistu 4	1635	58.38400	24.13186
+Kasekese ühistu 5	1635	58.38410	24.13241
+Kasekese ühistu 6	1635	58.38420	24.13286
+Kasekese ühistu 7	1635	58.38416	24.13349
+Kasekese ühistu 8	1635	58.38423	24.13395
+Kasekese ühistu 9	1635	58.38445	24.13423
+Kasemetsa ühistu	865	59.45353	25.59979
+Kasemetsa ühistu 1	865	59.45457	25.59967
+Kasemetsa ühistu 10	865	59.45410	25.59850
+Kasemetsa ühistu 11	865	59.45388	25.59908
+Kasemetsa ühistu 12	865	59.45360	25.59941
+Kasemetsa ühistu 13	865	59.45331	25.59984
+Kasemetsa ühistu 14	865	59.45298	25.60029
+Kasemetsa ühistu 15	865	59.45280	25.60002
+Kasemetsa ühistu 16	865	59.45313	25.59940
+Kasemetsa ühistu 17	865	59.45344	25.59916
+Kasemetsa ühistu 18	865	59.45368	25.59896
+Kasemetsa ühistu 19	865	59.45418	25.59813
+Kasemetsa ühistu 2	865	59.45438	25.59979
+Kasemetsa ühistu 20	865	59.45275	25.60124
+Kasemetsa ühistu 21	865	59.45259	25.60078
+Kasemetsa ühistu 22	865	59.45245	25.60031
+Kasemetsa ühistu 3	865	59.45414	25.60017
+Kasemetsa ühistu 4	865	59.45379	25.60064
+Kasemetsa ühistu 5	865	59.45352	25.60095
+Kasemetsa ühistu 6	865	59.45338	25.60023
+Kasemetsa ühistu 7	865	59.45373	25.59982
+Kasemetsa ühistu 8	865	59.45401	25.59949
+Kasemetsa ühistu 9	865	59.45450	25.59881
+Kerli ühistu	773	57.83685	26.80116
+Kesalille ühistu	696	59.37368	27.78062
+Kesalille ühistu 1	696	59.37518	27.78112
+Kesalille ühistu 10	696	59.37448	27.78120
+Kesalille ühistu 100	696	59.37280	27.78200
+Kesalille ühistu 101	696	59.37290	27.78238
+Kesalille ühistu 102	696	59.37253	27.78204
+Kesalille ühistu 103	696	59.37298	27.78292
+Kesalille ühistu 104	696	59.37258	27.78232
+Kesalille ühistu 105	696	59.37269	27.78267
+Kesalille ühistu 106	696	59.37241	27.78234
+Kesalille ühistu 107	696	59.37260	27.78291
+Kesalille ühistu 108	696	59.37230	27.78249
+Kesalille ühistu 109	696	59.37252	27.78318
+Kesalille ühistu 11	696	59.37469	27.78239
+Kesalille ühistu 110	696	59.37220	27.78264
+Kesalille ühistu 111	696	59.37236	27.78319
+Kesalille ühistu 112	696	59.37215	27.78295
+Kesalille ühistu 112/1	696	59.37218	27.78291
+Kesalille ühistu 113	696	59.37231	27.78349
+Kesalille ühistu 114	696	59.37203	27.78306
+Kesalille ühistu 115	696	59.37214	27.78349
+Kesalille ühistu 116	696	59.37167	27.78274
+Kesalille ühistu 117	696	59.37209	27.78379
+Kesalille ühistu 118	696	59.37174	27.78352
+Kesalille ühistu 119	696	59.37198	27.78396
+Kesalille ühistu 12	696	59.37445	27.78152
+Kesalille ühistu 120	696	59.37157	27.78355
+Kesalille ühistu 121	696	59.37188	27.78410
+Kesalille ühistu 122	696	59.37263	27.78114
+Kesalille ühistu 123	696	59.37177	27.78425
+Kesalille ühistu 124	696	59.37252	27.78126
+Kesalille ühistu 125	696	59.37167	27.78442
+Kesalille ühistu 126	696	59.37233	27.78125
+Kesalille ühistu 127	696	59.37155	27.78458
+Kesalille ühistu 128	696	59.37230	27.78156
+Kesalille ühistu 129	696	59.37143	27.78474
+Kesalille ühistu 13	696	59.37465	27.78249
+Kesalille ühistu 130	696	59.37213	27.78158
+Kesalille ühistu 131	696	59.37131	27.78484
+Kesalille ühistu 132	696	59.37205	27.78181
+Kesalille ühistu 133	696	59.37123	27.78516
+Kesalille ühistu 133a	696	59.37112	27.78559
+Kesalille ühistu 134	696	59.37194	27.78207
+Kesalille ühistu 135	696	59.37217	27.78100
+Kesalille ühistu 136	696	59.37200	27.78125
+Kesalille ühistu 137	696	59.37347	27.78296
+Kesalille ühistu 137a	696	59.37341	27.78244
+Kesalille ühistu 138	696	59.37422	27.78244
+Kesalille ühistu 139	696	59.37412	27.78259
+Kesalille ühistu 14	696	59.37435	27.78166
+Kesalille ühistu 140	696	59.37401	27.78276
+Kesalille ühistu 141	696	59.37398	27.78314
+Kesalille ühistu 141a	696	59.37411	27.78347
+Kesalille ühistu 142	696	59.37388	27.78330
+Kesalille ühistu 143	696	59.37388	27.78373
+Kesalille ühistu 143a	696	59.37390	27.78378
+Kesalille ühistu 144	696	59.37358	27.78344
+Kesalille ühistu 145	696	59.37347	27.78359
+Kesalille ühistu 145a	696	59.37367	27.78406
+Kesalille ühistu 146	696	59.37345	27.78393
+Kesalille ühistu 147	696	59.37332	27.78404
+Kesalille ühistu 147a	696	59.37344	27.78438
+Kesalille ühistu 148	696	59.37323	27.78424
+Kesalille ühistu 149	696	59.37303	27.78418
+Kesalille ühistu 149a	696	59.37323	27.78468
+Kesalille ühistu 15	696	59.37511	27.77992
+Kesalille ühistu 150	696	59.37292	27.78431
+Kesalille ühistu 151	696	59.37289	27.78468
+Kesalille ühistu 151a	696	59.37303	27.78503
+Kesalille ühistu 152	696	59.37280	27.78487
+Kesalille ühistu 153	696	59.37269	27.78502
+Kesalille ühistu 154	696	59.37249	27.78490
+Kesalille ühistu 154a	696	59.37271	27.78550
+Kesalille ühistu 155	696	59.37247	27.78531
+Kesalille ühistu 155a	696	59.37260	27.78567
+Kesalille ühistu 156	696	59.37228	27.78524
+Kesalille ühistu 156a	696	59.37249	27.78584
+Kesalille ühistu 157	696	59.37234	27.78597
+Kesalille ühistu 157a	696	59.37239	27.78600
+Kesalille ühistu 158	696	59.37207	27.78557
+Kesalille ühistu 158a	696	59.37227	27.78617
+Kesalille ühistu 159	696	59.37192	27.78574
+Kesalille ühistu 159a	696	59.37216	27.78629
+Kesalille ühistu 16	696	59.37416	27.78169
+Kesalille ühistu 160	696	59.37192	27.78609
+Kesalille ühistu 160a	696	59.37205	27.78643
+Kesalille ühistu 161	696	59.37181	27.78625
+Kesalille ühistu 161a	696	59.37195	27.78659
+Kesalille ühistu 162	696	59.37161	27.78623
+Kesalille ühistu 163	696	59.37363	27.78124
+Kesalille ühistu 164	696	59.37187	27.78227
+Kesalille ühistu 165	696	59.37509	27.78050
+Kesalille ühistu 165a	696	59.37490	27.78012
+Kesalille ühistu 166	696	59.37359	27.78212
+Kesalille ühistu 167	696	59.37222	27.78008
+Kesalille ühistu 167a	696	59.37237	27.77994
+Kesalille ühistu 167b	696	59.37214	27.78035
+Kesalille ühistu 168	696	59.37203	27.78054
+Kesalille ühistu 169	696	59.37189	27.78145
+Kesalille ühistu 17	696	59.37526	27.77922
+Kesalille ühistu 170	696	59.37395	27.78209
+Kesalille ühistu 171	696	59.37150	27.78393
+Kesalille ühistu 171a	696	59.37134	27.78423
+Kesalille ühistu 172	696	59.37368	27.78274
+Kesalille ühistu 173	696	59.37396	27.77714
+Kesalille ühistu 174	696	59.37390	27.77668
+Kesalille ühistu 175	696	59.37389	27.77627
+Kesalille ühistu 176	696	59.37371	27.77595
+Kesalille ühistu 177	696	59.37352	27.77639
+Kesalille ühistu 178	696	59.37340	27.77616
+Kesalille ühistu 178a	696	59.37383	27.77731
+Kesalille ühistu 179	696	59.37335	27.77570
+Kesalille ühistu 18	696	59.37403	27.78184
+Kesalille ühistu 180	696	59.37330	27.77534
+Kesalille ühistu 181	696	59.37306	27.77668
+Kesalille ühistu 182	696	59.37318	27.77684
+Kesalille ühistu 183	696	59.37324	27.77719
+Kesalille ühistu 184	696	59.37346	27.77691
+Kesalille ühistu 185	696	59.37339	27.77756
+Kesalille ühistu 186	696	59.37359	27.77743
+Kesalille ühistu 186a	696	59.37343	27.77780
+Kesalille ühistu 187	696	59.37266	27.77683
+Kesalille ühistu 188	696	59.37244	27.77772
+Kesalille ühistu 189	696	59.37246	27.77842
+Kesalille ühistu 19	696	59.37504	27.77930
+Kesalille ühistu 190	696	59.37258	27.77874
+Kesalille ühistu 191	696	59.37242	27.77898
+Kesalille ühistu 19a	696	59.37522	27.77898
+Kesalille ühistu 1a	696	59.37538	27.78034
+Kesalille ühistu 2	696	59.37492	27.78056
+Kesalille ühistu 20	696	59.37486	27.77928
+Kesalille ühistu 20a	696	59.37513	27.77877
+Kesalille ühistu 21	696	59.37476	27.77910
+Kesalille ühistu 21a	696	59.37507	27.77854
+Kesalille ühistu 22	696	59.37479	27.77867
+Kesalille ühistu 22a	696	59.37501	27.77831
+Kesalille ühistu 23	696	59.37471	27.77845
+Kesalille ühistu 23a	696	59.37494	27.77809
+Kesalille ühistu 24	696	59.37462	27.77826
+Kesalille ühistu 24a	696	59.37484	27.77789
+Kesalille ühistu 25	696	59.37444	27.77834
+Kesalille ühistu 26	696	59.37434	27.77808
+Kesalille ühistu 26a	696	59.37466	27.77751
+Kesalille ühistu 27	696	59.37426	27.77785
+Kesalille ühistu 27a	696	59.37457	27.77731
+Kesalille ühistu 28	696	59.37429	27.77743
+Kesalille ühistu 28a	696	59.37449	27.77707
+Kesalille ühistu 29	696	59.37438	27.77680
+Kesalille ühistu 2a	696	59.37479	27.78028
+Kesalille ühistu 3	696	59.37505	27.78139
+Kesalille ühistu 30	696	59.37456	27.77932
+Kesalille ühistu 31	696	59.37478	27.77985
+Kesalille ühistu 32	696	59.37440	27.77932
+Kesalille ühistu 33	696	59.37453	27.77979
+Kesalille ühistu 34	696	59.37423	27.77925
+Kesalille ühistu 35	696	59.37448	27.77996
+Kesalille ühistu 36	696	59.37426	27.77980
+Kesalille ühistu 37	696	59.37440	27.78012
+Kesalille ühistu 38	696	59.37407	27.77981
+Kesalille ühistu 39	696	59.37434	27.78047
+Kesalille ühistu 4	696	59.37487	27.78086
+Kesalille ühistu 40	696	59.37403	27.78009
+Kesalille ühistu 41	696	59.37419	27.78047
+Kesalille ühistu 42	696	59.37386	27.78013
+Kesalille ühistu 43	696	59.37413	27.78082
+Kesalille ühistu 44	696	59.37376	27.78030
+Kesalille ühistu 45	696	59.37397	27.78078
+Kesalille ühistu 46	696	59.37365	27.78046
+Kesalille ühistu 47	696	59.37391	27.78113
+Kesalille ühistu 48	696	59.37355	27.78062
+Kesalille ühistu 49	696	59.37377	27.78111
+Kesalille ühistu 5	696	59.37493	27.78157
+Kesalille ühistu 50	696	59.37344	27.78077
+Kesalille ühistu 51	696	59.37333	27.78094
+Kesalille ühistu 52	696	59.37322	27.78110
+Kesalille ühistu 53	696	59.37317	27.78141
+Kesalille ühistu 54	696	59.37427	27.77861
+Kesalille ühistu 55	696	59.37417	27.77878
+Kesalille ühistu 56	696	59.37405	27.77809
+Kesalille ühistu 57	696	59.37395	27.77882
+Kesalille ühistu 58	696	59.37396	27.77822
+Kesalille ühistu 59	696	59.37395	27.77910
+Kesalille ühistu 6	696	59.37455	27.78068
+Kesalille ühistu 60	696	59.37382	27.77843
+Kesalille ühistu 61	696	59.37378	27.77914
+Kesalille ühistu 62	696	59.37374	27.77864
+Kesalille ühistu 63	696	59.37370	27.77924
+Kesalille ühistu 64	696	59.37351	27.77859
+Kesalille ühistu 65	696	59.37364	27.77959
+Kesalille ühistu 66	696	59.37338	27.77879
+Kesalille ühistu 67	696	59.37340	27.77958
+Kesalille ühistu 68	696	59.37332	27.77919
+Kesalille ühistu 69	696	59.37336	27.77979
+Kesalille ühistu 7	696	59.37482	27.78174
+Kesalille ühistu 70	696	59.37311	27.77895
+Kesalille ühistu 71	696	59.37332	27.78008
+Kesalille ühistu 72	696	59.37301	27.77946
+Kesalille ühistu 73	696	59.37310	27.78012
+Kesalille ühistu 74	696	59.37296	27.77978
+Kesalille ühistu 75	696	59.37311	27.78040
+Kesalille ühistu 76	696	59.37279	27.78016
+Kesalille ühistu 77	696	59.37300	27.78055
+Kesalille ühistu 78	696	59.37267	27.78019
+Kesalille ühistu 79	696	59.37286	27.78075
+Kesalille ühistu 8	696	59.37464	27.78117
+Kesalille ühistu 80	696	59.37329	27.78298
+Kesalille ühistu 81	696	59.37324	27.78328
+Kesalille ühistu 82	696	59.37307	27.78330
+Kesalille ühistu 83	696	59.37296	27.78346
+Kesalille ühistu 84	696	59.37286	27.78364
+Kesalille ühistu 85	696	59.37280	27.78390
+Kesalille ühistu 86	696	59.37264	27.78395
+Kesalille ühistu 87	696	59.37253	27.78409
+Kesalille ühistu 88	696	59.37246	27.78437
+Kesalille ühistu 89	696	59.37231	27.78440
+Kesalille ühistu 9	696	59.37467	27.78173
+Kesalille ühistu 90	696	59.37220	27.78455
+Kesalille ühistu 91	696	59.37216	27.78484
+Kesalille ühistu 92	696	59.37199	27.78487
+Kesalille ühistu 93	696	59.37192	27.78517
+Kesalille ühistu 94	696	59.37178	27.78519
+Kesalille ühistu 95	696	59.37166	27.78534
+Kesalille ühistu 96	696	59.37159	27.78562
+Kesalille ühistu 97	696	59.37140	27.78563
+Kesalille ühistu 98	696	59.37289	27.78185
+Kesalille ühistu 99	696	59.37311	27.78239
+Klaukseni-Uhapõllu	2244	59.58520	25.52603
+Kohtla-Järve ühendusraudtee	117	59.40775	27.26147
+Koidula ühendustee	3082	57.83542	27.53911
+Koppelmaa ühismaa	3069	59.26350	24.53051
+Kärsa-Uhe tee	3702	59.03857	26.30197
+Kõrvitsa ühistu	1152	58.42169	24.33541
+Kõrvitsa ühistu 1	1152	58.42220	24.33140
+Kõrvitsa ühistu 10	1152	58.42186	24.33543
+Kõrvitsa ühistu 11	1152	58.42171	24.33597
+Kõrvitsa ühistu 12	1152	58.42170	24.33644
+Kõrvitsa ühistu 13	1152	58.42170	24.33738
+Kõrvitsa ühistu 15	1152	58.42180	24.33829
+Kõrvitsa ühistu 16	1152	58.42175	24.33865
+Kõrvitsa ühistu 17	1152	58.42187	24.33933
+Kõrvitsa ühistu 18	1152	58.42187	24.33985
+Kõrvitsa ühistu 2	1152	58.42187	24.33176
+Kõrvitsa ühistu 3	1152	58.42161	24.33215
+Kõrvitsa ühistu 4	1152	58.42157	24.33255
+Kõrvitsa ühistu 5	1152	58.42162	24.33276
+Kõrvitsa ühistu 6	1152	58.42183	24.33339
+Kõrvitsa ühistu 7	1152	58.42152	24.33383
+Kõrvitsa ühistu 8	1152	58.42186	24.33433
+Kõrvitsa ühistu 9	1152	58.42161	24.33489
+Küttejõu ühishaud	307	59.34875	26.99736
+Laane ühistu	1525	59.49025	25.37349
+Laane ühistu 1	1525	59.49134	25.37185
+Laane ühistu 10	1525	59.49058	25.37476
+Laane ühistu 11	1525	59.49074	25.37403
+Laane ühistu 12	1525	59.49082	25.37345
+Laane ühistu 13	1525	59.49083	25.37300
+Laane ühistu 14	1525	59.49087	25.37240
+Laane ühistu 15	1525	59.49088	25.37184
+Laane ühistu 16	1525	59.49058	25.37177
+Laane ühistu 17	1525	59.49054	25.37241
+Laane ühistu 18	1525	59.49055	25.37350
+Laane ühistu 19	1525	59.49049	25.37396
+Laane ühistu 2	1525	59.49133	25.37224
+Laane ühistu 20	1525	59.49048	25.37456
+Laane ühistu 20a	1525	59.49046	25.37517
+Laane ühistu 21	1525	59.49020	25.37446
+Laane ühistu 21a	1525	59.49015	25.37502
+Laane ühistu 22	1525	59.49007	25.37377
+Laane ühistu 23	1525	59.49022	25.37290
+Laane ühistu 24	1525	59.49025	25.37247
+Laane ühistu 25	1525	59.49030	25.37185
+Laane ühistu 26	1525	59.49003	25.37192
+Laane ühistu 27	1525	59.48980	25.37210
+Laane ühistu 28	1525	59.48994	25.37260
+Laane ühistu 29	1525	59.48985	25.37311
+Laane ühistu 3	1525	59.49118	25.37272
+Laane ühistu 30	1525	59.48977	25.37368
+Laane ühistu 31	1525	59.48997	25.37437
+Laane ühistu 31a	1525	59.48985	25.37489
+Laane ühistu 32	1525	59.48969	25.37430
+Laane ühistu 32a	1525	59.48959	25.37477
+Laane ühistu 33	1525	59.48934	25.37426
+Laane ühistu 33a	1525	59.48932	25.37465
+Laane ühistu 34	1525	59.48949	25.37379
+Laane ühistu 35	1525	59.48942	25.37329
+Laane ühistu 36	1525	59.48955	25.37281
+Laane ühistu 36/1	1525	59.48945	25.37297
+Laane ühistu 37	1525	59.48953	25.37236
+Laane ühistu 38	1525	59.48945	25.37202
+Laane ühistu 4	1525	59.49117	25.37323
+Laane ühistu 4a	1525	59.49099	25.37318
+Laane ühistu 5	1525	59.49119	25.37386
+Laane ühistu 6	1525	59.49116	25.37446
+Laane ühistu 7	1525	59.49102	25.37492
+Laane ühistu 8	1525	59.49107	25.37547
+Laane ühistu 9	1525	59.49078	25.37539
+Laane ühistu 9a	1525	59.49056	25.37559
+Loo ühistu	2142	59.49446	25.45352
+Loo ühistu 1	2142	59.49443	25.45165
+Loo ühistu 10	2142	59.49450	25.45297
+Loo ühistu 11	2142	59.49474	25.45328
+Loo ühistu 12	2142	59.49487	25.45364
+Loo ühistu 13	2142	59.49504	25.45403
+Loo ühistu 14	2142	59.49502	25.45472
+Loo ühistu 15	2142	59.49480	25.45410
+Loo ühistu 16	2142	59.49460	25.45376
+Loo ühistu 17	2142	59.49441	25.45344
+Loo ühistu 18	2142	59.49420	25.45324
+Loo ühistu 19	2142	59.49403	25.45298
+Loo ühistu 2	2142	59.49466	25.45206
+Loo ühistu 2/1	2142	59.49471	25.45191
+Loo ühistu 20	2142	59.49396	25.45230
+Loo ühistu 21	2142	59.49368	25.45260
+Loo ühistu 21/1	2142	59.49376	25.45276
+Loo ühistu 21/2	2142	59.49372	25.45242
+Loo ühistu 22	2142	59.49373	25.45309
+Loo ühistu 23	2142	59.49381	25.45357
+Loo ühistu 24	2142	59.49406	25.45391
+Loo ühistu 25	2142	59.49414	25.45401
+Loo ühistu 26	2142	59.49409	25.45439
+Loo ühistu 27	2142	59.49428	25.45475
+Loo ühistu 28	2142	59.49454	25.45423
+Loo ühistu 29	2142	59.49454	25.45448
+Loo ühistu 3	2142	59.49479	25.45257
+Loo ühistu 30	2142	59.49469	25.45521
+Loo ühistu 31	2142	59.49439	25.45550
+Loo ühistu 32	2142	59.49531	25.45433
+Loo ühistu 4	2142	59.49497	25.45301
+Loo ühistu 5	2142	59.49511	25.45345
+Loo ühistu 6	2142	59.49527	25.45374
+Loo ühistu 7	2142	59.49448	25.45229
+Loo ühistu 8	2142	59.49416	25.45208
+Loo ühistu 9	2142	59.49429	25.45269
+Looduse ühistu	865	59.45527	25.59571
+Looduse ühistu 1	865	59.45431	25.59509
+Looduse ühistu 10	865	59.45534	25.59657
+Looduse ühistu 11	865	59.45516	25.59596
+Looduse ühistu 12	865	59.45497	25.59585
+Looduse ühistu 13	865	59.45476	25.59594
+Looduse ühistu 14	865	59.45450	25.59579
+Looduse ühistu 2	865	59.45470	25.59500
+Looduse ühistu 3	865	59.45494	25.59466
+Looduse ühistu 4	865	59.45511	25.59495
+Looduse ühistu 5	865	59.45542	25.59504
+Looduse ühistu 6	865	59.45565	25.59504
+Looduse ühistu 7	865	59.45599	25.59583
+Looduse ühistu 8	865	59.45574	25.59616
+Looduse ühistu 9	865	59.45552	25.59608
+Lõuna-Kullamäe ühistu	1533	59.49199	25.29889
+Lõuna-Kullamäe ühistu	1543	59.49199	25.29889
+Lõuna-Kullamäe ühistu 100	1543	59.49197	25.30003
+Lõuna-Kullamäe ühistu 102	1543	59.49295	25.29744
+Lõuna-Kullamäe ühistu 103	1543	59.49139	25.30055
+Lõuna-Kullamäe ühistu 50	1543	59.49415	25.29522
+Lõuna-Kullamäe ühistu 51	1543	59.49404	25.29555
+Lõuna-Kullamäe ühistu 52	1543	59.49394	25.29608
+Lõuna-Kullamäe ühistu 53	1543	59.49383	25.29659
+Lõuna-Kullamäe ühistu 54	1543	59.49373	25.29712
+Lõuna-Kullamäe ühistu 55	1543	59.49364	25.29764
+Lõuna-Kullamäe ühistu 56	1543	59.49332	25.29756
+Lõuna-Kullamäe ühistu 57	1543	59.49343	25.29705
+Lõuna-Kullamäe ühistu 58	1543	59.49343	25.29647
+Lõuna-Kullamäe ühistu 59	1543	59.49353	25.29603
+Lõuna-Kullamäe ühistu 60	1543	59.49375	25.29559
+Lõuna-Kullamäe ühistu 61	1543	59.49387	25.29494
+Lõuna-Kullamäe ühistu 62	1543	59.49349	25.29511
+Lõuna-Kullamäe ühistu 63	1543	59.49321	25.29517
+Lõuna-Kullamäe ühistu 64	1543	59.49290	25.29528
+Lõuna-Kullamäe ühistu 65	1543	59.49264	25.29548
+Lõuna-Kullamäe ühistu 66	1543	59.49209	25.29563
+Lõuna-Kullamäe ühistu 67	1543	59.49236	25.29609
+Lõuna-Kullamäe ühistu 68	1543	59.49264	25.29611
+Lõuna-Kullamäe ühistu 69	1543	59.49296	25.29599
+Lõuna-Kullamäe ühistu 70	1543	59.49326	25.29565
+Lõuna-Kullamäe ühistu 71	1543	59.49285	25.29674
+Lõuna-Kullamäe ühistu 72	1543	59.49245	25.29701
+Lõuna-Kullamäe ühistu 73	1543	59.49225	25.29692
+Lõuna-Kullamäe ühistu 75	1543	59.49196	25.29620
+Lõuna-Kullamäe ühistu 76	1543	59.49196	25.29654
+Lõuna-Kullamäe ühistu 77	1543	59.49190	25.29690
+Lõuna-Kullamäe ühistu 78	1543	59.49188	25.29725
+Lõuna-Kullamäe ühistu 79	1543	59.49190	25.29764
+Lõuna-Kullamäe ühistu 80	1543	59.49182	25.29794
+Lõuna-Kullamäe ühistu 81	1543	59.49181	25.29831
+Lõuna-Kullamäe ühistu 82	1543	59.49186	25.29882
+Lõuna-Kullamäe ühistu 82/1	1543	59.49176	25.29863
+Lõuna-Kullamäe ühistu 84	1543	59.49170	25.29933
+Lõuna-Kullamäe ühistu 86	1543	59.49165	25.29993
+Lõuna-Kullamäe ühistu 87	1543	59.49175	25.30036
+Lõuna-Kullamäe ühistu 89	1543	59.49157	25.30171
+Lõuna-Kullamäe ühistu 90	1543	59.49148	25.30218
+Lõuna-Kullamäe ühistu 90a	1543	59.49161	25.30224
+Lõuna-Kullamäe ühistu 91	1543	59.49135	25.30244
+Lõuna-Kullamäe ühistu 92	1543	59.49132	25.30290
+Lõuna-Kullamäe ühistu 92a	1543	59.49163	25.30283
+Lõuna-Kullamäe ühistu 93	1543	59.49124	25.30321
+Lõuna-Kullamäe ühistu 93a	1543	59.49150	25.30322
+Lõuna-Kullamäe ühistu 94	1543	59.49239	25.29773
+Lõuna-Kullamäe ühistu 95	1543	59.49239	25.29806
+Lõuna-Kullamäe ühistu 96	1543	59.49227	25.29838
+Lõuna-Kullamäe ühistu 97	1543	59.49233	25.29881
+Lõuna-Kullamäe ühistu 99	1543	59.49216	25.29938
+Lõuna-Uhi	633	59.61009	25.50782
+Maidla ühispeatus	307	59.35227	26.96571
+Maidlametsa ühismaa	629	59.24873	24.64838
+Maidlamänni ühismaa	629	59.24616	24.65432
+Maidlanurga ühismaa	629	59.24374	24.64940
+Maidlanõmme ühismaa	629	59.24684	24.65243
+Metsa ühistu	865	59.45345	25.60558
+Metsa ühistu 1	865	59.45414	25.60423
+Metsa ühistu 10	865	59.45318	25.60730
+Metsa ühistu 11	865	59.45345	25.60741
+Metsa ühistu 12	865	59.45350	25.60668
+Metsa ühistu 13	865	59.45360	25.60609
+Metsa ühistu 14	865	59.45377	25.60555
+Metsa ühistu 15	865	59.45389	25.60516
+Metsa ühistu 16	865	59.45363	25.60471
+Metsa ühistu 17	865	59.45347	25.60535
+Metsa ühistu 18	865	59.45336	25.60601
+Metsa ühistu 19	865	59.45321	25.60651
+Metsa ühistu 2	865	59.45385	25.60394
+Metsa ühistu 3	865	59.45354	25.60385
+Metsa ühistu 4	865	59.45325	25.60385
+Metsa ühistu 5	865	59.45325	25.60446
+Metsa ühistu 6	865	59.45303	25.60521
+Metsa ühistu 7	865	59.45298	25.60590
+Metsa ühistu 8	865	59.45281	25.60650
+Metsa ühistu 9	865	59.45284	25.60714
+Mutionu ühistu	898	59.48792	25.32281
+Mutionu ühistu 1	898	59.48865	25.32163
+Mutionu ühistu 1/1	898	59.48864	25.32131
+Mutionu ühistu 1/2	898	59.48863	25.32152
+Mutionu ühistu 10	898	59.48764	25.32243
+Mutionu ühistu 11	898	59.48759	25.32294
+Mutionu ühistu 12	898	59.48754	25.32334
+Mutionu ühistu 13	898	59.48747	25.32391
+Mutionu ühistu 14	898	59.48775	25.32400
+Mutionu ühistu 15	898	59.48799	25.32407
+Mutionu ühistu 16	898	59.48810	25.32356
+Mutionu ühistu 17	898	59.48819	25.32313
+Mutionu ühistu 18	898	59.48829	25.32280
+Mutionu ühistu 19	898	59.48849	25.32239
+Mutionu ühistu 2	898	59.48850	25.32114
+Mutionu ühistu 20	898	59.48831	25.32197
+Mutionu ühistu 21	898	59.48816	25.32159
+Mutionu ühistu 23	898	59.48802	25.32247
+Mutionu ühistu 24	898	59.48786	25.32256
+Mutionu ühistu 25	898	59.48782	25.32322
+Mutionu ühistu 26	898	59.48758	25.32473
+Mutionu ühistu 27	898	59.48747	25.32538
+Mutionu ühistu 3	898	59.48834	25.32060
+Mutionu ühistu 4	898	59.48836	25.32028
+Mutionu ühistu 5	898	59.48789	25.31988
+Mutionu ühistu 6	898	59.48781	25.32031
+Mutionu ühistu 7	898	59.48781	25.32072
+Mutionu ühistu 8	898	59.48768	25.32121
+Mutionu ühistu 9	898	59.48761	25.32151
+Männi ühistu	865	59.45214	25.59809
+Männi ühistu 1	865	59.45271	25.59911
+Männi ühistu 10	865	59.45170	25.59708
+Männi ühistu 11	865	59.45200	25.59660
+Männi ühistu 12	865	59.45238	25.59657
+Männi ühistu 13	865	59.45244	25.59717
+Männi ühistu 14	865	59.45269	25.59765
+Männi ühistu 15	865	59.45233	25.59850
+Männi ühistu 16	865	59.45224	25.59825
+Männi ühistu 17	865	59.45214	25.59772
+Männi ühistu 18	865	59.45204	25.59817
+Männi ühistu 19	865	59.45191	25.59898
+Männi ühistu 2	865	59.45224	25.59949
+Männi ühistu 20	865	59.45272	25.59802
+Männi ühistu 21	865	59.45290	25.59843
+Männi ühistu 3	865	59.45197	25.59965
+Männi ühistu 3/1	865	59.45213	25.59989
+Männi ühistu 3/2	865	59.45206	25.59967
+Männi ühistu 4	865	59.45168	25.59942
+Männi ühistu 5	865	59.45139	25.59924
+Männi ühistu 6	865	59.45138	25.59856
+Männi ühistu 7	865	59.45157	25.59839
+Männi ühistu 8	865	59.45161	25.59791
+Männi ühistu 8/1	865	59.45153	25.59775
+Männi ühistu 9	865	59.45169	25.59744
+Mõisa ühendustee	3976	59.40894	27.30719
+Neeme ühisrand	1563	58.49003	21.92456
+Oja-Uheki	2788	58.46650	24.55430
+Pargimetsa ühistu	865	59.45335	25.59668
+Pargimetsa ühistu 1	865	59.45376	25.59768
+Pargimetsa ühistu 10	865	59.45303	25.59575
+Pargimetsa ühistu 10/1	865	59.45306	25.59556
+Pargimetsa ühistu 11	865	59.45324	25.59564
+Pargimetsa ühistu 12	865	59.45337	25.59633
+Pargimetsa ühistu 13	865	59.45311	25.59675
+Pargimetsa ühistu 16	865	59.45328	25.59728
+Pargimetsa ühistu 17	865	59.45370	25.59704
+Pargimetsa ühistu 18	865	59.45395	25.59676
+Pargimetsa ühistu 19	865	59.45409	25.59728
+Pargimetsa ühistu 2	865	59.45342	25.59783
+Pargimetsa ühistu 4	865	59.45306	25.59809
+Pargimetsa ühistu 5	865	59.45296	25.59755
+Pargimetsa ühistu 6	865	59.45269	25.59695
+Pargimetsa ühistu 7	865	59.45268	25.59684
+Pargimetsa ühistu 8	865	59.45254	25.59622
+Pargimetsa ühistu 9	865	59.45282	25.59597
+Pendriko-Uha	4455	58.96629	22.51870
+Pihlaka ühistu	865	59.45093	25.60263
+Pihlaka ühistu 1	865	59.45199	25.60061
+Pihlaka ühistu 10	865	59.45118	25.60247
+Pihlaka ühistu 11	865	59.45101	25.60307
+Pihlaka ühistu 12	865	59.45089	25.60405
+Pihlaka ühistu 13	865	59.45077	25.60436
+Pihlaka ühistu 14	865	59.45064	25.60501
+Pihlaka ühistu 14a	865	59.45033	25.60558
+Pihlaka ühistu 15	865	59.45029	25.60487
+Pihlaka ühistu 16	865	59.45040	25.60431
+Pihlaka ühistu 17	865	59.45051	25.60396
+Pihlaka ühistu 18	865	59.45065	25.60300
+Pihlaka ühistu 2	865	59.45211	25.60100
+Pihlaka ühistu 20	865	59.45077	25.60241
+Pihlaka ühistu 21	865	59.45089	25.60156
+Pihlaka ühistu 22	865	59.45101	25.60130
+Pihlaka ühistu 23	865	59.45096	25.60086
+Pihlaka ühistu 24	865	59.45136	25.60074
+Pihlaka ühistu 25	865	59.45146	25.60025
+Pihlaka ühistu 3	865	59.45224	25.60138
+Pihlaka ühistu 4	865	59.45238	25.60175
+Pihlaka ühistu 5	865	59.45189	25.60181
+Pihlaka ühistu 6	865	59.45175	25.60146
+Pihlaka ühistu 7	865	59.45171	25.60116
+Pihlaka ühistu 8	865	59.45140	25.60160
+Pihlaka ühistu 8/1	865	59.45142	25.60159
+Pihlaka ühistu 8/2	865	59.45137	25.60144
+Pihlaka ühistu 9	865	59.45140	25.60218
+Purje ühistu	1634	58.29677	24.27516
+Purje ühistu 1	1634	58.29780	24.27445
+Purje ühistu 2	1634	58.29746	24.27509
+Purje ühistu 2a	1634	58.29671	24.27619
+Purje ühistu 3	1634	58.29705	24.27619
+Purje ühistu 4	1634	58.29705	24.27421
+Purje ühistu 4a	1634	58.29658	24.27597
+Purje ühistu 5	1634	58.29698	24.27543
+Purje ühistu 6	1634	58.29700	24.27392
+Purje ühistu 6a	1634	58.29649	24.27585
+Purje ühistu 7	1634	58.29645	24.27389
+Purje ühistu 8	1634	58.29635	24.27453
+Purje ühistu 8/1	1634	58.29614	24.27410
+Purje ühistu 8a	1634	58.29643	24.27575
+Purje ühistu 9	1634	58.29617	24.27489
+Põhja-Kullamäe ühistu	1543	59.49870	25.30569
+Põhja-Kullamäe ühistu 1	1543	59.49952	25.30563
+Põhja-Kullamäe ühistu 10	1543	59.49795	25.30359
+Põhja-Kullamäe ühistu 10a	1543	59.49743	25.30254
+Põhja-Kullamäe ühistu 11	1543	59.49765	25.30331
+Põhja-Kullamäe ühistu 11a	1543	59.49737	25.30303
+Põhja-Kullamäe ühistu 12	1543	59.49750	25.30383
+Põhja-Kullamäe ühistu 13	1543	59.49770	25.30429
+Põhja-Kullamäe ühistu 15	1543	59.49771	25.30491
+Põhja-Kullamäe ühistu 16	1543	59.49778	25.30555
+Põhja-Kullamäe ühistu 17	1543	59.49784	25.30601
+Põhja-Kullamäe ühistu 18	1543	59.49788	25.30645
+Põhja-Kullamäe ühistu 19	1543	59.49795	25.30693
+Põhja-Kullamäe ühistu 1a	1543	59.49980	25.30607
+Põhja-Kullamäe ühistu 20	1543	59.49819	25.30762
+Põhja-Kullamäe ühistu 21	1543	59.49784	25.30747
+Põhja-Kullamäe ühistu 22	1543	59.49774	25.30818
+Põhja-Kullamäe ühistu 23	1543	59.49758	25.30856
+Põhja-Kullamäe ühistu 24	1543	59.49790	25.30924
+Põhja-Kullamäe ühistu 26	1543	59.49811	25.30881
+Põhja-Kullamäe ühistu 27	1543	59.49831	25.30846
+Põhja-Kullamäe ühistu 28	1543	59.49843	25.30823
+Põhja-Kullamäe ühistu 29	1543	59.49851	25.30791
+Põhja-Kullamäe ühistu 3	1543	59.49933	25.30504
+Põhja-Kullamäe ühistu 30	1543	59.49867	25.30767
+Põhja-Kullamäe ühistu 31	1543	59.49880	25.30742
+Põhja-Kullamäe ühistu 32	1543	59.49898	25.30723
+Põhja-Kullamäe ühistu 33	1543	59.49917	25.30705
+Põhja-Kullamäe ühistu 34	1543	59.49934	25.30688
+Põhja-Kullamäe ühistu 35	1543	59.49958	25.30686
+Põhja-Kullamäe ühistu 36	1543	59.49914	25.30605
+Põhja-Kullamäe ühistu 37	1543	59.49882	25.30529
+Põhja-Kullamäe ühistu 39	1543	59.49848	25.30475
+Põhja-Kullamäe ühistu 4	1543	59.49934	25.30462
+Põhja-Kullamäe ühistu 40	1543	59.49835	25.30419
+Põhja-Kullamäe ühistu 41	1543	59.49811	25.30433
+Põhja-Kullamäe ühistu 42	1543	59.49811	25.30476
+Põhja-Kullamäe ühistu 43	1543	59.49820	25.30554
+Põhja-Kullamäe ühistu 46	1543	59.49867	25.30661
+Põhja-Kullamäe ühistu 46a	1543	59.49836	25.30681
+Põhja-Kullamäe ühistu 47	1543	59.49858	25.30607
+Põhja-Kullamäe ühistu 48	1543	59.49868	25.30547
+Põhja-Kullamäe ühistu 48/1	1543	59.49843	25.30578
+Põhja-Kullamäe ühistu 5	1543	59.49884	25.30439
+Põhja-Kullamäe ühistu 6	1543	59.49872	25.30393
+Põhja-Kullamäe ühistu 7	1543	59.49857	25.30368
+Põhja-Kullamäe ühistu 8	1543	59.49847	25.30323
+Põhja-Kullamäe ühistu 8a	1543	59.49831	25.30270
+Põhja-Kullamäe ühistu 9	1543	59.49820	25.30353
+Põhja-Kullamäe ühistu 9a	1543	59.49774	25.30236
+Põhja-Uhi	633	59.61047	25.50767
+Põllu-Uheka	1517	58.41339	24.69384
+Rannaküla ühisrand	4567	58.48174	22.03289
+Rassi-Uhi	633	59.61323	25.50247
+Rebase ühistu	865	59.45232	25.60529
+Rebase ühistu 1	865	59.45285	25.60380
+Rebase ühistu 10	865	59.45249	25.60676
+Rebase ühistu 11	865	59.45245	25.60610
+Rebase ühistu 12	865	59.45253	25.60546
+Rebase ühistu 13	865	59.45235	25.60502
+Rebase ühistu 14	865	59.45236	25.60445
+Rebase ühistu 15	865	59.45288	25.60451
+Rebase ühistu 16	865	59.45273	25.60504
+Rebase ühistu 2	865	59.45252	25.60376
+Rebase ühistu 3	865	59.45226	25.60379
+Rebase ühistu 4	865	59.45198	25.60446
+Rebase ühistu 5	865	59.45199	25.60455
+Rebase ühistu 6	865	59.45201	25.60542
+Rebase ühistu 7	865	59.45181	25.60626
+Rebase ühistu 8	865	59.45192	25.60673
+Rebase ühistu 9	865	59.45220	25.60684
+Reiu ühendustee	1086	58.30180	24.60898
+Ristiku ühismaa	1674	58.36399	25.64477
+Sanga ühistu	1635	58.37554	24.15164
+Sanga ühistu 10	1635	58.37438	24.15262
+Sanga ühistu 11	1635	58.37438	24.15217
+Sanga ühistu 12	1635	58.37441	24.15169
+Sanga ühistu 13	1635	58.37445	24.15122
+Sanga ühistu 14	1635	58.37448	24.15076
+Sanga ühistu 15	1635	58.37479	24.15135
+Sanga ühistu 16	1635	58.37503	24.15117
+Sanga ühistu 17	1635	58.37526	24.15154
+Sanga ühistu 18	1635	58.37549	24.15146
+Sanga ühistu 19	1635	58.37561	24.15112
+Sanga ühistu 2	1635	58.37649	24.15336
+Sanga ühistu 20	1635	58.37558	24.15055
+Sanga ühistu 21	1635	58.37561	24.15020
+Sanga ühistu 22	1635	58.37566	24.15242
+Sanga ühistu 23	1635	58.37583	24.15197
+Sanga ühistu 24	1635	58.37590	24.15159
+Sanga ühistu 25	1635	58.37585	24.15126
+Sanga ühistu 26	1635	58.37603	24.15082
+Sanga ühistu 27	1635	58.37609	24.15045
+Sanga ühistu 28	1635	58.37616	24.15007
+Sanga ühistu 29	1635	58.37622	24.14973
+Sanga ühistu 3	1635	58.37621	24.15310
+Sanga ühistu 4	1635	58.37580	24.15308
+Sanga ühistu 5	1635	58.37559	24.15281
+Sanga ühistu 6	1635	58.37534	24.15274
+Sanga ühistu 7	1635	58.37518	24.15272
+Sanga ühistu 8	1635	58.37491	24.15255
+Sanga ühistu 9	1635	58.37472	24.15252
+Siesta ühistu	1980	58.41619	24.24455
+Siesta ühistu 1	1980	58.41569	24.24586
+Siesta ühistu 2	1980	58.41574	24.24502
+Siesta ühistu 2/1	1980	58.41594	24.24546
+Siesta ühistu 2/2	1980	58.41570	24.24503
+Siesta ühistu 3	1980	58.41600	24.24472
+Siesta ühistu 4	1980	58.41621	24.24449
+Siesta ühistu 5	1980	58.41616	24.24382
+Siesta ühistu 6	1980	58.41637	24.24348
+Siesta ühistu 7	1980	58.41682	24.24335
+Signaali ühistu	1635	58.37854	24.14862
+Signaali ühistu 13	1635	58.37920	24.14874
+Signaali ühistu 15	1635	58.37860	24.14858
+Signaali ühistu 16	1635	58.37825	24.14879
+Signaali ühistu 17	1635	58.37800	24.14877
+Signaali ühistu 18	1635	58.37778	24.14862
+Signaali ühistu 2	1635	58.37792	24.14808
+Signaali ühistu 21	1635	58.37935	24.14926
+Signaali ühistu 22	1635	58.37901	24.14935
+Signaali ühistu 23	1635	58.37872	24.14936
+Signaali ühistu 4	1635	58.37865	24.14822
+Signaali ühistu 6	1635	58.37976	24.14859
+Suur-Kaliküla ühistu	201	59.50516	26.45794
+Suur-Kaliküla ühistu 1	201	59.50660	26.45708
+Suur-Kaliküla ühistu 10	201	59.50587	26.45845
+Suur-Kaliküla ühistu 11	201	59.50603	26.45813
+Suur-Kaliküla ühistu 12	201	59.50599	26.45777
+Suur-Kaliküla ühistu 13	201	59.50612	26.45749
+Suur-Kaliküla ühistu 14	201	59.50631	26.45677
+Suur-Kaliküla ühistu 15	201	59.50607	26.45631
+Suur-Kaliküla ühistu 15/1	201	59.50613	26.45653
+Suur-Kaliküla ühistu 16	201	59.50595	26.45681
+Suur-Kaliküla ühistu 17	201	59.50595	26.45734
+Suur-Kaliküla ühistu 18	201	59.50579	26.45610
+Suur-Kaliküla ühistu 19	201	59.50570	26.45669
+Suur-Kaliküla ühistu 2	201	59.50637	26.45745
+Suur-Kaliküla ühistu 20	201	59.50569	26.45704
+Suur-Kaliküla ühistu 21	201	59.50565	26.45732
+Suur-Kaliküla ühistu 22	201	59.50565	26.45782
+Suur-Kaliküla ühistu 22/1	201	59.50571	26.45766
+Suur-Kaliküla ühistu 23	201	59.50568	26.45814
+Suur-Kaliküla ühistu 24	201	59.50556	26.45823
+Suur-Kaliküla ühistu 25	201	59.50547	26.45875
+Suur-Kaliküla ühistu 26	201	59.50546	26.45909
+Suur-Kaliküla ühistu 27	201	59.50536	26.45924
+Suur-Kaliküla ühistu 28	201	59.50534	26.45950
+Suur-Kaliküla ühistu 29	201	59.50542	26.45982
+Suur-Kaliküla ühistu 3	201	59.50634	26.45799
+Suur-Kaliküla ühistu 30	201	59.50539	26.46025
+Suur-Kaliküla ühistu 31	201	59.50530	26.46046
+Suur-Kaliküla ühistu 32	201	59.50499	26.45970
+Suur-Kaliküla ühistu 33	201	59.50505	26.45932
+Suur-Kaliküla ühistu 34	201	59.50511	26.45910
+Suur-Kaliküla ühistu 35	201	59.50524	26.45850
+Suur-Kaliküla ühistu 36	201	59.50509	26.45828
+Suur-Kaliküla ühistu 37	201	59.50526	26.45805
+Suur-Kaliküla ühistu 38	201	59.50536	26.45725
+Suur-Kaliküla ühistu 39	201	59.50545	26.45689
+Suur-Kaliküla ühistu 4	201	59.50623	26.45761
+Suur-Kaliküla ühistu 40	201	59.50555	26.45647
+Suur-Kaliküla ühistu 41	201	59.50521	26.45636
+Suur-Kaliküla ühistu 42	201	59.50519	26.45683
+Suur-Kaliküla ühistu 43	201	59.50510	26.45706
+Suur-Kaliküla ühistu 44	201	59.50489	26.45853
+Suur-Kaliküla ühistu 45	201	59.50481	26.45916
+Suur-Kaliküla ühistu 46	201	59.50449	26.45990
+Suur-Kaliküla ühistu 47	201	59.50466	26.45951
+Suur-Kaliküla ühistu 48	201	59.50458	26.45925
+Suur-Kaliküla ühistu 49	201	59.50463	26.45889
+Suur-Kaliküla ühistu 49a	201	59.50467	26.45861
+Suur-Kaliküla ühistu 5	201	59.50621	26.45844
+Suur-Kaliküla ühistu 50	201	59.50482	26.45825
+Suur-Kaliküla ühistu 51	201	59.50493	26.45757
+Suur-Kaliküla ühistu 52	201	59.50496	26.45736
+Suur-Kaliküla ühistu 53	201	59.50498	26.45702
+Suur-Kaliküla ühistu 54	201	59.50492	26.45670
+Suur-Kaliküla ühistu 55	201	59.50508	26.45635
+Suur-Kaliküla ühistu 56	201	59.50444	26.45609
+Suur-Kaliküla ühistu 57	201	59.50431	26.45630
+Suur-Kaliküla ühistu 58	201	59.50439	26.45654
+Suur-Kaliküla ühistu 59	201	59.50430	26.45670
+Suur-Kaliküla ühistu 6	201	59.50619	26.45815
+Suur-Kaliküla ühistu 60	201	59.50426	26.45689
+Suur-Kaliküla ühistu 61	201	59.50398	26.45695
+Suur-Kaliküla ühistu 62	201	59.50411	26.45723
+Suur-Kaliküla ühistu 63	201	59.50421	26.45747
+Suur-Kaliküla ühistu 64	201	59.50421	26.45766
+Suur-Kaliküla ühistu 65	201	59.50421	26.45785
+Suur-Kaliküla ühistu 66	201	59.50420	26.45811
+Suur-Kaliküla ühistu 67	201	59.50405	26.45827
+Suur-Kaliküla ühistu 68	201	59.50416	26.45868
+Suur-Kaliküla ühistu 69	201	59.50423	26.45900
+Suur-Kaliküla ühistu 7	201	59.50606	26.45888
+Suur-Kaliküla ühistu 70	201	59.50427	26.45917
+Suur-Kaliküla ühistu 71	201	59.50408	26.45932
+Suur-Kaliküla ühistu 72	201	59.50404	26.45981
+Suur-Kaliküla ühistu 73	201	59.50461	26.46094
+Suur-Kaliküla ühistu 74	201	59.50438	26.46121
+Suur-Kaliküla ühistu 75	201	59.50442	26.46171
+Suur-Kaliküla ühistu 76	201	59.50410	26.46158
+Suur-Kaliküla ühistu 77	201	59.50429	26.46105
+Suur-Kaliküla ühistu 78	201	59.50428	26.46032
+Suur-Kaliküla ühistu 79	201	59.50473	26.45993
+Suur-Kaliküla ühistu 8	201	59.50580	26.45916
+Suur-Kaliküla ühistu 80	201	59.50370	26.46033
+Suur-Kaliküla ühistu 81	201	59.50376	26.46134
+Suur-Kaliküla ühistu 9	201	59.50564	26.45944
+Suur-Uhtmäe	644	59.36179	24.55325
+Tabu ühistu	1635	58.37359	24.16275
+Tabu ühistu 1	1635	58.37358	24.16431
+Tabu ühistu 10	1635	58.37204	24.16469
+Tabu ühistu 11	1635	58.37312	24.16298
+Tabu ühistu 12	1635	58.37284	24.16313
+Tabu ühistu 13	1635	58.37263	24.16331
+Tabu ühistu 14	1635	58.37243	24.16338
+Tabu ühistu 15	1635	58.37222	24.16380
+Tabu ühistu 16	1635	58.37199	24.16404
+Tabu ühistu 17	1635	58.37320	24.16173
+Tabu ühistu 18	1635	58.37272	24.16232
+Tabu ühistu 19	1635	58.37247	24.16272
+Tabu ühistu 2	1635	58.37312	24.16448
+Tabu ühistu 20	1635	58.37211	24.16298
+Tabu ühistu 21	1635	58.37175	24.16275
+Tabu ühistu 22	1635	58.37289	24.16155
+Tabu ühistu 23	1635	58.37255	24.16164
+Tabu ühistu 24	1635	58.37278	24.16110
+Tabu ühistu 25	1635	58.37218	24.16157
+Tabu ühistu 26	1635	58.37298	24.15991
+Tabu ühistu 27	1635	58.37241	24.16103
+Tabu ühistu 3	1635	58.37273	24.16458
+Tabu ühistu 4	1635	58.37265	24.16477
+Tabu ühistu 5	1635	58.37207	24.16517
+Tabu ühistu 6	1635	58.37324	24.16360
+Tabu ühistu 7	1635	58.37304	24.16388
+Tabu ühistu 8	1635	58.37281	24.16406
+Tabu ühistu 9	1635	58.37250	24.16419
+Tagalautri ühendustee	2873	58.80030	22.85193
+Tamme ühistu	865	59.45589	25.59824
+Tamme ühistu 1	865	59.45516	25.59939
+Tamme ühistu 10	865	59.45602	25.59768
+Tamme ühistu 11	865	59.45588	25.59714
+Tamme ühistu 12	865	59.45556	25.59721
+Tamme ühistu 13	865	59.45567	25.59793
+Tamme ühistu 14	865	59.45533	25.59813
+Tamme ühistu 15	865	59.45524	25.59726
+Tamme ühistu 16	865	59.45487	25.59738
+Tamme ühistu 16a	865	59.45478	25.59684
+Tamme ühistu 17	865	59.45509	25.59785
+Tamme ühistu 18	865	59.45504	25.59833
+Tamme ühistu 2	865	59.45541	25.59917
+Tamme ühistu 3	865	59.45553	25.59894
+Tamme ühistu 4	865	59.45587	25.59882
+Tamme ühistu 4/1	865	59.45596	25.59901
+Tamme ühistu 5	865	59.45604	25.59869
+Tamme ühistu 5/1	865	59.45618	25.59868
+Tamme ühistu 6	865	59.45636	25.59842
+Tamme ühistu 7	865	59.45663	25.59770
+Tamme ühistu 8	865	59.45636	25.59675
+Tamme ühistu 9	865	59.45628	25.59748
+Tormi ühistu	1634	58.30147	24.27613
+Tormi ühistu 1	1634	58.30294	24.27637
+Tormi ühistu 10	1634	58.30011	24.27548
+Tormi ühistu 10/1	1634	58.30017	24.27557
+Tormi ühistu 2	1634	58.30267	24.27614
+Tormi ühistu 3	1634	58.30243	24.27635
+Tormi ühistu 4	1634	58.30213	24.27613
+Tormi ühistu 5	1634	58.30185	24.27639
+Tormi ühistu 6	1634	58.30148	24.27576
+Tormi ühistu 7	1634	58.30124	24.27594
+Tormi ühistu 8	1634	58.30086	24.27559
+Tormi ühistu 9	1634	58.30052	24.27552
+Tülivere ühistu	2142	59.49313	25.45129
+Tülivere ühistu 1	2142	59.49392	25.45543
+Tülivere ühistu 10	2142	59.49212	25.45033
+Tülivere ühistu 11	2142	59.49254	25.44962
+Tülivere ühistu 12	2142	59.49273	25.45034
+Tülivere ühistu 13	2142	59.49289	25.45100
+Tülivere ühistu 14	2142	59.49272	25.44919
+Tülivere ühistu 15	2142	59.49307	25.44915
+Tülivere ühistu 16	2142	59.49371	25.45111
+Tülivere ühistu 17	2142	59.49370	25.45198
+Tülivere ühistu 17/1	2142	59.49379	25.45172
+Tülivere ühistu 17a	2142	59.49425	25.45120
+Tülivere ühistu 18	2142	59.49342	25.45042
+Tülivere ühistu 19	2142	59.49384	25.45056
+Tülivere ühistu 2	2142	59.49363	25.45463
+Tülivere ühistu 20	2142	59.49411	25.45037
+Tülivere ühistu 20/2	2142	59.49420	25.45072
+Tülivere ühistu 21	2142	59.49379	25.44960
+Tülivere ühistu 22	2142	59.49353	25.44887
+Tülivere ühistu 23	2142	59.49349	25.44891
+Tülivere ühistu 24	2142	59.49330	25.44882
+Tülivere ühistu 25	2142	59.49341	25.44810
+Tülivere ühistu 26	2142	59.49216	25.44922
+Tülivere ühistu 27	2142	59.49293	25.45368
+Tülivere ühistu 28	2142	59.49196	25.44961
+Tülivere ühistu 3	2142	59.49346	25.45395
+Tülivere ühistu 4	2142	59.49332	25.45334
+Tülivere ühistu 5	2142	59.49315	25.45268
+Tülivere ühistu 6	2142	59.49279	25.45240
+Tülivere ühistu 7	2142	59.49280	25.45185
+Tülivere ühistu 8	2142	59.49261	25.45135
+Tülivere ühistu 9	2142	59.49230	25.45101
+Uha	1589	58.91056	22.54853
+Uha	2646	57.92476	26.84295
+Uha	3248	58.85718	23.51234
+Uha	3299	59.01394	26.98308
+Uha	3436	58.93052	22.48790
+Uha	3859	58.72168	22.59187
+Uha	4279	57.93305	26.79383
+Uha	4455	58.96526	22.52028
+Uha alajaam	4279	57.93547	26.80431
+Uha sigala	4279	57.93642	26.80380
+Uha-Sepa	1121	58.84455	22.70017
+Uha/1	3248	58.85732	23.51200
+Uhaku	335	59.36925	27.00885
+Uhaku	390	59.36741	27.02926
+Uhamaa	3248	58.85666	23.51295
+Uhametsa	1995	58.23839	27.23235
+Uhametsa	212	58.62923	23.66319
+Uhametsa	3248	58.85522	23.51285
+Uhanurga	3248	58.85591	23.51533
+Uhapõllu	4279	57.93446	26.80660
+Uharanna	3248	58.85573	23.51462
+Uhari	2949	58.62273	22.57472
+Uhari	3618	58.70412	22.50562
+Uhari	3859	58.73727	22.57046
+Uhari	914	58.70281	22.58296
+Uhari/1	2949	58.62284	22.57400
+Uharimetsa	914	58.70387	22.57780
+Uharipõllu	914	58.70471	22.57384
+Uhase	3447	59.10184	27.13051
+Uhe	1812	58.43933	22.43932
+Uhe	2318	59.54490	26.11829
+Uhe	3702	59.03148	26.29143
+Uheka	1151	58.35780	24.77601
+Uheka	1517	58.41790	24.69195
+Uhekraavi	3059	59.22094	27.32926
+Uhemetsa	2016	59.28033	27.54053
+Uheristi	2811	58.46246	22.71699
+Uhesaare	3059	59.19646	27.29634
+Uheti	1973	58.35282	23.81291
+Uheti	620	58.28391	24.25263
+Uheva	2104	59.21693	24.50771
+Uheva	2477	59.28154	25.20909
+Uheva	2905	58.61506	23.87598
+Uhhuu	3324	58.49545	26.89446
+Uhi	633	59.61503	25.50192
+Uhi-Alberti	633	59.61257	25.50015
+Uhi-Alberti/1	633	59.61181	25.49966
+Uhi-Juhani	633	59.61076	25.50031
+Uhimetsa	633	59.61114	25.51544
+Uhimäe	2456	57.74005	26.29489
+Uhitõnu	633	59.61133	25.50035
+Uhja tee	2562	58.71604	24.33114
+Uhke	4354	58.96638	22.59105
+Uhke-Antsu	3073	58.42032	22.74519
+Uhkesauna	636	59.28802	24.44854
+Uhkme	602	58.82171	25.46194
+Uhlota	2594	58.03918	24.81280
+Uhmado	3837	58.69903	26.66346
+Uhmadopõllu	3837	58.70502	26.66937
+Uhmardopõllu	1713	58.66626	26.71477
+Uhmardu kalmistu	1807	58.61737	26.76905
+Uhmardu tee 1	1378	58.61208	26.74338
+Uhmardu tee 11	1378	58.61284	26.74541
+Uhmardu tee 13	1378	58.61367	26.74458
+Uhmardu tee 15	1378	58.61360	26.74663
+Uhmardu tee 3	1378	58.61225	26.74231
+Uhmardu tee 4	1378	58.61150	26.74458
+Uhmardu tee 6	1378	58.61208	26.74705
+Uhmardu tee 9	1378	58.61309	26.74473
+Uhmata	1807	58.63547	26.76548
+Uhmatu	1807	58.63357	26.76677
+Uhmri	1570	58.96658	25.59505
+Uhmri	1807	58.62420	26.77149
+Uhmri põld	1570	58.96589	25.59804
+Uhta	4091	58.84827	24.44006
+Uhta	4275	58.87315	24.54840
+Uhtamäe	2309	58.85587	24.43615
+Uhtamäe	4091	58.85196	24.44077
+Uhte	3398	58.60370	23.10379
+Uhti	2184	58.29766	26.63384
+Uhti haljasala P1	591	58.28700	26.71519
+Uhti haljasala P2	591	58.28616	26.71500
+Uhti haljasala P3	591	58.28587	26.71435
+Uhti haljasala P4	591	58.28668	26.71593
+Uhti haljasala P5	591	58.28638	26.71416
+Uhti haljasala P6	591	58.28750	26.71630
+Uhti haljasala P7	591	58.28658	26.71645
+Uhti haljasala P8	591	58.28640	26.71762
+Uhti haljasala P9	591	58.28632	26.71774
+Uhtijaama tee	591	58.28966	26.72697
+Uhtju looduskaitseala 1	432	59.67688	26.51080
+Uhtju looduskaitseala 2	432	59.65449	26.53632
+Uhtju tulepaak 42	432	59.67700	26.51117
+Uhtjärve-Kuldre tee L1	788	57.89135	26.52471
+Uhtjärve-Kuldre tee L3	788	57.89117	26.51041
+Uhtme	1721	58.77272	27.00791
+Uhtna	1808	59.39129	26.55858
+Uhtna	2710	59.32821	26.75808
+Uhtna metsavahi tee	1808	59.38333	26.57465
+Uhtna-Muru tee	2722	59.38243	26.54790
+Uhtna-Varudi tee	2341	59.40409	26.59008
+Uhtnõva	3224	57.74648	26.40326
+Uhtoru	1296	58.26032	26.50717
+Uhtoru	14	59.38826	24.31241
+Uhtre	3269	58.71523	22.51906
+Uhtu	4588	57.74948	26.79975
+Uhtumetsa	2889	59.19247	24.94531
+Uhuru	2106	58.49042	24.16232
+Undva ühisrand	2083	58.50781	21.95784
+Urumarja ühismaa	629	59.24918	24.64001
+Uue-Uheka	1517	58.40632	24.70259
+Vana-Uheva	2477	59.28317	25.20940
+Vatslanurme ühismaa	587	59.39570	24.53038
+Vatslaoru ühismaa 1	587	59.39843	24.53254
+Vatslaoru ühismaa 2	587	59.39835	24.53408
+Vatslaoru ühismaa 3	587	59.39659	24.53618
+Vatslaserva ühismaa 1	587	59.39481	24.54091
+Vatslaserva ühismaa 2	587	59.39433	24.54083
+Vatslaserva ühismaa 3	587	59.39571	24.53962
+Vatslaveere ühismaa	587	59.39509	24.53550
+Vilja ühismaa	587	59.39723	24.54069
+Väike-Uha	625	57.95028	26.81923
+Väike-Uhtmäe	644	59.36201	24.55214
+Õuna ühistu	141	58.34234	22.45220
+Õuna ühistu 1	141	58.34276	22.45095
+Õuna ühistu 10	141	58.34250	22.45201
+Õuna ühistu 11	141	58.34221	22.45239
+Õuna ühistu 12	141	58.34179	22.45238
+Õuna ühistu 13	141	58.34294	22.45226
+Õuna ühistu 14	141	58.34257	22.45244
+Õuna ühistu 15	141	58.34208	22.45284
+Õuna ühistu 16	141	58.34183	22.45280
+Õuna ühistu 17	141	58.34301	22.45269
+Õuna ühistu 17a	141	58.34256	22.45036
+Õuna ühistu 18	141	58.34263	22.45287
+Õuna ühistu 19	141	58.34226	22.45306
+Õuna ühistu 1a	141	58.34274	22.45028
+Õuna ühistu 2	141	58.34238	22.45113
+Õuna ühistu 20	141	58.34187	22.45314
+Õuna ühistu 21	141	58.34190	22.45336
+Õuna ühistu 22	141	58.34307	22.45312
+Õuna ühistu 23	141	58.34273	22.45322
+Õuna ühistu 24	141	58.34232	22.45349
+Õuna ühistu 24a	141	58.34185	22.45080
+Õuna ühistu 25	141	58.34195	22.45368
+Õuna ühistu 26	141	58.34312	22.45356
+Õuna ühistu 27	141	58.34275	22.45374
+Õuna ühistu 28	141	58.34238	22.45392
+Õuna ühistu 29	141	58.34200	22.45411
+Õuna ühistu 2a	141	58.34229	22.45052
+Õuna ühistu 3	141	58.34201	22.45131
+Õuna ühistu 3a	141	58.34203	22.45071
+Õuna ühistu 4	141	58.34166	22.45149
+Õuna ühistu 4a	141	58.34153	22.45099
+Õuna ühistu 5	141	58.34282	22.45139
+Õuna ühistu 6	141	58.34234	22.45185
+Õuna ühistu 7	141	58.34207	22.45176
+Õuna ühistu 8	141	58.34173	22.45193
+Õuna ühistu 8a	141	58.34172	22.45088
+Õuna ühistu 9	141	58.34288	22.45183
+Õuna ühistu T1	141	58.34156	22.45223
+Ühekonna	721	59.28923	27.87163
+Üheksale	2403	58.59390	26.29603
+Üheksavägise tee 1	50	59.47318	24.89112
+Üheksavägise tee 2	50	59.47289	24.88939
+Üheksavägise tee 3	50	59.47289	24.88939
+Üheksavägise tee 4	50	59.47289	24.88939
+Üheksavägise tee 5	50	59.47289	24.88939
+Üheksavägise tee 6	50	59.47289	24.88939
+Ühendi	394	59.16072	26.25567
+Ühenduse	1116	58.36859	26.67365
+Ühenduse	1852	59.15970	24.69831
+Ühenduse	2899	59.47819	26.09967
+Ühenduse alajaam	1101	58.83160	22.62700
+Ühendusesoometsa	789	57.95968	26.10843
+Ühendustee	82	59.30311	24.40352
+Ühendustee lõik 1	3964	57.84920	27.52441
+Ühendustee lõik 10	3082	57.83743	27.52359
+Ühendustee lõik 11	3082	57.83655	27.52541
+Ühendustee lõik 12	3082	57.83599	27.52701
+Ühendustee lõik 13	3082	57.83547	27.53000
+Ühendustee lõik 2	3082	57.84680	27.52284
+Ühendustee lõik 3	3082	57.84639	27.52201
+Ühendustee lõik 4	3082	57.84590	27.52133
+Ühendustee lõik 5	3082	57.84501	27.52106
+Ühendustee lõik 6	3082	57.84498	27.52046
+Ühendustee lõik 7	3082	57.84077	27.52053
+Ühendustee lõik 8	3082	57.84108	27.51983
+Ühendustee lõik 9	3082	57.83841	27.52191
+Ühepäeva	4375	59.08786	25.78841
+Ühesuppe	3032	59.54475	26.61862
+Ühis-Veidi	3915	58.21959	26.18103
+Ühisaiamaa	407	59.34514	26.85149
+Ühise	1387	59.53626	25.14725
+Ühise	330	57.88050	26.82617
+Ühise	4223	57.78240	27.48526
+Ühise	625	57.95477	26.82067
+Ühiselu AÜ	600	59.20826	24.33717
+Ühiselu AÜ 1	600	59.20862	24.33794
+Ühiselu AÜ 10	600	59.20778	24.33706
+Ühiselu AÜ 10a	600	59.20821	24.33645
+Ühiselu AÜ 11	600	59.20745	24.33677
+Ühiselu AÜ 11a	600	59.20809	24.33645
+Ühiselu AÜ 12	600	59.20772	24.33666
+Ühiselu AÜ 2	600	59.20865	24.33741
+Ühiselu AÜ 3	600	59.20873	24.33703
+Ühiselu AÜ 4	600	59.20891	24.33664
+Ühiselu AÜ 5	600	59.20864	24.33647
+Ühiselu AÜ 6	600	59.20824	24.33704
+Ühiselu AÜ 7	600	59.20830	24.33745
+Ühiselu AÜ 8	600	59.20808	24.33730
+Ühiselu AÜ 8a	600	59.20847	24.33647
+Ühiselu AÜ 9	600	59.20799	24.33694
+Ühiselu AÜ 9a	600	59.20834	24.33644
+Ühiselu AÜ 9b	600	59.20787	24.33732
+Ühisemaa	1234	57.90043	27.55060
+Ühishaua	1569	57.98039	22.05338
+Ühishaud	3441	57.94722	26.37355
+Ühisjõu	2545	59.09259	25.68410
+Ühisköögiviljamaa	2915	59.37049	26.99470
+Ühislauda	1084	58.58195	24.16150
+Ühislauda	1478	58.47692	24.32510
+Ühislauda	1947	58.19518	24.76675
+Ühislauda	1954	58.15306	24.88899
+Ühislauda	2068	58.91390	24.16451
+Ühislauda	213	58.03969	24.86122
+Ühislauda	2200	59.11659	24.84572
+Ühislauda	2545	59.09213	25.68081
+Ühislauda	2687	58.16194	25.44605
+Ühislauda	4002	58.74102	26.45792
+Ühislauda	577	58.91577	24.29879
+Ühismaa	1065	59.32200	26.34337
+Ühismaa	3136	57.78262	27.41038
+Ühismaa	3479	58.79956	26.92416
+Ühismaa	4038	57.70594	27.05932
+Ühismaa	4283	57.83924	27.59304
+Ühismaa	434	58.65246	26.60270
+Ühismaa	86	58.78095	25.71984
+Ühismaa	88	58.79303	25.80646
+Ühismeele	1198	59.12917	24.61379
+Ühismetsa	259	58.03113	26.48382
+Ühismetsa	3136	57.78155	27.41700
+Ühispeenramaa	407	59.34581	26.84760
+Ühispuhkuse vkt	166	59.38837	24.21804
+Ühispõllu	1526	59.39050	24.95860
+Ühispõllu	3946	58.70191	25.89346
+Ühispõllu	60	59.29426	24.94120
+Ühispõllu	758	58.67714	26.28583
+Ühisranna	1018	57.94015	22.10708
+Ühistee	1235	58.78335	26.93526
+Ühistu	1043	58.41577	22.75456
+Ühistu	1254	58.40813	22.69485
+Ühistu	2164	58.34726	22.69397
+Ühistu	3073	58.41459	22.69735
+Ühistu	3132	58.61331	22.91744
+Ühistu	3413	58.36517	22.66276
+Ühistu	4506	58.43535	22.46903
+Ühistu	79	58.37084	22.69534
+Ühistu	84	58.31241	22.58524
+Ühistu tee	1292	59.34477	24.91653
+Ühistu tee	671	58.87277	23.49614
+Ühistu tee	823	58.65996	25.03261
+Ühistu tee	883	59.40680	27.59555
+Ühistu tee 1	1292	59.34341	24.91172
+Ühistu tee 1	883	59.40711	27.59472
+Ühistu tee 10	1292	59.34471	24.91944
+Ühistu tee 10	823	58.65929	25.03188
+Ühistu tee 12	1292	59.34493	24.92060
+Ühistu tee 12	823	58.65944	25.03191
+Ühistu tee 14	1292	59.34519	24.92056
+Ühistu tee 14	823	58.65959	25.03195
+Ühistu tee 16	1292	59.34557	24.92044
+Ühistu tee 16	823	58.65974	25.03199
+Ühistu tee 17	1292	59.34674	24.91837
+Ühistu tee 18	1292	59.34644	24.92004
+Ühistu tee 18	823	58.65989	25.03202
+Ühistu tee 19	1292	59.34696	24.91821
+Ühistu tee 2	823	58.65869	25.03174
+Ühistu tee 20	1292	59.34689	24.91908
+Ühistu tee 20	823	58.66005	25.03206
+Ühistu tee 21	1292	59.34708	24.91780
+Ühistu tee 22	1292	59.34711	24.91880
+Ühistu tee 22	823	58.66024	25.03171
+Ühistu tee 23	1292	59.34730	24.91760
+Ühistu tee 24	1292	59.34727	24.91874
+Ühistu tee 24	823	58.66035	25.03206
+Ühistu tee 25	1292	59.34709	24.91707
+Ühistu tee 26	1292	59.34755	24.91801
+Ühistu tee 26	823	58.66048	25.03206
+Ühistu tee 27	1292	59.34693	24.91686
+Ühistu tee 28	1292	59.34775	24.91797
+Ühistu tee 28	823	58.66061	25.03205
+Ühistu tee 29	1292	59.34680	24.91739
+Ühistu tee 3	1292	59.34391	24.91262
+Ühistu tee 3	883	59.40748	27.59471
+Ühistu tee 30	1292	59.34784	24.91739
+Ühistu tee 30	823	58.66076	25.03238
+Ühistu tee 31	1292	59.34669	24.91785
+Ühistu tee 32	1292	59.34799	24.91708
+Ühistu tee 32	823	58.66100	25.03243
+Ühistu tee 34	1292	59.34816	24.91676
+Ühistu tee 34	823	58.66120	25.03213
+Ühistu tee 36	1292	59.34791	24.91623
+Ühistu tee 36	823	58.66134	25.03223
+Ühistu tee 38	1292	59.34769	24.91686
+Ühistu tee 4	823	58.65884	25.03177
+Ühistu tee 42	1292	59.34752	24.91701
+Ühistu tee 44	1292	59.34736	24.91663
+Ühistu tee 46	1292	59.34740	24.91587
+Ühistu tee 48	1292	59.34715	24.91595
+Ühistu tee 48a	1292	59.34750	24.91565
+Ühistu tee 5	1292	59.34432	24.91340
+Ühistu tee 50	1292	59.34732	24.91494
+Ühistu tee 52	1292	59.34712	24.91508
+Ühistu tee 54	1292	59.34697	24.91547
+Ühistu tee 56	1292	59.34687	24.91564
+Ühistu tee 58	1292	59.34671	24.91610
+Ühistu tee 6	1292	59.34346	24.91583
+Ühistu tee 6	823	58.65899	25.03181
+Ühistu tee 60	1292	59.34667	24.91664
+Ühistu tee 62	1292	59.34646	24.91725
+Ühistu tee 64	1292	59.34635	24.91784
+Ühistu tee 8	1292	59.34417	24.91949
+Ühistu tee 8	823	58.65914	25.03184
+Ühistu tee 8a	1292	59.34426	24.91994
+Ühistu tee L1	1292	59.34720	24.91695
+Ühistu tee L2	1292	59.34455	24.91885
+Ühistute tee	1841	59.21983	24.69427
+Ühistute tee	305	59.21733	24.68535
+Ühisvälja	4223	57.78420	27.48246
+Ühisvälja	919	57.79066	27.48855
+Ühmassaare	1284	58.59316	25.79510
+Ühtla	685	59.00594	25.58515
+Ühtlase	1007	59.47857	25.12651
+Ühtlase	57	59.45716	25.12547
+Ühtlase-Sepa	57	59.45682	25.12505
+Ühtri peatus	3860	58.81946	22.63320
+Ühtsuse alajaam	87	59.35313	25.33940

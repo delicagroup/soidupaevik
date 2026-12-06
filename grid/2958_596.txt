@@ -1,0 +1,8 @@
+Vihterpalu metskond 130	1577	59.17994	23.87964
+Vihterpalu metskond 131	1577	59.17912	23.85471
+Vihterpalu metskond 132	1577	59.17560	23.86540
+Vihterpalu metskond 187	1577	59.17679	23.85744
+Vihterpalu metskond 194	1577	59.17327	23.86967
+Vihterpalu metskond 49	1577	59.17712	23.87873
+Elisabeti	1577	59.17902	23.87865
+Suursoo maastikukaitseala 26	1577	59.17039	23.87745

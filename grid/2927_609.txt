@@ -1,0 +1,3 @@
+Audru metskond 57	3363	58.54319	24.37452
+Audru metskond 59	3363	58.54666	24.39755
+Audru metskond 60	3363	58.55200	24.38626

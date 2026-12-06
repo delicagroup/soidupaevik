@@ -1,0 +1,5 @@
+Agusalu looduskaitseala 17	2220	59.07979	27.63598
+Agusalu looduskaitseala 19	643	59.06197	27.60512
+Permisküla metskond 22	2220	59.06594	27.63112
+Permisküla metskond 84	2220	59.07757	27.60081
+Väljaotsa	2220	59.06556	27.61410

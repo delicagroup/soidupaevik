@@ -1,0 +1,2 @@
+Uhtju tulepaak 42	432	59.67700	26.51117
+Uhtju looduskaitseala 1	432	59.67688	26.51080

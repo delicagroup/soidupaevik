@@ -1,0 +1,5 @@
+Metsalu	1577	59.17137	23.96200
+Vihterpalu metskond 12	1577	59.16832	23.98444
+Vihterpalu metskond 201	1577	59.16507	23.96361
+Vihterpalu metskond 202	1577	59.17461	23.96105
+Vihterpalu metskond 77	1577	59.17280	23.97252

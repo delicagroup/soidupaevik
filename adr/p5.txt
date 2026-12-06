@@ -1,0 +1,20 @@
+Ahtme haljasala P5	1091	59.30627	27.45882
+Ahtme park P5	1091	59.32563	27.41928
+Aleviku haljasala P5	531	58.33483	23.98898
+Betooni haljasala P5	198	59.34123	27.29220
+Koreli park P5	311	57.84388	27.00966
+Käva haljasala P5	117	59.38096	27.27821
+Lehe haljasala P5	796	59.39358	27.34699
+Metsapargi haljasala P5	117	59.41267	27.29067
+Olevi haljasala P5	117	59.40133	27.26856
+Päikese haljasala P5	117	59.37702	27.28266
+Põhja haljasala P5	796	59.39952	27.35166
+Rahvapark P5	117	59.39830	27.27398
+Rannapark P5	255	58.37594	24.49520
+Raudtee park P5	809	58.40684	24.66594
+Tõrvandi haljasala P5	234	58.32479	26.70387
+Uhti haljasala P5	591	58.28638	26.71416
+Ujula park P5	3226	58.88928	25.58461
+Uus-Tehase haljasala P5	117	59.41455	27.27102
+Valli haljasala P5	198	59.33816	27.27585
+Ülase haljasala P5	198	59.33630	27.30161

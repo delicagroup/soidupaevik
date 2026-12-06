@@ -1,0 +1,13 @@
+Turva	1192	58.41513	26.16140
+Kupu sihtkaitsevöönd	2827	58.40913	26.19327
+Melgi	1192	58.41150	26.18440
+Kõnsi	1192	58.41500	26.16191
+Esko-Vihu	1192	58.41394	26.16348
+Alam-Pedja looduskaitseala 119	1192	58.40555	26.16252
+Alam-Pedja looduskaitseala 127	2827	58.40355	26.19619
+Alam-Pedja looduskaitseala 34	1192	58.41484	26.16251
+Alam-Pedja looduskaitseala 38	1192	58.41399	26.16610
+Alam-Pedja looduskaitseala 39	1192	58.41849	26.18063
+Alam-Pedja looduskaitseala 6	2565	58.41571	26.18676
+Soidla	1192	58.41522	26.16101
+Jaagumetsa	1192	58.41448	26.17674

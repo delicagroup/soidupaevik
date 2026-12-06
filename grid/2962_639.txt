@@ -1,0 +1,4 @@
+Loobu metskond 246	2719	59.25080	25.58483
+Loobu metskond 32	2719	59.25630	25.57805
+Kõrvemaa maastikukaitseala 40	1545	59.24973	25.56185
+Kõrvemaa maastikukaitseala 58	1545	59.24090	25.57818

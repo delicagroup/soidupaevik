@@ -1,0 +1,5 @@
+Vilsandi rahvuspark 30	648	58.34118	21.94729
+Vilsandi rahvuspark 31	648	58.35097	21.94259
+Punasekivirahu	648	58.35081	21.95402
+Umalakoti	648	58.34940	21.92554
+Käkirahu	648	58.35645	21.93105

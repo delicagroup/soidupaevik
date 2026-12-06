@@ -1,0 +1,506 @@
+*Vanaküla / Gambyn	4681	59.10771	23.62726
+6540448 Garaazi tee	1730	58.93484	24.74828
+Ahekõnnu gaasikraanisõlm 1	3557	58.78907	24.85035
+Ahekõnnu gaasikraanisõlm 2	3557	58.79218	24.85202
+Ahja gaasijaotusjaam	3989	58.18721	27.02701
+Aiandi garaaž	1006	59.36480	25.15356
+Alopi-Gaasi	708	58.50402	26.75177
+Aseri gaasijaotusjaam	1556	59.44595	26.83427
+Aseri gaasikraanisõlm	2902	59.41528	26.82702
+Avangardi gaasijaotusjaam	708	58.50079	26.75308
+Erika garaaž	1681	58.36108	25.42423
+Gaasi	1161	59.11871	24.83644
+Gaasi	1201	58.37836	26.77917
+Gaasi	1868	59.37486	27.40571
+Gaasi	1876	58.15405	25.62233
+Gaasi	2535	58.66955	26.55480
+Gaasi	2850	58.77168	26.46057
+Gaasi	411	57.99812	25.62757
+Gaasi	46	59.36584	24.78189
+Gaasi	480	58.65511	26.56372
+Gaasi	715	58.57599	26.66979
+Gaasi	835	58.66894	25.06504
+Gaasi	860	58.78189	26.48846
+Gaasi haljasala P1	117	59.38914	27.25383
+Gaasi tee	1025	59.36373	24.87992
+Gaasi tee	860	58.78338	26.49280
+Gaasi tee 1	1025	59.36211	24.88231
+Gaasi tee 1	1612	58.27512	26.76696
+Gaasi tee 10	1025	59.36472	24.87985
+Gaasi tee 10a	1025	59.36453	24.87862
+Gaasi tee 11	1025	59.36388	24.87721
+Gaasi tee 12	1025	59.36520	24.87850
+Gaasi tee 13	1025	59.36511	24.87663
+Gaasi tee 14	1025	59.36529	24.87721
+Gaasi tee 2	1025	59.36265	24.88362
+Gaasi tee 3	1025	59.36241	24.88092
+Gaasi tee 4	1025	59.36344	24.88227
+Gaasi tee 4a	1025	59.36262	24.88249
+Gaasi tee 5	1025	59.36289	24.87984
+Gaasi tee 7	1025	59.36330	24.87901
+Gaasi tee 8	1025	59.36419	24.88077
+Gaasi tee 9	1025	59.36377	24.87804
+Gaasi tn 1	48	59.43050	24.85406
+Gaasi tn 11	48	59.42543	24.85513
+Gaasi tn 2	464	58.64474	25.97918
+Gaasi tn 2	48	59.42965	24.85111
+Gaasi tn 2a	48	59.43010	24.85159
+Gaasi tn 3	48	59.42921	24.85471
+Gaasi tn 3b	48	59.42953	24.85631
+Gaasi tn 4	117	59.38895	27.25297
+Gaasi tn 4	464	58.64475	25.97970
+Gaasi tn 4a	48	59.42742	24.85374
+Gaasi tn 5	48	59.42808	24.85505
+Gaasi tn 6	117	59.38695	27.25178
+Gaasi tn 6	464	58.64459	25.98121
+Gaasi tn 6	48	59.42712	24.85407
+Gaasi tn 6/1	464	58.64450	25.98069
+Gaasi tn 6a	117	59.38731	27.25132
+Gaasi tn 6a	48	59.42650	24.85415
+Gaasi tn 6b	117	59.38640	27.25172
+Gaasi tn 7	48	59.42732	24.85579
+Gaasi tn 8	48	59.42559	24.85447
+Gaasi tn 8/1	48	59.42630	24.85474
+Gaasi tn 8/2	48	59.42619	24.85427
+Gaasi tn 9	48	59.42701	24.85671
+Gaasi tänav	117	59.38826	27.25479
+Gaasi tänav	464	58.64440	25.97923
+Gaasi tänav	48	59.42897	24.85375
+Gaasi tänav T1	48	59.43078	24.85282
+Gaasi tänav T2	48	59.42706	24.85549
+Gaasi tänav T3	48	59.42895	24.85405
+Gaasibaasi tee T1	1612	58.27213	26.76433
+Gaasibaasi tee T2	1612	58.26635	26.77379
+Gaasielektrijaama	422	59.37107	27.10753
+Gaasihoidla	1556	59.43658	26.84188
+Gaasihoidla	2216	59.31703	27.01231
+Gaasihoidla	227	58.37747	27.51123
+Gaasijaama	1207	58.62214	25.63204
+Gaasijaama	1638	58.30893	26.87680
+Gaasijaama	2747	58.66101	25.99899
+Gaasijaama	806	57.86533	26.25968
+Gaasijaama tee	1638	58.31012	26.87318
+Gaasijaotusjaama	3669	59.38739	27.70800
+Gaasijaotusjaama tee	1201	58.37987	26.78422
+Gaasimaja tee L1	1201	58.37782	26.78224
+Gaasitankla	1431	57.80033	26.06764
+Gaasitankla	1868	59.36891	27.40952
+Gaasitankla	843	58.65774	24.46233
+Gaasitehase	721	59.27760	27.89631
+Gaasitorustiku	3983	58.28650	26.91237
+Gaasitrassi	2132	58.82198	26.39903
+Gaasitrassi tee	1234	57.88554	27.56345
+Gabrieli	1721	58.76774	27.00721
+Gabrieli	693	58.82813	26.89053
+Gagarini	365	58.45898	25.59719
+Gaia	2473	57.99103	26.53636
+Gaia/1	2473	57.99123	26.53689
+Gaia/2	2473	57.99231	26.53755
+Gaidi alajaam	809	58.40736	24.65354
+Galina	3961	59.12933	27.35022
+Galina	982	59.00334	27.32153
+Galvaanika alajaam	2515	58.36567	26.43081
+Gambes-Kro	1095	59.11275	23.59169
+Gamma	2531	59.20074	24.86646
+Gamma/1	2531	59.20058	24.86625
+Garaazi	2731	58.95278	22.92761
+Garaazi	3894	58.99103	22.73513
+Garaazi	507	58.65425	27.16306
+Garaaž-Töökoja	1416	57.87783	26.54436
+Garaaž-katlamaja	937	57.75607	26.30260
+Garaaži	1084	58.58444	24.15953
+Garaaži	1216	57.72124	27.34913
+Garaaži	1257	58.90374	26.80394
+Garaaži	1501	57.79839	26.30292
+Garaaži	1548	59.14109	25.65203
+Garaaži	1592	58.72464	23.95445
+Garaaži	1595	58.14581	24.56851
+Garaaži	1718	59.34287	26.51168
+Garaaži	1741	58.79300	25.75031
+Garaaži	1842	58.68625	24.77520
+Garaaži	1953	58.99346	23.83810
+Garaaži	1974	58.51357	23.86489
+Garaaži	1986	59.07988	24.63213
+Garaaži	2002	58.53843	25.95894
+Garaaži	2009	59.10310	26.19442
+Garaaži	2035	58.80652	26.65963
+Garaaži	2127	59.32765	27.48253
+Garaaži	220	59.04554	24.03921
+Garaaži	2240	58.61001	26.19083
+Garaaži	2273	58.54813	27.06905
+Garaaži	2313	58.94892	24.55312
+Garaaži	2323	58.98427	25.35347
+Garaaži	2418	58.28877	22.02310
+Garaaži	2443	58.57219	23.98846
+Garaaži	248	57.92478	26.32987
+Garaaži	2482	58.50991	22.69925
+Garaaži	2561	58.74143	24.38367
+Garaaži	2571	59.20328	24.92616
+Garaaži	2787	58.42942	24.75992
+Garaaži	2815	59.25211	26.02614
+Garaaži	2818	58.66607	23.76630
+Garaaži	295	58.20331	27.26278
+Garaaži	2960	59.37254	27.38674
+Garaaži	3023	57.84397	26.55555
+Garaaži	3026	58.67223	23.19154
+Garaaži	3091	59.11401	26.33647
+Garaaži	3191	57.94550	27.63392
+Garaaži	323	59.13170	26.32593
+Garaaži	3234	58.34751	22.54357
+Garaaži	337	59.21086	27.28358
+Garaaži	340	58.32725	26.95723
+Garaaži	3408	59.11027	25.67093
+Garaaži	3497	58.50323	26.34293
+Garaaži	3528	59.22038	25.44789
+Garaaži	3535	58.50569	23.11327
+Garaaži	355	58.06701	26.73416
+Garaaži	372	58.14746	27.44763
+Garaaži	3722	58.88657	25.68101
+Garaaži	3962	57.63038	26.76970
+Garaaži	3986	59.07237	26.05994
+Garaaži	4281	58.99209	25.93863
+Garaaži	4313	58.98216	25.79303
+Garaaži	440	58.88844	26.55164
+Garaaži	444	58.65733	26.51219
+Garaaži	4460	58.86636	23.62015
+Garaaži	4518	58.50142	23.11816
+Garaaži	455	58.68836	26.58553
+Garaaži	514	57.88767	27.45781
+Garaaži	515	58.20721	26.19997
+Garaaži	519	58.14772	25.96273
+Garaaži	523	58.30404	22.81836
+Garaaži	577	58.91469	24.29249
+Garaaži	652	58.94141	25.39968
+Garaaži	680	58.39072	25.57005
+Garaaži	71	58.62808	25.38353
+Garaaži	756	57.88196	27.78348
+Garaaži	762	58.59732	23.92908
+Garaaži	81	58.53418	23.00686
+Garaaži	810	58.61375	25.08801
+Garaaži	840	58.52980	24.70334
+Garaaži	846	57.74259	26.78713
+Garaaži	937	57.75576	26.30215
+Garaaži	961	58.09063	27.47659
+Garaaži	984	57.61247	26.61234
+Garaaži alajaam	32	58.59947	23.19434
+Garaaži tee	1035	58.94135	25.84170
+Garaaži tee	2148	58.89231	25.48743
+Garaaži tee L1	518	59.09939	25.35647
+Garaaži tee L1	867	59.16987	26.60045
+Garaaži tee L2	518	59.09938	25.35530
+Garaaži tee L2	867	59.16934	26.60165
+Garaaži/1	2057	58.13060	26.52378
+Garaaži/2	2057	58.13050	26.52377
+Garaaži/3	2057	58.13042	26.52375
+Garaaži/5	2057	58.13034	26.52374
+Garaaži/6	2057	58.13028	26.52374
+Garaaži/7	2057	58.13017	26.52374
+Garaaži/8	2057	58.13006	26.52372
+Garaažide	3052	58.96082	24.84580
+Garaažide	514	57.88733	27.46126
+Garaažihoone	2942	58.75278	24.22216
+Garaažihoone	3181	58.87051	24.52859
+Garaažikompleksi	2009	59.10048	26.19688
+Garaažtöökoja	1882	59.18821	24.98674
+Gargose	1100	59.00916	23.50156
+Garnisoni	3822	59.06618	22.60474
+Garnisoni kalmistu	178	59.40392	28.17153
+Garnisoni tn 10	163	58.25536	22.48677
+Garnisoni tn 11	163	58.25508	22.48772
+Garnisoni tn 12	163	58.25521	22.48719
+Garnisoni tn 13	163	58.25512	22.48828
+Garnisoni tn 14	163	58.25534	22.48787
+Garnisoni tn 14a	163	58.25546	22.48740
+Garnisoni tn 15	163	58.25519	22.48984
+Garnisoni tn 15a	163	58.25532	22.49052
+Garnisoni tn 16	163	58.25554	22.48968
+Garnisoni tn 16/1	163	58.25552	22.49044
+Garnisoni tn 18	163	58.25591	22.49089
+Garnisoni tn 2	163	58.25511	22.48488
+Garnisoni tn 20	163	58.25567	22.49159
+Garnisoni tn 22	163	58.25594	22.49160
+Garnisoni tn 24	163	58.25575	22.49232
+Garnisoni tn 24/1	163	58.25551	22.49218
+Garnisoni tn 2a	163	58.25516	22.48429
+Garnisoni tn 2b	163	58.25506	22.48397
+Garnisoni tn 3	163	58.25483	22.48516
+Garnisoni tn 3a	163	58.25479	22.48527
+Garnisoni tn 4	163	58.25509	22.48539
+Garnisoni tn 6	163	58.25513	22.48621
+Garnisoni tn 6a	163	58.25547	22.48642
+Garnisoni tn 8	163	58.25536	22.48677
+Garnisoni tänav L1	163	58.25490	22.48450
+Garnisoni tänav L2	163	58.25518	22.48749
+Garnisoni tänav L3	163	58.25542	22.49085
+Gärdesa	3508	59.01218	23.28671
+Härma gaasijaotusjaam	976	58.42678	26.80107
+Iia garaaž	3457	58.33572	25.18938
+J. Gagarini tn 1	703	59.39424	27.77727
+J. Gagarini tn 10	703	59.39463	27.77965
+J. Gagarini tn 11	703	59.39368	27.78152
+J. Gagarini tn 11a	703	59.39350	27.78219
+J. Gagarini tn 12	703	59.39456	27.78101
+J. Gagarini tn 13	703	59.39390	27.78421
+J. Gagarini tn 13a	703	59.39390	27.78370
+J. Gagarini tn 14	703	59.39444	27.78368
+J. Gagarini tn 15	703	59.39348	27.78296
+J. Gagarini tn 15a	703	59.39337	27.78378
+J. Gagarini tn 15b	703	59.39292	27.78318
+J. Gagarini tn 17	703	59.39398	27.78567
+J. Gagarini tn 19	703	59.39346	27.78465
+J. Gagarini tn 21	703	59.39394	27.78730
+J. Gagarini tn 21a	703	59.39377	27.78673
+J. Gagarini tn 23	703	59.39382	27.78931
+J. Gagarini tn 25	703	59.39310	27.78611
+J. Gagarini tn 27	703	59.39336	27.78777
+J. Gagarini tn 3	703	59.39422	27.77817
+J. Gagarini tn 30	703	59.39502	27.79753
+J. Gagarini tn 31	703	59.39316	27.79086
+J. Gagarini tn 33	703	59.39388	27.79347
+J. Gagarini tn 34	703	59.39458	27.79812
+J. Gagarini tn 35	703	59.39397	27.79459
+J. Gagarini tn 37	703	59.39389	27.79570
+J. Gagarini tn 3a	703	59.39419	27.77893
+J. Gagarini tn 5	703	59.39382	27.77855
+J. Gagarini tn 7	703	59.39390	27.78026
+J. Gagarini tn 7a	703	59.39332	27.77960
+J. Gagarini tn 9	703	59.39401	27.78264
+Juri Gagarini tänav L1	703	59.39423	27.78344
+Juri Gagarini tänav L2	703	59.39436	27.79377
+Juri Gagarini üldmaa	703	59.39486	27.77897
+Jägala gaasikraanisõlm	1844	59.42927	25.19235
+Jägala gaasikraanisõlm 2	1844	59.42934	25.19230
+Järvakandi gaasijaotusjaam	3557	58.79236	24.85259
+Järvakandi gaasikraanisõlm	2527	58.79054	24.95742
+Järve-Kohtla garaažiühistu	3976	59.41179	27.30366
+Järve-Mõisa garaažiühistu	3976	59.41150	27.30344
+Järvekalda garaažiühistu	3976	59.41190	27.30307
+Järveküla gaasitorustik	46	59.37568	24.76596
+Järvesaare garaažiühistu	3976	59.41178	27.30317
+Jõgeva gaasijaotusjaam	1724	58.75313	26.41908
+Jõgeva gaasikraanisõlm	2850	58.77252	26.45919
+Jõhvi gaasikraanisõlm	1868	59.37084	27.41649
+Kaasikvälja garaažiühistu	3976	59.41102	27.30411
+Kabelimäe gaasikraanisõlm	2075	59.42180	24.98452
+Kabina gaasijaotusjaam	1423	58.34239	26.83360
+Kahala gaasikraanisõlm	1534	59.45463	25.51651
+Kalmaru gaasikraanisõlm 1	835	58.66892	25.06533
+Kalmaru gaasikraanisõlm 2	835	58.66896	25.06536
+Kalmaru gaasitorustiku lõik 3	835	58.66689	25.04047
+Karksi gaasikraanisõlm	1508	58.10899	25.62373
+Karksi gaasimõõtejaam	406	58.05806	25.62357
+Karksi garaaž	328	58.11200	25.58374
+Karla gaasijaotusjaam	477	59.37164	24.91363
+Kauksi gaasijaotusjaam	861	58.08659	27.21864
+Kehtna gaasikraanisõlm	917	58.90000	24.94507
+Kiiu gaasitorustiku lõik 1	472	59.45178	25.40473
+Kiiu gaasitorustiku lõik 2	472	59.45186	25.39220
+Kiiu gaasitorustiku lõik 3	472	59.44428	25.40177
+Kiiu gaasitorustiku lõik 4	472	59.44314	25.37733
+Kilingi-Nõmme gaasikraanisõlm	406	58.05886	25.62366
+Kiviristi gaasitorustik	1386	59.38437	27.97244
+Kiviõli gaasijaotusjaam	1219	59.37066	26.97356
+Kohila gaasijaotusjaam	3574	59.17672	24.81584
+Kohila gaasikraanisõlm	3574	59.17353	24.83091
+Kohtla-Järve gaasijaotusjaam	1868	59.37485	27.41351
+Kolga gaasijaotusjaam	1531	59.47888	25.61580
+Kolga gaasikraanisõlm	865	59.46086	25.61988
+Koogu gaasikraanisõlm	2902	59.41045	26.85641
+Kostivere gaasikraanisõlm	679	59.42198	25.07903
+Kostivere gaasireguleerpunkt	679	59.42290	25.08036
+Kotinuka gaasikraanisõlm	1868	59.37197	27.40945
+Kreiseni garaaž	1257	58.91296	26.80307
+Kunda gaasijaotusjaam	3881	59.47955	26.48058
+Kunda gaasikraanisõlm	2853	59.43421	26.43639
+Kuusalu gaasijaotusjaam 2	472	59.44469	25.40693
+Kuusalu gaasikraanisõlm	472	59.44482	25.40697
+Kuusalu gaasireguleerpunkt	472	59.44462	25.40688
+Kämpingu garaaži	986	59.43934	24.52709
+Laiuse gaasikraanisõlm	2850	58.77276	26.45910
+Laiuse gaasireguleerpunkt 1	860	58.78489	26.49164
+Laiuse gaasireguleerpunkt 2	2850	58.78823	26.48785
+Lepna gaasikraanisõlm	2550	59.32973	26.29826
+Lill-gärds	2797	59.13309	23.53920
+Lokuta gaasikraanisõlm	2527	58.79082	24.95752
+Loo gaasijaotusjaam	2075	59.43152	24.98506
+Loobu gaasikraanisõlm	4296	59.44451	25.95605
+Loobu gaasitorustik	4007	59.45055	25.96901
+Luhamaa gaasikraanisõlm 1	1405	57.63730	27.39276
+Luhamaa gaasikraanisõlm 2	1405	57.63773	27.39374
+Maardu gaasikraanisõlm	2075	59.41919	25.00509
+Maardu gaasireguleerpunkt	2962	59.43433	25.01107
+Maardu gaasitorustiku lõik 1	2962	59.42124	25.04921
+Maardu gaasitorustiku lõik 2	2962	59.42011	25.04171
+Maardu gaasitorustiku lõik 3	2962	59.41752	25.03059
+Metskonna garaaž	2659	58.96753	27.01773
+Muuli gaasitorustiku lõik 1	3	59.50650	24.81690
+Muuli gaasitorustiku lõik 2	1	59.50223	24.81761
+Mõisatee garaažiühistu	3976	59.41090	27.30379
+Narva gaasijaotusjaam	1805	59.37232	28.13587
+Narva gaasikraanisõlm	727	59.41834	28.10468
+Narva gaasikraanisõlm 1	722	59.43047	28.12760
+Narva gaasikraanisõlm 2	722	59.43035	28.12737
+Navesti gaasikraanisõlm	1220	58.58855	25.35814
+Oandu garaaž	3953	59.26191	27.00311
+Ontika garaažiühistu	3976	59.41140	27.30387
+Oti garaaž	1319	58.47385	25.38404
+Pae gaasitorustik	541	59.00192	24.88155
+Pae garaaž	602	58.82534	25.44951
+Painküla gaasikraanisõlm	737	58.71026	26.38546
+Palamuse gaasijaotusjaam	2535	58.66969	26.55494
+Pandivere gaasikraanisõlm	332	59.18582	26.29939
+Papiaru gaasikraanisõlm	4235	59.37324	26.37389
+Parasmäe gaasitorustiku lõik 1	36	59.42589	25.14297
+Parasmäe gaasitorustiku lõik 2	36	59.42594	25.14041
+Parasmäe gaasitorustiku lõik 3	36	59.42578	25.13090
+Parasmäe gaasitorustiku lõik 4	36	59.42554	25.12178
+Parasmäe gaasitorustiku lõik 5	36	59.42552	25.11345
+Parasmäe gaasitorustiku lõik 6	36	59.42402	25.10491
+Pargi garaaž	121	59.41970	26.13773
+Pargi garaaž	1759	59.19021	24.44326
+Pargi-Garaaži	4375	59.08937	25.72798
+Paunvere garaaž	455	58.68499	26.59062
+Peebu garaaž	1257	58.91296	26.80330
+Pikaristi gaasikraanisõlm	3040	59.41858	26.60634
+Pilu garaaž	3573	58.71386	25.79776
+Puiatu gaasikraanisõlm	345	58.36700	25.36524
+Raaduvere gaasireguleerpunkt	2850	58.79825	26.45901
+Raba-Gaasi	708	58.50273	26.75019
+Rakke gaasijaotusjaam	2842	58.99618	26.28794
+Rakvere gaasijaotusjaam	4235	59.37095	26.37741
+Ramsi gaasijaotusjaam	1714	58.30794	25.52062
+Rannu gaasikraanisõlm	1556	59.44385	26.82730
+Rapla gaasijaotusjaam	541	59.00411	24.88038
+Rapla gaasikraanisõlm	541	59.00403	24.87984
+Raudalu gaasijaotusjaam	46	59.36650	24.77238
+Raudalu gaasikraanisõlm	738	59.35645	24.79160
+Reiu garaaž	1086	58.32555	24.60061
+Riigiküla gaasikraanisõlm	727	59.41840	28.10464
+Rummu gaasitorustiku lõik 5	2582	59.43932	25.33005
+Rõmeda gaasitorustik	2180	59.44738	26.03965
+Saadjärve gaasijaotusjaam	2696	58.57798	26.66542
+Saha gaasitorustiku lõik 1	2075	59.42099	24.99441
+Saha gaasitorustiku lõik 2	2075	59.42159	24.99046
+Saku gaasijaotusjaam	799	59.29032	24.66560
+Sauga gaasitorustiku lõik 1	2958	58.44237	24.68437
+Sauga gaasitorustiku lõik 10	857	58.42075	24.66319
+Sauga gaasitorustiku lõik 11	857	58.42003	24.66132
+Sauga gaasitorustiku lõik 12	857	58.41769	24.65501
+Sauga gaasitorustiku lõik 13	857	58.41620	24.65232
+Sauga gaasitorustiku lõik 14	2888	58.41486	24.64938
+Sauga gaasitorustiku lõik 15	2888	58.41358	24.64687
+Sauga gaasitorustiku lõik 16	2888	58.41254	24.64502
+Sauga gaasitorustiku lõik 17	2888	58.41321	24.64541
+Sauga gaasitorustiku lõik 18	2888	58.41195	24.64328
+Sauga gaasitorustiku lõik 19	2888	58.41115	24.64218
+Sauga gaasitorustiku lõik 2	2958	58.43904	24.68174
+Sauga gaasitorustiku lõik 20	2888	58.41051	24.64131
+Sauga gaasitorustiku lõik 21	2888	58.40915	24.63956
+Sauga gaasitorustiku lõik 22	3225	58.40804	24.63827
+Sauga gaasitorustiku lõik 23	3225	58.40685	24.63700
+Sauga gaasitorustiku lõik 24	3225	58.40626	24.63627
+Sauga gaasitorustiku lõik 25	3225	58.40205	24.63090
+Sauga gaasitorustiku lõik 26	3225	58.40231	24.63286
+Sauga gaasitorustiku lõik 27	3225	58.40280	24.62745
+Sauga gaasitorustiku lõik 28	3225	58.40195	24.62650
+Sauga gaasitorustiku lõik 29	3225	58.40040	24.62449
+Sauga gaasitorustiku lõik 3	838	58.43497	24.67855
+Sauga gaasitorustiku lõik 4	838	58.43077	24.67524
+Sauga gaasitorustiku lõik 5	838	58.42671	24.67191
+Sauga gaasitorustiku lõik 6	857	58.42485	24.67042
+Sauga gaasitorustiku lõik 8	857	58.42221	24.66635
+Sauga gaasitorustiku lõik 9	857	58.42159	24.66507
+Saunja gaasitorustiku lõik 4	1528	59.44182	25.34954
+Saunja gaasitorustiku lõik 6	1528	59.43654	25.31021
+Saunja gaasitorustiku lõik 7	3025	59.43512	25.28458
+Siimusti gaasikraanisõlm	1839	58.73901	26.35948
+Sillamäe gaasikraanisõlm 4	2447	59.38841	27.78566
+Sillamäe gaasikraanisõlm 5	2447	59.38741	27.79798
+Sindi gaasijaotusjaam	857	58.42323	24.66760
+Soosaare garaaž	2927	58.55788	25.84559
+Suure-Garaaži	1416	57.87820	26.54458
+Tabivere gaasikraanisõlm	1801	58.55373	26.60016
+Tamsalu gaasikraanisõlm	332	59.16310	26.28422
+Tankla gaasikraanisõlm	1868	59.37168	27.41076
+Tartu gaasijaotusjaam	1201	58.38020	26.78448
+Toila gaasikraanisõlm	1868	59.37475	27.41180
+Toila gaasitorustik	1868	59.37503	27.41457
+Tori gaasitorustiku lõik 1	3509	58.55653	24.81180
+Tori gaasitorustiku lõik 10	3971	58.53831	24.81085
+Tori gaasitorustiku lõik 11	3971	58.53483	24.80933
+Tori gaasitorustiku lõik 13	1449	58.51616	24.80108
+Tori gaasitorustiku lõik 143	1449	58.51299	24.79947
+Tori gaasitorustiku lõik 15	1449	58.51183	24.79838
+Tori gaasitorustiku lõik 16	1449	58.50739	24.79106
+Tori gaasitorustiku lõik 17	1449	58.50616	24.78892
+Tori gaasitorustiku lõik 18	1449	58.50313	24.78115
+Tori gaasitorustiku lõik 2	1437	58.55397	24.81095
+Tori gaasitorustiku lõik 21	847	58.49850	24.75384
+Tori gaasitorustiku lõik 23	847	58.48886	24.73504
+Tori gaasitorustiku lõik 24	847	58.48691	24.73184
+Tori gaasitorustiku lõik 3	1437	58.55189	24.81102
+Tori gaasitorustiku lõik 4	1437	58.55059	24.81118
+Tori gaasitorustiku lõik 5	1437	58.54811	24.81132
+Tori gaasitorustiku lõik 6	1437	58.54704	24.81136
+Tori gaasitorustiku lõik 7	1437	58.54525	24.81145
+Tori gaasitorustiku lõik 8	1437	58.54391	24.81133
+Tori gaasitorustiku lõik 9	1437	58.54252	24.81139
+Töökoja-Garaaži	81	58.53487	23.00417
+Uniküla garaaž	1661	59.31173	27.01729
+Uus-Tehase gaasikraanisõlm	117	59.41528	27.26670
+Valgejõe gaasikraanisõlm	3397	59.46118	25.76264
+Valgejõe gaasitorustiku lõik 1	3397	59.46007	25.76922
+Valgejõe gaasitorustiku lõik 2	3397	59.46021	25.76835
+Vana-Garaaži	2035	58.80668	26.65951
+Vana-Gärdesa	3508	59.00672	23.28259
+Vandjala gaasitorustiku lõik 1	679	59.42224	25.08939
+Vandjala gaasitorustiku lõik 2	679	59.42207	25.08209
+Vandjala gaasitorustiku lõik 3	679	59.42159	25.06476
+Vandjala gaasitorustiku lõik 4	679	59.42152	25.06161
+Varbe gaasikraanisõlm	742	59.37748	27.17282
+Vastemõisa gaasikraanisõlm	1206	58.43862	25.35177
+Veldi garaaž	1257	58.91298	26.80317
+Veriora gaasijaotusjaam	3110	58.01812	27.38368
+Veriora gaasikraanisõlm	3065	57.96594	27.42829
+Veriora gaasikraanisõlm	3110	58.01444	27.38122
+Veski garaaž	1182	58.47588	25.96061
+Viru gaasijaotusjaam	3258	59.42427	26.29096
+Väike-Maarja gaasijaotusjaam	1701	59.11869	26.26269
+Vändra gaasijaotusjaam	2702	58.66582	25.03468
+Vändra gaasitorustiku lõik 1	835	58.66833	25.05224
+Vändra gaasitorustiku lõik 10	3088	58.65679	25.00522
+Vändra gaasitorustiku lõik 11	3088	58.65488	25.00159
+Vändra gaasitorustiku lõik 12	3088	58.65374	24.99959
+Vändra gaasitorustiku lõik 13	3088	58.65162	24.99583
+Vändra gaasitorustiku lõik 14	3088	58.64786	24.98694
+Vändra gaasitorustiku lõik 15	824	58.64596	24.98104
+Vändra gaasitorustiku lõik 16	824	58.64386	24.97449
+Vändra gaasitorustiku lõik 17	824	58.64180	24.96921
+Vändra gaasitorustiku lõik 18	824	58.63955	24.96481
+Vändra gaasitorustiku lõik 19	1432	58.63512	24.95691
+Vändra gaasitorustiku lõik 2	835	58.66781	25.04649
+Vändra gaasitorustiku lõik 20	3666	58.63259	24.95241
+Vändra gaasitorustiku lõik 21	1432	58.63067	24.94883
+Vändra gaasitorustiku lõik 22	1432	58.62944	24.94619
+Vändra gaasitorustiku lõik 23	1432	58.62835	24.94352
+Vändra gaasitorustiku lõik 24	1432	58.62759	24.94142
+Vändra gaasitorustiku lõik 25	1432	58.62634	24.93796
+Vändra gaasitorustiku lõik 26	1432	58.62501	24.93443
+Vändra gaasitorustiku lõik 27	1432	58.62411	24.93269
+Vändra gaasitorustiku lõik 28	1447	58.62202	24.92899
+Vändra gaasitorustiku lõik 29	1447	58.62120	24.92657
+Vändra gaasitorustiku lõik 30	1447	58.62142	24.90915
+Vändra gaasitorustiku lõik 4	2702	58.66507	25.03282
+Vändra gaasitorustiku lõik 5	2702	58.66411	25.02931
+Vändra gaasitorustiku lõik 6	2702	58.66409	25.02833
+Vändra gaasitorustiku lõik 7	3088	58.66183	25.02089
+Vändra gaasitorustiku lõik 8	3088	58.66177	25.02038
+Vändra gaasitorustiku lõik 9	3088	58.65877	25.01011
+Värska gaasijaotusjaam	1258	57.94492	27.59279
+Värska gaasikraanisõlm	2840	57.90813	27.52958
+Värska gaasimõõtejaam	1234	57.88612	27.57211
+Võduvere gaasikraanisõlm	1724	58.75560	26.42125
+Võru gaasikraanisõlm	1305	57.58405	27.07941
+Õuna gaasikraanisõlm	1839	58.74669	26.37307
+Ülenurme gaasireguleerpunkt	229	58.33101	26.72742
+Ülesoo garaaž	1222	58.99381	26.22714

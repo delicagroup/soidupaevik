@@ -1,0 +1,3 @@
+Vihterpalu metskond 11	1577	59.14279	23.95457
+Vihterpalu metskond 127	1577	59.14370	23.94557
+Vihterpalu metskond 197	1577	59.15930	23.94715

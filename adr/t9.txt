@@ -1,0 +1,266 @@
+1 Tallinn-Narva tee T9	1868	59.36817	27.40497
+1 Tallinn-Narva tee T9	727	59.39106	28.09411
+11 Tallinna ringtee T9	1290	59.32833	24.78404
+11 Tallinna ringtee T9	4048	59.35831	24.88908
+11115 Kurna-Tuhala tee T9	29	59.33982	24.82251
+11116 Kanama-Jõgisoo tee T9	598	59.30136	24.54008
+11290 Tallinn-Lagedi tee T9	726	59.40988	24.91056
+11334 Raeküla tee T9	13	59.38713	24.85120
+11390 Tallinn-Rannamõisa-Kloogaranna tee T9	40	59.43711	24.57138
+13103 Lüganuse-Oandu-Tudu tee T9	307	59.34266	27.01452
+13115 Kohtla - Kohtla-Nõmme tee T9	875	59.36110	27.18777
+13178 Püssi jaama tee T9	390	59.36563	27.04810
+13178 Püssi jaama tee T9	971	59.35942	27.04957
+15126 Ambla-Tamsalu tee T9	63	59.19286	25.83538
+18178 Värska-Ulitina tee T9	2692	57.95456	27.63852
+18179 Värska sanatooriumi tee T9	3505	57.97275	27.62229
+19202 Pärnu-Jaagupi - Kergu tee T9	1442	58.61865	24.53272
+19278 Sindi-Lodja-Silla tee T9	1477	58.34104	24.62035
+2 Tallinn-Tartu-Võru-Luhamaa tee T9	233	58.30943	26.71790
+2 Tallinn-Tartu-Võru-Luhamaa tee T9	3834	58.70544	25.89896
+2 Tallinn-Tartu-Võru-Luhamaa tee T9	859	58.23865	26.68907
+22103 Tartu-Ilmatsalu-Rõhu tee T9	2517	58.38785	26.56792
+22129 Tõrvandi-Lemmatsi tee T9	229	58.33375	26.70867
+22132 Ülenurme-Külitse tee T9	233	58.31149	26.70636
+22133 Reola-Unipiha tee T9	1603	58.29270	26.69407
+22140 Tõrvandi - Roiu - Uniküla tee T9	229	58.33060	26.72586
+22140 Tõrvandi-Roiu-Uniküla tee T9	296	58.32351	26.80235
+22155 Nõo-Tamsa tee T9	380	58.27564	26.53186
+22845 Kabina kergliiklustee T9	254	58.36073	26.79645
+24124 Viljandi - Suure-Jaani tee T9	618	58.53792	25.47005
+3 Jõhvi-Tartu-Valga tee T9	1230	58.32885	26.64468
+3540011 Orupedastiku tee T9	363	58.07686	26.81659
+3540032 Metsavahi tee T9	3942	58.10532	26.90110
+3540046 Liiva tee T9	1184	58.15601	26.82523
+38 Põltsamaa-Võhma tee T9	2741	58.63204	25.72344
+45 Tartu-Räpina-Värska tee T9	1201	58.37510	26.78756
+45 Tartu-Räpina-Värska tee T9	1412	58.09348	27.47296
+45 Tartu-Räpina-Värska tee T9	282	58.08092	27.52854
+5 Pärnu-Rakvere-Sõmeru tee T9	941	59.36398	26.42059
+51 Viljandi-Põltsamaa tee T9	1490	58.53389	25.94533
+52 Viljandi-Rõngu tee T9	2077	58.27731	25.69298
+5650316 Pargi tee T9	1451	58.91217	25.52450
+72 Sangaste-Tõlliste tee T9	248	57.92491	26.32537
+78 Kuressaare-Kihelkonna-Veere tee T9	1337	58.27383	22.45352
+81 Kärdla-Käina tee T9	3554	58.94691	22.77199
+92 Tartu - Viljandi - Kilingi-Nõmme tee T9	2854	58.35769	26.62505
+A. H. Tammsaare tee T9	38	59.40270	24.72474
+Aardla tänav T95	254	58.35383	26.69017
+Ahula-Aravete jalgrattatee T9	1544	59.12762	25.74483
+Aia tänav T9	255	58.38704	24.50600
+Aisa tänav T9	255	58.37566	24.51952
+Ajataguse tee T9	1387	59.53005	25.15534
+Anne tänav T92	254	58.37837	26.76387
+Anton Hansen Tammsaare puiestee T9	255	58.37662	24.52983
+Astangu tänav T9	40	59.40478	24.62766
+Betooni tänav T9	254	58.38014	26.68167
+Ebavere kergtee T9	2009	59.09567	26.21772
+Ehitajate tee T9	255	58.38853	24.55095
+Ehitajate tee T9	40	59.42067	24.65060
+Endel Kõksi tänav T9	254	58.35791	26.79070
+Endla tänav T9	38	59.42872	24.70714
+Filtri tee T9	49	59.42291	24.77369
+Fortuuna tänav T9	254	58.38054	26.73233
+Friedrich Reinhold Kreutzwaldi tänav T9	254	58.39023	26.69790
+Gildi tänav T9	254	58.38187	26.72366
+Haapsalu maantee T9	255	58.39103	24.46683
+Hando Mugasto tänav T9	254	58.35569	26.79113
+Haraka tänav T9	255	58.35718	24.56437
+Hariduse tänav T9	879	59.34771	27.41395
+Hipodroomi tänav T9	254	58.34446	26.78787
+Hirve tänav T9	255	58.35278	24.57894
+Ihaste tee T9	254	58.36338	26.75896
+Iisaku kergliiklustee T9	401	59.11089	27.30672
+Jaama tänav T9	287	58.06965	27.08013
+Jaama tänav T9	879	59.36402	27.41313
+Jaamaküla tee T9	1867	59.30634	27.41834
+Jaamamõisa tänav T9	254	58.38339	26.74979
+Jaan Koorti tänav T9	254	58.35783	26.78697
+Joala tänav T9	178	59.35686	28.18475
+Juhan Smuuli tee T9	48	59.42359	24.84013
+Julius Kuperjanovi tänav T9	254	58.37567	26.70992
+Juurikaru kergliiklustee T9	1514	58.64241	25.08749
+Järveotsa tee T9	40	59.40966	24.64317
+Jõeküla tee T9	40	59.44120	24.58499
+Jõesuu tänav T9	178	59.40892	28.15878
+Kaalepi-Seidla kergliiklustee T9	2893	59.09804	25.69879
+Kaare tänav T9	879	59.34835	27.41102
+Kadaka puiestee T9	37	59.39128	24.64262
+Kadaka tee T9	39	59.39996	24.64544
+Kadakaranna tänav T9	1387	59.52614	25.15560
+Kalaranna tänav T9	51	59.45072	24.73403
+Kalasadama tänav T9	51	59.44535	24.74907
+Kalevi puiestee T9	255	58.35106	24.56665
+Kalevi tänav T97	254	58.36566	26.73454
+Kannikese tänav T9	254	58.37231	26.68159
+Kapteni tänav T9	254	58.40284	26.69288
+Karja tänav T9	255	58.37523	24.52560
+Kasekese tänav T9	850	58.88577	25.53296
+Kastani tänav T9	1474	59.33943	27.37987
+Kergliiklustee T9	2056	59.35266	24.77372
+Kergliiklustee T9	534	59.29937	24.84692
+Kergliiklustee T9	537	59.29190	24.85533
+Kesa tänav T9	254	58.34720	26.70691
+Kesktee T9	50	59.49094	24.85603
+Kiigemäe tänav T9	254	58.35403	26.78192
+Kiiu-Jaanukse tee T9	898	59.46746	25.36386
+Kirsi tänav T9	255	58.40241	24.50840
+Kitsarööpa tee T9	37	59.38278	24.65943
+Kloostrimetsa tee T9	50	59.47204	24.88021
+Kooli tänav T9	255	58.38266	24.51604
+Kopli tee T9	54	59.39512	24.79769
+Kopli tänav T9	51	59.45744	24.67652
+Korese tänav T9	40	59.43967	24.60982
+Kose tee T9	50	59.45889	24.85422
+Kuldala tee T9	49	59.40688	24.80691
+Kuldnoka tänav T9	254	58.35590	26.70851
+Kullerkupu tänav T9	2056	59.35342	24.77794
+Kõrgepinge tänav T9	40	59.42559	24.68134
+Laagna tee T9	48	59.44332	24.88104
+Ladva tänav T9	254	58.38472	26.76008
+Lagedi tee T9	48	59.44102	24.91125
+Lai tänav T9	255	58.38762	24.49625
+Laiaküla tee T9	50	59.47073	24.89697
+Leevikese tänav T9	254	58.35346	26.69886
+Lembitu tänav T9	255	58.35633	24.57014
+Lepiku tee T9	50	59.48135	24.88259
+Liikuri tänav T9	48	59.44446	24.84445
+Lille tänav T9	255	58.39742	24.52064
+Lina tänav T9	254	58.37234	26.73687
+Linnu tee T9	38	59.41006	24.72045
+Lossi tänav T9	254	58.37967	26.71801
+Lubja tänav T9	254	58.39307	26.72184
+Lutsu tänav T9	254	58.38281	26.72004
+Maarjamõisa kergtee T9	1248	59.13031	25.74296
+Maeru tee T9	172	59.31215	24.25228
+Mai tänav T9	255	58.37213	24.53236
+Maidla-Kiviõli kergliiklustee T9	1176	59.33992	26.99737
+Maidla-Savala jalgtee T9	2216	59.32644	27.01088
+Malmi tänav T9	879	59.35788	27.43672
+Merimetsa tänav T9	255	58.35599	24.56524
+Merirahu tänav T9	40	59.44641	24.61050
+Merivälja tee T9	50	59.47531	24.83882
+Metsa tänav T9	255	58.37445	24.53570
+Metsamarja põik T9	1387	59.51991	25.15372
+Mooni tänav T9	38	59.41820	24.70547
+Murksi-Parksi tee T9	3005	59.50112	25.75811
+Mustamäe tee T9	38	59.42671	24.70087
+Muuseumi tee T9	254	58.39148	26.75121
+Mäeoja tee T9	3952	58.45705	24.81709
+Mändjala kergtee T9	1061	58.21926	22.33772
+Mõigu tee T9	54	59.39496	24.81418
+Narva maantee T9	48	59.45480	24.87614
+Narva maantee T9	879	59.36008	27.43245
+Neeme tee T9	989	59.65518	25.73669
+Niidu tänav T9	850	58.88442	25.52762
+Nikolai Lunini tänav T9	254	58.37387	26.69629
+Nina-Kiriku tee T9	2514	58.60160	27.20978
+Oja tänav T9	255	58.39649	24.50555
+Opmani tee T9	1288	59.32891	24.81460
+Padriku tee T9	50	59.48408	24.85278
+Paide maantee T9	274	58.36651	24.59519
+Paide maantee kergliiklustee T9	274	58.37448	24.61819
+Paldiski maantee T9	40	59.39752	24.59975
+Paljassaare tee T9	51	59.46472	24.70889
+Pallasti tänav T9	48	59.43050	24.79236
+Papiniidu tänav T9	255	58.36988	24.54727
+Pargi tänav T9	879	59.35508	27.41658
+Peetri tee T9	54	59.39110	24.80844
+Peetri tänav T92	254	58.38722	26.73939
+Peterburi tee T9	48	59.44192	24.89995
+Pika tee T9	794	57.82516	26.50883
+Pikaliiva tänav T9	40	59.42751	24.61933
+Pikk tänav T92	254	58.37756	26.74552
+Pikk tänav T94	254	58.37664	26.74588
+Pikk tänav T98	254	58.37662	26.74807
+Pirita tee T9	49	59.44898	24.80610
+Puiestee tänav T95	254	58.38384	26.74479
+Puru tee T9	879	59.35277	27.41882
+Päevakoera tänav T9	50	59.48170	24.87856
+Pärnu maantee T9	49	59.40326	24.73124
+Raba tänav T9	255	58.40429	24.52127
+Rahu tee T9	48	59.45113	24.88097
+Randvere tee T9	50	59.49127	24.88297
+Ranna promenaad T9	53	59.48949	25.45285
+Ranniku tee T9	50	59.48843	24.86130
+Raudtee tänav T9	879	59.36064	27.43647
+Raudtee tänav T98	254	58.34603	26.69076
+Rehepapi tee T9	229	58.33202	26.70596
+Riia maantee T9	2	58.35220	25.58373
+Riia tänav T9	254	58.37346	26.72114
+Rimmu tee T9	317	58.26643	25.41685
+Ringtee tänav T9	254	58.34281	26.71619
+Risti tänav T9	254	58.39297	26.72410
+Ristikheina tee T9	1000	59.54834	25.79291
+Ristiku tänav T9	534	59.30505	24.81654
+Roheline tänav T9	255	58.40501	24.49809
+Rohu tänav T9	255	58.39803	24.50527
+Roosi tänav T9	850	58.88849	25.52937
+Roostiku tänav T9	40	59.44238	24.57307
+Räime tänav T9	40	59.44508	24.57718
+Rävala puiestee T9	49	59.43281	24.75304
+Rääma tänav T9	255	58.38804	24.53065
+Rõõmu tee T9	254	58.38214	26.76712
+Sambla tänav T9	255	58.34893	24.57802
+Savastvere-Mäike tee T9	1613	58.61775	27.05745
+Seidla-Ahula jalgrattatee T9	1544	59.10703	25.71758
+Sepa tänav T9	51	59.46010	24.67551
+Sepamäe tee T9	534	59.31560	24.84038
+Sigula ringtee T9	1776	59.44294	25.58100
+Sihi tänav T9	37	59.37614	24.66008
+Sompa tee T9	50	59.47800	24.87651
+Sompa tänav T9	879	59.35647	27.38385
+Sonda-Kiviõli jalgtee T9	1281	59.35501	26.88546
+Suur-Jõe tänav T9	255	58.38609	24.51995
+Suur-Sõjamäe tänav T9	48	59.41582	24.86404
+Suure-Jaani - Olustvere tee T9	3780	58.54184	25.53119
+Suve tänav T9	51	59.43579	24.72952
+Sõle tänav T9	51	59.45318	24.69139
+Sõpruse tänav T9	401	59.09819	27.30661
+Sõrve maantee T9	2542	58.22874	22.39063
+Taiksi tee T9	931	58.31874	25.31343
+Tallinna maantee T9	255	58.40395	24.49292
+Taludevahe tänav T9	40	59.43517	24.56395
+Tamme puiestee T9	254	58.36448	26.70867
+Tamme puiestee T93	254	58.35131	26.69739
+Tamme tänav T9	1474	59.33563	27.38481
+Tamme-Kangru tee T9	2056	59.34335	24.79239
+Tammekuru tänav T9	254	58.36205	26.71184
+Tammiste raudtee T9	255	58.39212	24.56816
+Tammiste tee T9	255	58.38016	24.55421
+Tanni tee T9	270	58.34500	26.53122
+Tanuma tänav T9	40	59.43060	24.62834
+Tartu tänav T9	380	58.28184	26.55354
+Tedre tänav T9	38	59.41782	24.72288
+Teemandi tänav T9	254	58.35227	26.68735
+Tehnika tänav T9	51	59.43569	24.72632
+Telliskivi tänav T9	51	59.44051	24.72950
+Tiskre tee T9	40	59.43680	24.59673
+Tiskrevälja tänav T9	40	59.44242	24.57642
+Tulbi tänav T9	254	58.37048	26.69517
+Tuukri tänav T9	49	59.44159	24.78321
+Tõdva-Hageri kergtee T9	305	59.20660	24.66491
+Tööstuse tänav T9	51	59.45360	24.70654
+Tööstuse tänav T9	534	59.31172	24.83512
+Tüve tänav T9	254	58.38496	26.75460
+Ujula tänav T91	254	58.39544	26.70854
+Uuri-Pudisoo tee T9	1008	59.51090	25.54588
+Uus-Sauga tänav T9	255	58.39196	24.49214
+Vabaduse puiestee T9	37	59.36597	24.64343
+Vabaõhumuuseumi tee T9	40	59.44491	24.59952
+Vabrikuküla tee T9	813	58.43545	24.87095
+Vahi tänav T9	254	58.39767	26.73367
+Vahtramäe tee T9	50	59.49158	24.85712
+Valdeku tänav T9	37	59.37625	24.74206
+Vana-Järveküla tee T9	46	59.38242	24.80857
+Vana-Rannamõisa tee T9	40	59.43655	24.60646
+Vana-Sauga tänav T9	255	58.39000	24.48048
+Vanatee T9	2116	58.40385	26.68063
+Vanaveski tee T9	3863	58.37504	25.30779
+Varsa tänav T9	254	58.35106	26.76452
+Viira tee T9	2437	58.30232	25.28064
+Vilja tänav T9	850	58.88914	25.53012
+Viljandi maantee T9	37	59.39165	24.72933
+Vitamiini tänav T9	254	58.38100	26.69390
+Väljamäe põik T9	869	59.32907	24.83792
+Ülemiste tee T9	48	59.42363	24.79809

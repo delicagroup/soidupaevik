@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f141d">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Sõidupäevik</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm fleet-software clarity, taken from the user's reference dashboard.
+   IDEA: a fleet app's trip screen — dark icon rail, white rounded cards on a cool grey canvas.
+   PICTURE: the entry card itself; the month log as a clean card table with a KOKKU footer.
+   COLOUR and TYPE: canvas #f3f5f8, white cards, rail #0f141d, accent blue #1463ff, navy for personal km; Inter.
+   LAYOUT: rail + form card (420px) + log card on wide screens; dark top bar and stacked cards on phones. */
+:root{color-scheme:light dark;--bg:light-dark(#f3f5f8,#0b0e13);--ink:light-dark(#111827,#eef1f6);--mut:light-dark(#6b7280,#9aa3b2);--line:light-dark(#e6e9ef,#232a36);--soft:light-dark(#f5f7fa,#161b24);--card:light-dark(#fff,#121721);--rail:#0f141d;--blue:#1463ff;--bsoft:light-dark(#e8f0ff,#14244a);--navy:light-dark(#111827,#c9d3e6);--red:#e5484d;--sh:0 1px 2px rgb(16 24 40/.04),0 4px 16px rgb(16 24 40/.06)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 Inter,system-ui,sans-serif;overflow-x:clip}
+button,input,select{font:inherit;color:inherit}
+.app{display:grid;grid-template-columns:minmax(0,1fr)}
+@media(min-width:960px){.app{grid-template-columns:68px minmax(0,1fr)}}
+.rail{display:none}
+@media(min-width:960px){.rail{display:flex;flex-direction:column;align-items:center;gap:6px;background:var(--rail);min-height:100vh;padding:16px 0;position:sticky;top:0;height:100vh}
+.rail a{width:68px;height:52px;display:grid;place-items:center;color:#c7cdd8}.rail a.on{background:var(--blue);color:#fff}.rail svg{width:22px;height:22px}}
+header{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;padding:14px max(3vw,14px);background:var(--card);border-bottom:1px solid var(--line)}
+@media(max-width:959px){header{background:var(--rail);color:#fff;border:0}header .ib{color:#fff;border-color:#2b3342}header .lang{border-color:#2b3342}}
+header h1{font-size:clamp(20px,3vw,24px);line-height:1.1;margin:0;font-weight:700;letter-spacing:-.01em}
+.plate{border:1px solid var(--line);background:var(--soft);color:var(--ink);border-radius:8px;padding:3px 10px;font-weight:700;font-size:13px;white-space:nowrap;letter-spacing:.02em}
+.sp{flex:1}
+.lrow{display:flex!important;align-items:center;justify-content:space-between;gap:8px}.here{border:1px solid var(--line);background:var(--card);color:var(--blue);border-radius:999px;padding:4px 12px;min-height:34px;font-size:13px;font-weight:600;cursor:pointer}.here:disabled{opacity:.6}
+.demo{display:grid;gap:6px;background:#fff7e6;color:#7a4b00;border:1px solid #f3d9a4;border-radius:12px;padding:12px;margin-bottom:14px;font-size:13px}.demo .ghost{min-height:40px;background:#fff}
+tbody tr.ro{cursor:default}
+#role{font-weight:600}
+.carsel{display:flex;align-items:center;gap:6px}.carsel select{min-height:40px;width:auto;max-width:62vw;border:1px solid var(--line);background:var(--soft);color:var(--ink);border-radius:10px;padding:6px 30px 6px 10px;font-weight:700;font-size:14px;letter-spacing:.02em}
+.carsel button{min-width:40px}
+.cars{display:grid;gap:10px;margin-bottom:14px}.carc{border:1px solid var(--line);border-radius:12px;padding:12px 12px 2px;position:relative}.carc.on{border-color:var(--blue)}.carc .x{position:absolute;top:6px;right:6px;border:0;background:none;color:var(--red);cursor:pointer;min-height:36px;padding:0 8px;font-size:13px}.carc .x:disabled{color:var(--mut);cursor:default}
+.lang{display:flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.lang button{border:0;background:none;padding:6px 12px;min-height:40px;cursor:pointer;font-size:13px;font-weight:600;color:inherit}
+.lang button[aria-pressed=true]{background:var(--blue);color:#fff}
+.ib{border:1px solid var(--line);background:none;border-radius:10px;min-height:40px;padding:6px 14px;cursor:pointer;font-weight:600;font-size:14px}
+main{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;padding:16px max(3vw,12px) 32px;align-items:start}
+@media(min-width:1100px){main{grid-template-columns:420px minmax(0,1fr)}}
+section{background:var(--card);border-radius:16px;box-shadow:var(--sh);padding:20px}
+h2{font-size:17px;margin:0 0 14px;font-weight:700}
+label.f{display:block;margin:0 0 12px}
+label.f>span,.lbl{display:block;font-size:12px;font-weight:500;color:var(--mut);margin-bottom:5px}
+input[type=text],input[type=number],input[type=date],select{width:100%;min-height:46px;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:10px 12px;font-size:16px}
+input:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid color-mix(in srgb,var(--blue) 35%,transparent);outline-offset:1px;border-color:var(--blue)}
+.row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;background:var(--soft);border-radius:12px;margin-bottom:14px}
+.seg button{border:0;background:none;min-height:44px;border-radius:9px;font-weight:600;cursor:pointer;font-size:15px;color:var(--mut)}
+.seg button[aria-pressed=true].b{background:var(--blue);color:#fff;box-shadow:var(--sh)}
+.seg button[aria-pressed=true].p{background:var(--navy);color:var(--card);box-shadow:var(--sh)}
+.ac{position:relative}
+.ac ul{position:absolute;z-index:20;left:0;right:0;top:100%;margin:6px 0 0;padding:6px;list-style:none;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 32px rgb(16 24 40/.16);max-height:340px;overflow:auto}
+.ac li{padding:9px 10px;border-radius:8px;cursor:pointer;line-height:1.25}
+.ac li b{font-weight:600}
+.ac li small{display:block;color:var(--mut);font-size:12.5px}
+.ac li[aria-selected=true],.ac li:hover{background:var(--bsoft)}
+.ac li.mine b::before{content:"★ ";color:var(--blue)}
+.ac .note{color:var(--mut);font-size:13px;padding:8px 10px;cursor:default}
+.swap{display:flex;justify-content:flex-end;margin:-6px 0 4px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
+.chips:empty{display:none}
+.chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 12px;min-height:36px;cursor:pointer;font-size:13px;text-align:left;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.chip:hover{border-color:var(--blue)}
+.chip b{font-weight:600}
+.km{display:flex;align-items:baseline;gap:8px;margin:4px 0 14px;padding:14px 16px;border-radius:12px;background:var(--bsoft)}
+.km .big{font-size:clamp(30px,5vw,38px);font-weight:700;line-height:1;font-variant-numeric:tabular-nums;color:var(--blue)}
+.km .est{font-size:12.5px;color:var(--mut);margin-left:auto}
+.chk{display:flex;align-items:center;gap:10px;min-height:44px;margin:0 0 8px;cursor:pointer}
+.chk input{width:20px;height:20px;accent-color:var(--blue)}
+.go{width:100%;min-height:52px;border:0;border-radius:12px;background:var(--blue);color:#fff;font-size:16px;font-weight:600;cursor:pointer}
+.go:hover{filter:brightness(1.07)}
+.go:disabled{opacity:.45;cursor:not-allowed}
+.bar{display:flex;gap:8px;margin-top:8px}
+.bar>*{flex:1}
+.ghost{min-height:46px;border:1px solid var(--line);border-radius:12px;background:var(--card);cursor:pointer;font-weight:600}
+.danger{border-color:var(--red);color:var(--red)}
+.msg{min-height:22px;font-size:14px;margin-top:8px;color:#12a150}
+.msg.err{color:var(--red)}
+.mhead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 12px;margin-bottom:14px}
+.mhead h2{margin:0}
+.mnav{display:flex;align-items:center;gap:6px}
+.mnav button{width:40px;height:40px;border:1px solid var(--line);border-radius:10px;background:var(--card);cursor:pointer;font-size:18px}
+.mnav strong{font-size:15px;font-weight:600;min-width:9em;text-align:center;text-transform:capitalize}
+.tot{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 16px}
+.tot div{padding:12px 14px;border:1px solid var(--line);border-radius:12px}
+.tot span{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--mut)}
+.tot span::before{content:"";width:8px;height:8px;border-radius:50%;background:#cbd2dc}
+.tot .bz span::before{background:var(--blue)}.tot .pz span::before{background:var(--navy)}
+.tot b{display:block;font-size:clamp(20px,3.4vw,26px);font-weight:700;font-variant-numeric:tabular-nums;margin-top:2px}
+.tot b small{font-size:13px;font-weight:500;color:var(--mut)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{font-weight:500;font-size:12px;color:var(--mut);text-align:left;border-bottom:1px solid var(--line);padding:8px;vertical-align:bottom;background:var(--soft)}
+th:first-child{border-radius:8px 0 0 8px}th:last-child{border-radius:0 8px 8px 0}
+td{border-bottom:1px solid var(--line);padding:10px 8px;vertical-align:top}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tbody tr{cursor:pointer}tbody tr:hover{background:var(--soft)}
+tr.sel{background:var(--bsoft)!important}
+td.bz{color:var(--blue);font-weight:600}
+td.pz{font-weight:600}
+.gap{color:var(--red);font-size:11.5px;display:block}
+tfoot td{border-bottom:0;font-weight:700;background:var(--soft)}
+.empty{padding:36px 10px;text-align:center;color:var(--mut);border:1px dashed var(--line);border-radius:12px}
+.exp{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:16px 0 0}
+.exp button{min-height:44px;padding:0 18px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-weight:600;cursor:pointer}
+.exp button:first-child{background:var(--blue);border-color:var(--blue);color:#fff}
+.exp button:disabled{opacity:.45;cursor:not-allowed}
+.sync{font-size:12px;color:var(--mut)}
+@media(max-width:959px){.sync{color:#9aa3b2}}
+dialog{border:0;border-radius:18px;padding:0;width:min(560px,94vw);background:var(--card);color:var(--ink);box-shadow:0 24px 64px rgb(16 24 40/.3)}
+dialog::backdrop{background:rgb(15 20 29/.5)}
+dialog .in{padding:22px}
+.pl{display:flex;gap:8px;align-items:center;border-bottom:1px solid var(--line);padding:8px 0}
+.pl div{flex:1}.pl small{display:block;color:var(--mut)}
+.pl button{border:0;background:none;color:var(--red);cursor:pointer;min-height:40px;padding:0 8px}
+.foot{font-size:12px;color:var(--mut);margin-top:18px}
+.scroll{overflow-x:auto}
+@media(max-width:600px){section{padding:16px;border-radius:14px}main{padding:12px 10px 28px;gap:12px}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut);font-size:12px}.stack td:empty{display:none}.stack tbody tr{border-bottom:1px solid var(--line)}.stack tfoot tr{display:none}.mnav strong{min-width:0}.tot b{font-size:19px}}
+@media(prefers-reduced-motion:no-preference){.flash{animation:fl 1.4s ease-out}@keyframes fl{from{background:var(--bsoft)}}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<div class="app"><nav class="rail" aria-label="nav"><a href="#entry" class="on" aria-label="trip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16V7a1 1 0 0 1 1-1h10v10M14 9h4l3 4v3h-7"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg></a><a href="#log" aria-label="log"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4h6v3H9zM9 12h6M9 16h4"/></svg></a><a href="#" id="railSet" aria-label="settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-2.9 1.2V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-2.9-1.2l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1A1.7 1.7 0 0 0 3 15H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.2-2.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1A1.7 1.7 0 0 0 9 4.6V4.5a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 2.9 1.2l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0 1.2 2.9h.1a2 2 0 1 1 0 4z"/></svg></a></nav><div>
+<header>
+  <h1 data-t="title">Sõidupäevik</h1>
+  <span class="carsel"><select id="carSel" aria-label="Auto"></select><button class="ib" id="carAdd" type="button" aria-label="+">＋</button></span>
+  <span class="sync" id="role"></span><span class="sync" id="sync"></span>
+  <span class="sp"></span>
+  <div class="lang" role="group" aria-label="Keel / Язык"><button id="lEt" aria-pressed="false">EST</button><button id="lRu" aria-pressed="false">RUS</button></div>
+  <button class="ib" id="setBtn" data-t="settings">Seaded</button>
+</header>
+<main>
+<section id="entry">
+  <div class="demo" id="demoBar" hidden><b data-t="demo">Näidisandmed</b><span data-t="demoNote"></span><button type="button" class="ghost danger" id="demoDel" data-t="demoDel">Kustuta näidisandmed</button></div>
+  <p class="empty" id="noCar" hidden data-t="noCars"></p>
+  <h2 id="formTitle" data-t="newTrip">Uus sõit</h2>
+  <form id="f" autocomplete="off" novalidate>
+    <div class="seg" role="group"><button type="button" class="b" id="tB" aria-pressed="true" data-t="business">Ametisõit</button><button type="button" class="p" id="tP" aria-pressed="false" data-t="personal">Isiklik sõit</button></div>
+    <div class="chips" id="routes"></div>
+    <label class="f"><span class="lrow"><span data-t="from">Kust</span><button type="button" class="here" data-for="from" data-t="here">📍 Olen siin</button></span><div class="ac"><input type="text" id="from" placeholder="Narva mnt 5, Tallinn" aria-autocomplete="list"></div></label>
+    <div class="swap"><button type="button" class="ib" id="swap" aria-label="⇅">⇅</button></div>
+    <label class="f"><span class="lrow"><span data-t="to">Kuhu</span><button type="button" class="here" data-for="to" data-t="here">📍 Olen siin</button></span><div class="ac"><input type="text" id="to" placeholder="Riia 142, Tartu" aria-autocomplete="list"></div></label>
+    <div class="chips" id="placeChips"></div>
+    <label class="f"><span data-t="purpose">Sõidu eesmärk</span><input type="text" id="purpose" list="purposes" data-tp="purposePh"></label>
+    <datalist id="purposes"></datalist>
+    <label class="chk"><input type="checkbox" id="round"><span data-t="round">Edasi-tagasi</span></label>
+    <div class="km"><span class="big" id="kmBig">0</span><span>km</span><span class="est" id="kmEst"></span></div>
+    <div class="row">
+      <label class="f"><span data-t="odoStart">Odomeeter algus</span><input type="number" inputmode="numeric" id="os" min="0"></label>
+      <label class="f"><span data-t="km">Km</span><input type="number" inputmode="decimal" id="km" min="0" step="1"></label>
+      <label class="f"><span data-t="odoEnd">Odomeeter lõpp</span><input type="number" inputmode="numeric" id="oe" min="0"></label>
+    </div>
+    <div class="row2">
+      <label class="f"><span data-t="date">Kuupäev</span><input type="date" id="date"></label>
+      <label class="f"><span data-t="driver">Kasutaja</span><input type="text" id="driver"></label>
+    </div>
+    <button class="go" id="save" type="submit" data-t="save">Salvesta sõit</button>
+    <div class="bar" id="editBar" hidden><button type="button" class="ghost" id="cancel" data-t="cancel">Tühista</button><button type="button" class="ghost danger" id="del" data-t="delete">Kustuta</button></div>
+    <div class="msg" id="msg" role="status"></div>
+  </form>
+</section>
+<section id="log">
+  <div class="mhead">
+    <h2 data-t="logTitle">Sõidupäevik</h2><div class="mnav"><button id="prev" aria-label="‹">‹</button><strong id="mLabel"></strong><button id="next" aria-label="›">›</button></div>
+  </div>
+  <div class="tot"><div class="bz"><span data-t="business">Ametisõit</span><b id="sB">0</b></div><div class="pz"><span data-t="personal">Isiklik sõit</span><b id="sP">0</b></div><div><span data-t="total">Läbisõit kokku</span><b id="sT">0</b></div></div>
+  <div id="tbl"></div>
+  <div class="exp"><button id="xPdf">PDF</button><button id="xXls">Excel</button><span class="msg" id="xMsg"></span></div>
+  <p class="foot" data-t="foot">Aadressid: Maa- ja Ruumiameti aadressiandmete süsteem (ADS), 20.11.2026. Kaugus on hinnang: linnulennul × 1,25.</p>
+</section>
+</main>
+</div></div>
+<dialog id="dlg"><form class="in" method="dialog" id="sf">
+  <h2 data-t="settings">Seaded</h2>
+  <p class="lbl" id="accessNote" data-t="access" style="line-height:1.4;background:var(--bsoft);padding:10px 12px;border-radius:10px;color:var(--ink)"></p>
+  <span class="lbl" data-t="cars">Autod</span>
+  <div class="cars" id="carList"></div>
+  <button type="button" class="ghost" id="carNew" style="width:100%;margin-bottom:16px" data-t="addCar">Lisa auto</button>
+  <label class="f"><span data-t="company">Ettevõte</span><input type="text" id="sCo"></label>
+  <span class="lbl" data-t="places">Minu kohad</span>
+  <div id="plist"></div>
+  <div class="row2" style="margin-top:10px">
+    <label class="f"><span data-t="pname">Nimi</span><input type="text" id="pName" data-tp="pnamePh"></label>
+    <label class="f"><span data-t="paddr">Aadress</span><div class="ac"><input type="text" id="pAddr"></div></label>
+  </div>
+  <button type="button" class="ghost" id="pAdd" style="width:100%" data-t="padd">Lisa koht</button>
+  <div class="bar" style="margin-top:16px"><button class="ghost" value="cancel" data-t="cancel">Tühista</button><button class="go" id="sSave" value="ok" data-t="saveSet">Salvesta</button></div>
+</form></dialog>
+<script>
+{
+const T={et:{title:'Sõidupäevik',logTitle:'Kuu sõidud',settings:'Seaded',newTrip:'Uus sõit',editTrip:'Muuda sõitu',business:'Ametisõit',personal:'Isiklik sõit',from:'Kust',to:'Kuhu',purpose:'Sõidu eesmärk',purposePh:'nt kohtumine kliendiga',round:'Edasi-tagasi',odoStart:'Odomeeter algus',odoEnd:'Odomeeter lõpp',km:'Km',date:'Kuupäev',driver:'Kasutaja',save:'Salvesta sõit',update:'Salvesta muudatused',cancel:'Tühista',delete:'Kustuta',sure:'Vajuta uuesti kustutamiseks',total:'Läbisõit kokku',plate:'Reg. number',car:'Mark, mudel',company:'Ettevõte',odo0:'Algnäit (km)',cars:'Autod',addCar:'Lisa auto',carN:'Auto',hasTrips:'on sõite',drivers:'Juhid',driversPh:'Otsi kolleegi nime järgi…',allDrivers:'Kõik juhid',noWrite:'Salvestamine ebaõnnestus: sul pole kirjutamisõigust',boss:'Juht',driverRole:'Juht-autojuht',access:'Kuidas anda töötajatele ligipääs: vajuta lehe ülal „Jaga“ ja kutsu töötaja rolliga Contributor (Osaleja). Siin vali, milliseid autosid ta võib kasutada.',demo:'Näidisandmed',demoDel:'Kustuta näidisandmed',demoNote:'Need on näidissõidud ja -autod. Kustuta need, kui alustad päris andmetega.',noCars:'Sulle pole veel autot määratud. Küsi juhilt.',readOnly:'Ainult vaatamiseks',roleBoss:'Juhataja',roleDrv:'Autojuht',places:'Minu kohad',pname:'Nimi',pnamePh:'nt Kontor',paddr:'Aadress',padd:'Lisa koht',saveSet:'Salvesta',saved:'Salvestatud',deleted:'Kustutatud',needOdo:'Sisesta odomeetri lõpp või km',badOdo:'Lõpunäit peab olema suurem kui algnäit',empty:'Selles kuus pole veel sõite. Lisa esimene sõit vormis.',emptyM:'Selles kuus pole veel sõite.',gap:'vahe eelmise lõpuga',typeMore:'Kirjuta veel paar tähte…',noHit:'Ei leidnud. Võid kirjutada vabalt.',loading:'Otsin…',est:'≈ hinnang marsruudist',kok:'KOKKU',cols:['Kuupäev','Sõidu eesmärk (marsruut)','Odomeetri näit sõitu alustades','Odomeetri näit sõitu lõpetades','Ametisõit km','Isiklik sõit km','Kasutaja'],local:'Andmed on ainult selles brauseris',synced:'Salvestatud pilve',offline:'Pilv pole kättesaadav',noDl:'Allalaadimine pole siin saadaval',dlErr:'Faili ei salvestatud',foot:'Aadressid: Maa- ja Ruumiameti aadressiandmete süsteem (ADS), 20.11.2026. Kaugus on hinnang: linnulennul × 1,25.',myPlace:'Minu koht',recent:'Varem kasutatud',here:'📍 Olen siin',gpsWait:'📍 Otsin…',gpsErr:'Asukohta ei saanud. Luba asukoht brauseris.',gpsNone:'Lähedal aadressi ei leitud'},
+ru:{title:'Sõidupäevik',logTitle:'Поездки за месяц',settings:'Настройки',newTrip:'Новая поездка',editTrip:'Изменить поездку',business:'Служебная',personal:'Личная',from:'Откуда',to:'Куда',purpose:'Цель поездки',purposePh:'напр. встреча с клиентом',round:'Туда и обратно',odoStart:'Одометр в начале',odoEnd:'Одометр в конце',km:'Км',date:'Дата',driver:'Водитель',save:'Сохранить поездку',update:'Сохранить изменения',cancel:'Отмена',delete:'Удалить',sure:'Нажмите ещё раз, чтобы удалить',total:'Всего км',plate:'Госномер',car:'Марка, модель',company:'Компания',odo0:'Начальный пробег (км)',cars:'Машины',addCar:'Добавить машину',carN:'Машина',hasTrips:'есть поездки',drivers:'Водители',driversPh:'Найти сотрудника по имени…',allDrivers:'Все водители',noWrite:'Не сохранилось: нет прав на запись',access:'Как дать доступ работникам: нажмите «Поделиться» вверху страницы и пригласите сотрудника с ролью Contributor (Участник). Здесь выберите, на каких машинах он ездит.',demo:'Пример',demoDel:'Удалить пример',demoNote:'Это пример: машины и поездки для показа. Удалите их, когда начнёте вести настоящие.',noCars:'Вам пока не назначена машина. Попросите руководителя.',readOnly:'Только просмотр',roleBoss:'Руководитель',roleDrv:'Водитель',places:'Мои места',pname:'Название',pnamePh:'напр. Офис',paddr:'Адрес',padd:'Добавить место',saveSet:'Сохранить',saved:'Сохранено',deleted:'Удалено',needOdo:'Введите конечный пробег или км',badOdo:'Конечный пробег должен быть больше начального',empty:'В этом месяце поездок пока нет. Добавьте первую поездку в форме.',emptyM:'В этом месяце поездок пока нет.',gap:'разрыв с предыдущей',typeMore:'Введите ещё пару букв…',noHit:'Не найдено. Можно ввести свободно.',loading:'Ищу…',est:'≈ оценка по маршруту',kok:'KOKKU',cols:['Kuupäev','Sõidu eesmärk (marsruut)','Odomeetri näit sõitu alustades','Odomeetri näit sõitu lõpetades','Ametisõit km','Isiklik sõit km','Kasutaja'],local:'Данные только в этом браузере',synced:'Сохранено в облаке',offline:'Облако недоступно',noDl:'Скачивание здесь недоступно',dlErr:'Файл не сохранён',foot:'Адреса: система адресных данных Maa- ja Ruumiamet (ADS), 20.11.2026. Расстояние — оценка: по прямой × 1,25.',myPlace:'Моё место',recent:'Уже использовали',here:'📍 Я здесь',gpsWait:'📍 Ищу…',gpsErr:'Не удалось определить место. Разрешите геолокацию в браузере.',gpsNone:'Рядом адрес не найден'}};
+const MON={et:['jaanuar','veebruar','märts','aprill','mai','juuni','juuli','august','september','oktoober','november','detsember'],ru:['январь','февраль','март','апрель','май','июнь','июль','август','сентябрь','октябрь','ноябрь','декабрь']};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pad=n=>String(n).padStart(2,'0');
+const today=()=>{const d=new Date();return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())};
+const fmtD=s=>s?s.slice(8,10)+'.'+s.slice(5,7)+'.'+s.slice(0,4):'';
+const num=v=>{const n=parseFloat(String(v).replace(',','.'));return isFinite(n)?n:null};
+const fmtN=n=>Math.round(n).toLocaleString('et-EE');
+let lang=(()=>{try{return localStorage.getItem('sp-lang')}catch(e){}})()||((navigator.language||'').startsWith('ru')?'ru':'et');
+const t=k=>T[lang][k]??T.et[k]??k;
+
+/* ---------- state & storage ---------- */
+let S={settings:{company:'',places:[],cars:[]},trips:{}};
+let carId=(()=>{try{return localStorage.getItem('sp-car')}catch(e){}})()||null;
+const newId=p=>(p||'c')+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+let db=null,U=null,myId=null,myName='',boss=true,mode='local',ready=false;
+function fixSettings(){const s=S.settings;s.places=s.places||[];if(!Array.isArray(s.cars))s.cars=[];if(!s.cars.length)s.cars=[{id:'c1',plate:'',car:'',odo0:null,drivers:[]}];s.cars=s.cars.map(c=>({drivers:[],...c}));const vis=myCars();if(!vis.some(c=>c.id===carId))carId=(vis[0]||s.cars[0]).id}
+function myCars(){const cs=S.settings.cars||[];if(boss||mode==='local')return cs;const mine=cs.filter(c=>!c.drivers||!c.drivers.length||c.drivers.includes(myId));return mine}
+const car=()=>S.settings.cars.find(c=>c.id===carId)||S.settings.cars[0];
+const carOf=tr=>tr.carId||S.settings.cars[0].id;
+const LS='sp-data-v2';
+function loadLocal(){try{const d=JSON.parse(localStorage.getItem(LS)||'null');if(d&&d.trips)S=d}catch(e){}fixSettings()}
+function saveLocal(){if(mode!=='local')return;try{localStorage.setItem(LS,JSON.stringify(S))}catch(e){}}
+loadLocal();
+const clean=o=>JSON.parse(JSON.stringify(o));
+async function W(fn){try{await fn();setSync('synced')}catch(e){setSync('offline');$('msg').className='msg err';$('msg').textContent=t('noWrite')}}
+let setQ=Promise.resolve();
+function saveSettings(){saveLocal();if(mode!=='db')return;const body=clean(S.settings);setQ=setQ.then(()=>W(()=>db.doc('fleet/main').set(body)))}
+function saveTrip(tr){S.trips[tr.id]=tr;saveLocal();if(mode==='db')W(()=>db.doc('trips/'+tr.id).set(clean(tr)))}
+function delTrip(id){delete S.trips[id];saveLocal();if(mode==='db')W(()=>db.doc('trips/'+id).delete())}
+function setSync(k){$('sync').textContent=t(k)}
+function everyTrip(){return Object.values(S.trips)}
+function allTrips(){const id=car().id;return everyTrip().filter(x=>carOf(x)===id)}
+const canEditTrip=tr=>boss||mode==='local'||(tr.by&&tr.by===myId);
+/* people names (ids only are stored) */
+const NAMES={};let namesP=null;
+async function resolveNames(ids){if(!U)return;const need=ids.filter(i=>i&&!(i in NAMES));if(!need.length)return;const ps=await U.profiles(need);let ch=false;for(const i of need){NAMES[i]=ps[i]?.name||'';ch=true}if(ch)renderRows()}
+const who=tr=>tr.driver||(tr.by?NAMES[tr.by]||'':'');
+
+/* ---------- UI: language ---------- */
+function applyLang(){document.documentElement.lang=lang;for(const el of document.querySelectorAll('[data-t]'))el.textContent=t(el.dataset.t);for(const el of document.querySelectorAll('[data-tp]'))el.placeholder=t(el.dataset.tp);$('lEt').setAttribute('aria-pressed',lang==='et');$('lRu').setAttribute('aria-pressed',lang==='ru');$('formTitle').textContent=t(editId?'editTrip':'newTrip');$('save').textContent=t(editId?'update':'save');if(mode==='local')setSync('local');renderAll()}
+$('lEt').onclick=()=>{lang='et';try{localStorage.setItem('sp-lang',lang)}catch(e){}applyLang()};
+$('lRu').onclick=()=>{lang='ru';try{localStorage.setItem('sp-lang',lang)}catch(e){}applyLang()};
+
+/* ---------- address search (ADS shards) ---------- */
+const TRM={'õ':'o','ä':'a','ö':'o','ü':'u','š':'s','ž':'z'};
+const norm=s=>String(s).toLowerCase().replace(/[õäöüšž]/g,c=>TRM[c]).replace(/[^a-z0-9 ]+/g,' ').replace(/\s+/g,' ').trim();
+const STOP=new Set('tn mnt pst pk tee tanav maantee puiestee plats valjak poik kula linn vald alev alevik linnaosa'.split(' '));
+let IDX=null,idxP=null;const shards=new Map();
+function getIdx(){return idxP||(idxP=fetch('adr/index.json').then(r=>r.json()).then(j=>IDX=j).catch(()=>null))}
+function shardFor(tok){if(!IDX)return null;const d=/^\d/.test(tok);const k2=d?'_d':tok.slice(0,2);const lv=IDX.keys[k2];if(!lv)return '';if(lv===2)return k2;if(d)return '_d_';return tok.length>=3?tok.slice(0,3):null}
+function loadShard(k){if(!shards.has(k))shards.set(k,fetch('adr/'+k+'.txt').then(r=>r.ok?r.text():'').then(tx=>tx?tx.split('\n').map(l=>{const p=l.split('\t');const place=p[0][0]==='*';const lab=place?p[0].slice(1):p[0];const ctx=IDX.places[+p[1]]||'';return{lab,ctx,place,lat:+p[2],lon:+p[3],n:norm(lab),nc:norm(ctx)}}):[]).catch(()=>[]));return shards.get(k)}
+async function searchADS(q,noNum){await getIdx();if(!IDX)return{st:'none',items:[]};const toks=norm(q).split(' ').filter(Boolean);const words=toks.filter(w=>!/^\d/.test(w)&&w.length>=2&&!STOP.has(w)&&!/\d/.test(w));const stops=toks.filter(w=>STOP.has(w));const nums=noNum?[]:(q.toLowerCase().match(/\d+[a-z]?(\/\d+)?/g)||[]);
+  const cands=words.length?words:toks.filter(w=>w.length>=2);if(!cands.length)return{st:'more',items:[]};let st='more';
+  for(const main of cands){const k=shardFor(main);if(k===null)continue;if(k===''){st='none';continue}
+    const rows=await loadShard(k);const res=[];
+    for(const r of rows){const lw=r.n.split(' '),cw=r.nc.split(' ');let ok=true,sc=0;
+      if(!lw.some(x=>x.startsWith(main)))continue;
+      for(const w of words){const inL=lw.some(x=>x.startsWith(w));if(inL){sc+=lw[0].startsWith(w)?3:2;if(lw.includes(w))sc+=1}else if(cw.some(x=>x.startsWith(w))){sc+=2}else{ok=false;break}}
+      if(!ok)continue;
+      if(nums.length){const hw=r.lab.toLowerCase().split(/[\s,]+/);for(const d of nums){if(hw.includes(d))sc+=5;else if(hw.some(x=>x.startsWith(d)))sc+=1;else{ok=false;break}}}
+      if(!ok)continue;for(const w of stops)if(lw.includes(w)||cw.includes(w))sc+=2;
+      if(r.place&&!nums.length)sc+=2;if(/^tallinn|^tartu|linn\b/.test(r.nc))sc+=.5;sc-=r.lab.length/100;res.push([sc,r])}
+    st='ok';if(res.length){res.sort((a,b)=>b[0]-a[0]);return{st:'ok',items:res.slice(0,8).map(x=>x[1])}}}
+  if(nums.length&&!noNum)return searchADS(q,true);return{st,items:[]}}
+function mine(q){const n=norm(q);const out=[];const seen=new Set();const add=(lab,ctx,lat,lon,tag)=>{const k=norm(lab+' '+ctx);if(seen.has(k))return;if(n&&!k.includes(n)&&!n.split(' ').every(w=>k.includes(w)))return;seen.add(k);out.push({lab,ctx,lat,lon,mine:tag})};
+  for(const p of S.settings.places)add(p.name,p.addr,p.lat,p.lon,'p');
+  const cnt={};for(const tr of everyTrip())for(const a of [tr.from,tr.to])if(a&&a.t){const k=a.t;cnt[k]=cnt[k]||{n:0,a};cnt[k].n++}
+  for(const {a} of Object.values(cnt).sort((x,y)=>y.n-x.n))add(a.t,'',a.lat,a.lon,'h');
+  return out.slice(0,n?4:6)}
+const ctxU=c=>[...new Set(String(c||'').split(', ').filter(Boolean))];
+const ctxShort=c=>{const p=ctxU(c);if(!p.length)return'';return / vald$/.test(p[0])?p[p.length-1]:p[0]};
+const label=it=>it.mine?it.lab:it.lab+(it.ctx?', '+ctxShort(it.ctx):'');
+function attachAC(inp,onPick){const box=inp.parentElement;let ul=null,items=[],sel=-1,timer=0,seq=0;
+  const close=()=>{ul&&ul.remove();ul=null;sel=-1};
+  const draw=(list,note)=>{close();items=list;if(!list.length&&!note)return;ul=document.createElement('ul');ul.setAttribute('role','listbox');
+    ul.innerHTML=list.map((it,i)=>`<li role="option" data-i="${i}" class="${it.mine?'mine':''}"><b>${esc(it.mine==='p'?it.lab:it.lab)}</b><small>${esc(it.mine==='p'?it.ctx:(it.mine==='h'?t('recent'):ctxU(it.ctx).join(', ')))}</small></li>`).join('')+(note?`<li class="note">${esc(note)}</li>`:'');
+    ul.addEventListener('mousedown',e=>{const li=e.target.closest('li[data-i]');if(li){e.preventDefault();pick(+li.dataset.i)}});box.appendChild(ul)};
+  const pick=i=>{const it=items[i];if(!it)return;const v=it.mine==='p'?(it.ctx||it.lab):label(it);inp.value=v;inp.dataset.lat=it.lat??'';inp.dataset.lon=it.lon??'';close();onPick&&onPick(it)};
+  const run=async()=>{const q=inp.value.trim();const my=seq=++seq;const m=mine(q);if(q.length<2){draw(m);return}draw(m,t('loading'));const r=await searchADS(q);if(my!==seq)return;const all=m.concat(r.items.filter(x=>!m.some(y=>norm(label(y))===norm(label(x)))));draw(all.slice(0,10),r.st==='more'?t('typeMore'):(!all.length?t('noHit'):''))};
+  inp.addEventListener('input',()=>{inp.dataset.lat='';inp.dataset.lon='';clearTimeout(timer);timer=setTimeout(run,140)});
+  inp.addEventListener('focus',()=>{run()});
+  inp.addEventListener('blur',()=>setTimeout(close,150));
+  inp.addEventListener('keydown',e=>{if(!ul)return;const lis=[...ul.querySelectorAll('li[data-i]')];if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();sel=(sel+(e.key==='ArrowDown'?1:-1)+lis.length)%lis.length;lis.forEach((l,i)=>l.setAttribute('aria-selected',i===sel))}else if(e.key==='Enter'&&sel>=0){e.preventDefault();pick(sel)}else if(e.key==='Escape')close()})}
+
+/* ---------- GPS: nearest address ---------- */
+const grid=new Map();
+function cell(i,j){const k=i+'_'+j;if(!grid.has(k))grid.set(k,fetch('grid/'+k+'.txt').then(r=>r.ok?r.text():'').then(tx=>tx?tx.split('\n').map(l=>{const p=l.split('\t');return{lab:p[0],pi:+p[1],lat:+p[2],lon:+p[3]}}):[]).catch(()=>[]));return grid.get(k)}
+async function nearest(lat,lon){await getIdx();const i=Math.floor(lat*50),j=Math.floor(lon*25);const lists=await Promise.all([-1,0,1].flatMap(a=>[-1,0,1].map(b=>cell(i+a,j+b))));let best=null,bd=1e9;for(const L of lists)for(const r of L){const d=hav({lat,lon},r);if(d<bd){bd=d;best=r}}if(!best||bd>3)return null;return{...best,ctx:IDX?IDX.places[best.pi]||'':'',d:bd}}
+document.querySelectorAll('.here').forEach(btn=>btn.onclick=()=>{const inp=$(btn.dataset.for);const m=$('msg');if(!navigator.geolocation){m.className='msg err';m.textContent=t('gpsErr');return}btn.disabled=true;btn.textContent=t('gpsWait');
+  navigator.geolocation.getCurrentPosition(async pos=>{const r=await nearest(pos.coords.latitude,pos.coords.longitude);btn.disabled=false;btn.textContent=t('here');if(!r){m.className='msg err';m.textContent=t('gpsNone');return}setAddr(inp,{t:r.lab+(r.ctx?', '+ctxShort(r.ctx):''),lat:r.lat,lon:r.lon});m.textContent='';kmManual=false;recalc('route')},
+  ()=>{btn.disabled=false;btn.textContent=t('here');m.className='msg err';m.textContent=t('gpsErr')},{enableHighAccuracy:true,timeout:15000,maximumAge:30000})});
+
+/* ---------- distance ---------- */
+const hav=(a,b)=>{const R=6371,r=x=>x*Math.PI/180;const dl=r(b.lat-a.lat),dn=r(b.lon-a.lon);const h=Math.sin(dl/2)**2+Math.cos(r(a.lat))*Math.cos(r(b.lat))*Math.sin(dn/2)**2;return 2*R*Math.asin(Math.sqrt(h))};
+const ll=inp=>{const la=parseFloat(inp.dataset.lat),lo=parseFloat(inp.dataset.lon);return isFinite(la)&&isFinite(lo)?{lat:la,lon:lo}:null};
+
+/* ---------- form ---------- */
+let type='B',kmManual=false,editId=null,delArm=false;
+const F={from:$('from'),to:$('to'),purpose:$('purpose'),os:$('os'),oe:$('oe'),km:$('km'),date:$('date'),driver:$('driver'),round:$('round')};
+function setType(x){type=x;$('tB').setAttribute('aria-pressed',x==='B');$('tP').setAttribute('aria-pressed',x==='P')}
+$('tB').onclick=()=>setType('B');$('tP').onclick=()=>setType('P');
+function lastEnd(excl){let best=null;for(const tr of allTrips()){if(tr.id===excl)continue;if(!best||tr.date>best.date||(tr.date===best.date&&tr.end>best.end))best=tr}return best}
+function routeKm(){const a=ll(F.from),b=ll(F.to);if(!a||!b)return null;let k=hav(a,b)*1.25;if(F.round.checked)k*=2;return Math.max(1,Math.round(k))}
+function learnedKm(){const f=norm(F.from.value),to=norm(F.to.value);if(!f||!to)return null;const hits=allTrips().filter(x=>x.from&&x.to&&norm(x.from.t)===f&&norm(x.to.t)===to&&!!x.round===F.round.checked);if(!hits.length)return null;return hits[hits.length-1].end-hits[hits.length-1].start}
+function recalc(src){const os=num(F.os.value);let km=num(F.km.value),oe=num(F.oe.value);let est='';
+  if(src==='route'&&!kmManual){const lk=learnedKm(),rk=routeKm();const v=lk??rk;if(v!=null){km=v;F.km.value=v;est=lk!=null?'':t('est')}}
+  if(src==='oe'&&os!=null&&oe!=null){km=oe-os;F.km.value=km>=0?km:''}
+  else if(os!=null&&km!=null&&src!=='oe'){F.oe.value=Math.round(os+km)}
+  $('kmBig').textContent=km!=null&&km>=0?fmtN(km):'0';if(src==='route')$('kmEst').textContent=est;else if(src!=='init'&&src!=='os')$('kmEst').textContent=''}
+F.km.addEventListener('input',()=>{kmManual=F.km.value!=='';recalc('km')});
+F.oe.addEventListener('input',()=>{kmManual=F.oe.value!=='';recalc('oe')});
+F.os.addEventListener('input',()=>recalc('os'));
+F.round.addEventListener('change',()=>recalc('route'));
+attachAC(F.from,()=>recalc('route'));attachAC(F.to,()=>recalc('route'));
+F.from.addEventListener('change',()=>recalc('route'));F.to.addEventListener('change',()=>recalc('route'));
+$('swap').onclick=()=>{for(const k of ['value','dataset'])void k;const a={v:F.from.value,la:F.from.dataset.lat,lo:F.from.dataset.lon};F.from.value=F.to.value;F.from.dataset.lat=F.to.dataset.lat||'';F.from.dataset.lon=F.to.dataset.lon||'';F.to.value=a.v;F.to.dataset.lat=a.la||'';F.to.dataset.lon=a.lo||''};
+function setAddr(inp,a){inp.value=a?a.t:'';inp.dataset.lat=a&&a.lat!=null?a.lat:'';inp.dataset.lon=a&&a.lon!=null?a.lon:''}
+function resetForm(){editId=null;delArm=false;kmManual=false;$('editBar').hidden=true;$('formTitle').textContent=t('newTrip');$('save').textContent=t('save');
+  const le=lastEnd();F.date.value=today();F.os.value=le?le.end:(car().odo0??'');F.km.value='';F.oe.value='';F.purpose.value='';F.round.checked=false;F.driver.value='';F.driver.placeholder=myName||'';
+  setAddr(F.from,le&&le.to&&!le.round?le.to:(le&&le.from)||null);setAddr(F.to,null);$('kmBig').textContent='0';$('kmEst').textContent='';renderRows&&markSel()}
+function readTrip(){const os=num(F.os.value),oe=num(F.oe.value);if(os==null||oe==null){return{err:t('needOdo')}}if(oe<os)return{err:t('badOdo')};
+  const ad=inp=>inp.value.trim()?{t:inp.value.trim(),lat:ll(inp)?.lat??null,lon:ll(inp)?.lon??null}:null;
+  return{trip:{id:editId||('t'+Date.now().toString(36)+Math.random().toString(36).slice(2,6)),date:F.date.value||today(),from:ad(F.from),to:ad(F.to),purpose:F.purpose.value.trim(),round:F.round.checked,start:Math.round(os),end:Math.round(oe),type,driver:F.driver.value.trim(),carId:car().id,by:editId?(S.trips[editId]?.by||myId):myId,ts:Date.now()}}}
+$('f').addEventListener('submit',e=>{e.preventDefault();if(!car()){return}const r=readTrip();const m=$('msg');if(r.err){m.className='msg err';m.textContent=r.err;return}
+  if(editId&&S.trips[editId]&&S.trips[editId].demo)r.trip.demo=true;saveTrip(r.trip);
+  m.className='msg';m.textContent=t('saved')+' · '+fmtD(r.trip.date)+' · '+fmtN(r.trip.end-r.trip.start)+' km';
+  cur=r.trip.date.slice(0,7);const sid=r.trip.id;resetForm();renderAll();const row=document.querySelector(`tr[data-id="${sid}"]`);row&&row.classList.add('flash')});
+$('cancel').onclick=()=>{resetForm();$('msg').textContent=''};
+$('del').onclick=()=>{if(!delArm){delArm=true;$('del').textContent=t('sure');return}delTrip(editId);$('msg').className='msg';$('msg').textContent=t('deleted');resetForm();renderAll();$('del').textContent=t('delete')};
+function edit(id){const tr=allTrips().find(x=>x.id===id);if(!tr||!canEditTrip(tr))return;editId=id;delArm=false;kmManual=true;setType(tr.type);setAddr(F.from,tr.from);setAddr(F.to,tr.to);F.purpose.value=tr.purpose||'';F.round.checked=!!tr.round;F.os.value=tr.start;F.oe.value=tr.end;F.km.value=tr.end-tr.start;F.date.value=tr.date;F.driver.value=tr.driver||'';$('kmBig').textContent=fmtN(tr.end-tr.start);$('kmEst').textContent='';
+  $('editBar').hidden=false;$('del').textContent=t('delete');$('formTitle').textContent=t('editTrip');$('save').textContent=t('update');$('msg').textContent='';markSel();if(innerWidth<960)$('entry').scrollIntoView({behavior:'smooth'})}
+
+/* ---------- quick chips ---------- */
+function renderChips(){const c={};for(const tr of allTrips()){if(!tr.to)continue;const k=[tr.from?.t||'',tr.to.t,tr.purpose||'',tr.round?1:0,tr.type].join('|');c[k]=c[k]||{n:0,tr,last:0};c[k].n++;c[k].last=Math.max(c[k].last,tr.ts||0);c[k].tr=tr}
+  const top=Object.values(c).sort((a,b)=>b.n-a.n||b.last-a.last).slice(0,6);
+  $('routes').innerHTML=top.map((x,i)=>{const tr=x.tr;return`<button type="button" class="chip" data-r="${i}" title="${esc((tr.from?.t||'')+' → '+tr.to.t)}"><b>${esc(tr.purpose||short(tr.to.t))}</b> · ${esc(short(tr.from?.t||''))} → ${esc(short(tr.to.t))}${tr.round?' ↺':''} · ${fmtN(tr.end-tr.start)} km</button>`}).join('');
+  $('routes').querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>{const tr=top[+b.dataset.r].tr;if(!editId){setAddr(F.from,tr.from)}setAddr(F.to,tr.to);F.purpose.value=tr.purpose||'';F.round.checked=!!tr.round;setType(tr.type);kmManual=true;F.km.value=tr.end-tr.start;recalc('km')});
+  $('placeChips').innerHTML=S.settings.places.map((p,i)=>`<button type="button" class="chip" data-p="${i}">★ ${esc(p.name)}</button>`).join('');
+  $('placeChips').querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{const p=S.settings.places[+b.dataset.p];const target=F.from.value.trim()&&!F.to.value.trim()?F.to:(document.activeElement===F.from?F.from:F.to);setAddr(target,{t:p.addr||p.name,lat:p.lat,lon:p.lon});kmManual=false;recalc('route')});
+  const ps={};for(const tr of everyTrip())if(tr.purpose)ps[tr.purpose]=(ps[tr.purpose]||0)+1;$('purposes').innerHTML=Object.entries(ps).sort((a,b)=>b[1]-a[1]).slice(0,30).map(([p])=>`<option value="${esc(p)}">`).join('')}
+const short=s=>String(s).split(',')[0];
+
+/* ---------- month log ---------- */
+let cur=today().slice(0,7);
+const monthName=ym=>MON[lang][+ym.slice(5,7)-1]+' '+ym.slice(0,4);
+const shift=(ym,d)=>{let y=+ym.slice(0,4),m=+ym.slice(5,7)+d;while(m<1){m+=12;y--}while(m>12){m-=12;y++}return y+'-'+pad(m)};
+$('prev').onclick=()=>{cur=shift(cur,-1);renderRows()};$('next').onclick=()=>{cur=shift(cur,1);renderRows()};
+const routeText=tr=>{const r=[tr.from?.t,tr.to?.t].filter(Boolean);if(tr.round&&tr.from)r.push(tr.from.t);return[tr.purpose,r.join(' – ')].filter(Boolean).join(': ')};
+function monthTrips(ym){return allTrips().filter(x=>x.date.slice(0,7)===ym).sort((a,b)=>a.date.localeCompare(b.date)||a.start-b.start)}
+function totals(list){let b=0,p=0;for(const x of list){const k=x.end-x.start;if(x.type==='B')b+=k;else p+=k}return{b,p,t:b+p}}
+function renderRows(){$('mLabel').textContent=monthName(cur);const list=monthTrips(cur);const s=totals(list);$('sB').innerHTML=fmtN(s.b)+' <small>km</small>';$('sP').innerHTML=fmtN(s.p)+' <small>km</small>';$('sT').innerHTML=fmtN(s.t)+' <small>km</small>';
+  if(!list.length){$('tbl').innerHTML=`<div class="empty">${esc(t(allTrips().length?'emptyM':'empty'))}</div>`;return}
+  const all=allTrips().slice().sort((a,b)=>a.date.localeCompare(b.date)||a.start-b.start);const prevEnd={};for(let i=1;i<all.length;i++)prevEnd[all[i].id]=all[i-1].end;
+  const c=T.et.cols;
+  $('tbl').innerHTML=`<div class="scroll"><table class="stack"><thead><tr><th>${c[0]}</th><th>${c[1]}</th><th class="n">${c[2]}</th><th class="n">${c[3]}</th><th class="n">${c[4]}</th><th class="n">${c[5]}</th><th>${c[6]}</th></tr></thead><tbody>${list.map(x=>{const k=x.end-x.start;const pe=prevEnd[x.id];const g=pe!=null&&pe!==x.start?`<span class="gap">${esc(t('gap'))}: ${fmtN(x.start-pe)}</span>`:'';
+    return`<tr data-id="${esc(x.id)}"${canEditTrip(x)?'':' class="ro"'}><td class="n">${fmtD(x.date)}</td><td>${esc(routeText(x))}</td><td class="n">${fmtN(x.start)}${g}</td><td class="n">${fmtN(x.end)}</td><td class="n bz">${x.type==='B'?fmtN(k):''}</td><td class="n pz">${x.type==='P'?fmtN(k):''}</td><td>${esc(who(x))}</td></tr>`}).join('')}</tbody><tfoot><tr><td colspan="4" class="n">KOKKU</td><td class="n">${fmtN(s.b)}</td><td class="n">${fmtN(s.p)}</td><td class="n">${fmtN(s.t)}</td></tr></tfoot></table></div>`;
+  $('tbl').querySelectorAll('tbody tr').forEach(r=>r.onclick=()=>edit(r.dataset.id));markSel();resolveNames([...new Set(list.map(x=>x.by).filter(Boolean))])}
+function markSel(){document.querySelectorAll('tbody tr').forEach(r=>r.classList.toggle('sel',r.dataset.id===editId))}
+const carName=(c,i)=>[c.plate,c.car].filter(Boolean).join(' · ')||t('carN')+' '+(i+1);
+function renderHead(){const cs=myCars();$('carSel').innerHTML=cs.map((c)=>`<option value="${esc(c.id)}"${c.id===carId?' selected':''}>${esc(carName(c,S.settings.cars.indexOf(c)))}</option>`).join('');$('carSel').disabled=!cs.length;
+  $('setBtn').hidden=$('carAdd').hidden=$('railSet').hidden=!boss;$('role').textContent=mode==='db'?t(boss?'roleBoss':'roleDrv'):'';
+  const demo=boss&&(S.settings.cars.some(c=>c.demo)||everyTrip().some(x=>x.demo));$('demoBar').hidden=!demo;
+  const none=!cs.length;$('f').hidden=none;$('noCar').hidden=!none}
+$('carSel').onchange=()=>{carId=$('carSel').value;try{localStorage.setItem('sp-car',carId)}catch(e){}resetForm();$('msg').textContent='';renderAll()};
+$('carAdd').onclick=()=>{$('setBtn').click();setTimeout(()=>$('carNew').click(),0)};
+function renderAll(){renderHead();renderChips();renderRows()}
+
+/* ---------- settings ---------- */
+let tmpPlaces=[];
+function drawPlaces(){$('plist').innerHTML=tmpPlaces.map((p,i)=>`<div class="pl"><div><b>${esc(p.name)}</b><small>${esc(p.addr)}</small></div><button type="button" data-x="${i}" aria-label="×">✕</button></div>`).join('');$('plist').querySelectorAll('[data-x]').forEach(b=>b.onclick=()=>{tmpPlaces.splice(+b.dataset.x,1);drawPlaces()})}
+$('railSet').onclick=e=>{e.preventDefault();$('setBtn').click()};
+let tmpCars=[];
+async function driverNames(ids){if(!U)return{};const ps=await U.profiles(ids);const o={};for(const i of ids)o[i]=ps[i]?.name||'?';return o}
+async function drawCars(){const used=new Set(everyTrip().map(carOf));const allIds=[...new Set(tmpCars.flatMap(c=>c.drivers||[]))];const nm=await driverNames(allIds);
+  $('carList').innerHTML=tmpCars.map((c,i)=>`<div class="carc${c.id===carId?' on':''}" data-i="${i}"><button type="button" class="x" data-x="${i}" ${used.has(c.id)||tmpCars.length<2?'disabled':''}>${used.has(c.id)?esc(t('hasTrips')):'✕'}</button><div class="row2"><label class="f"><span>${esc(t('plate'))}</span><input type="text" data-k="plate" value="${esc(c.plate)}"></label><label class="f"><span>${esc(t('car'))}</span><input type="text" data-k="car" value="${esc(c.car)}"></label></div><div class="row2"><label class="f"><span>${esc(t('odo0'))}</span><input type="number" inputmode="numeric" data-k="odo0" value="${esc(c.odo0??'')}"></label>${U&&mode==='db'?`<div class="f"><span class="lbl">${esc(t('drivers'))}</span><div class="ac"><input type="text" class="dq" placeholder="${esc(t('driversPh'))}"></div></div>`:''}</div>${U&&mode==='db'?`<div class="chips dl">${(c.drivers||[]).length?(c.drivers||[]).map(d=>`<button type="button" class="chip" data-d="${esc(d)}">${esc(nm[d]||'?')} ✕</button>`).join(''):`<span class="lbl">${esc(t('allDrivers'))}</span>`}</div>`:''}</div>`).join('');
+  $('carList').querySelectorAll('input[data-k]').forEach(inp=>inp.oninput=()=>{const c=tmpCars[+inp.closest('.carc').dataset.i];c[inp.dataset.k]=inp.dataset.k==='odo0'?num(inp.value):inp.value.trim()});
+  $('carList').querySelectorAll('[data-x]').forEach(b=>b.onclick=()=>{tmpCars.splice(+b.dataset.x,1);drawCars()});
+  $('carList').querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{const c=tmpCars[+b.closest('.carc').dataset.i];c.drivers=(c.drivers||[]).filter(x=>x!==b.dataset.d);drawCars()});
+  $('carList').querySelectorAll('input.dq').forEach(inp=>{const box=inp.parentElement;let ul=null;const close=()=>{ul&&ul.remove();ul=null};
+    const run=async()=>{const hits=await U.search(inp.value.trim());close();if(!hits.length)return;ul=document.createElement('ul');ul.innerHTML=hits.map((h,j)=>`<li data-j="${j}"><b>${esc(h.name)}</b>${h.email?`<small>${esc(h.email)}</small>`:''}</li>`).join('');ul.addEventListener('mousedown',e=>{const li=e.target.closest('li');if(!li)return;e.preventDefault();const h=hits[+li.dataset.j];const c=tmpCars[+inp.closest('.carc').dataset.i];c.drivers=[...new Set([...(c.drivers||[]),h.id])];drawCars()});box.appendChild(ul)};
+    inp.addEventListener('focus',run);inp.addEventListener('input',run);inp.addEventListener('blur',()=>setTimeout(close,150))})}
+const newCarIds=new Set();
+$('carNew').onclick=async()=>{const nc={id:newId('c'),plate:'',car:'',odo0:null,drivers:[]};newCarIds.add(nc.id);tmpCars.push(nc);await drawCars();const ins=$('carList').querySelectorAll('.carc:last-child input');ins[0]&&ins[0].focus()};
+$('setBtn').onclick=()=>{if(!boss)return;newCarIds.clear();const s=S.settings;$('sCo').value=s.company||'';tmpCars=s.cars.map(c=>({...c,drivers:[...(c.drivers||[])]}));drawCars();tmpPlaces=(s.places||[]).map(p=>({...p}));drawPlaces();$('accessNote').hidden=mode!=='db';$('dlg').showModal()};
+attachAC($('pAddr'),it=>{if(!$('pName').value.trim())$('pName').value=it.lab});
+$('pAdd').onclick=()=>{const n=$('pName').value.trim(),a=$('pAddr').value.trim();if(!n&&!a)return;const g=ll($('pAddr'));tmpPlaces.push({name:n||a,addr:a,lat:g?.lat??null,lon:g?.lon??null});$('pName').value='';$('pAddr').value='';$('pAddr').dataset.lat='';drawPlaces()};
+$('sf').addEventListener('submit',e=>{if(e.submitter&&e.submitter.value!=='ok')return;const s=S.settings;s.company=$('sCo').value.trim();if(tmpCars.length)s.cars=tmpCars;const fresh=s.cars.filter(c=>newCarIds.has(c.id));if(fresh.length)carId=fresh[fresh.length-1].id;newCarIds.clear();s.places=tmpPlaces;fixSettings();saveSettings();if(!editId)resetForm();renderAll()});
+$('demoDel').onclick=()=>{if(!$('demoDel').dataset.arm){$('demoDel').dataset.arm=1;$('demoDel').textContent=t('sure');return}delete $('demoDel').dataset.arm;$('demoDel').textContent=t('demoDel');
+  for(const tr of everyTrip())if(tr.demo)delTrip(tr.id);const s=S.settings;s.cars=s.cars.filter(c=>!c.demo);if(!s.cars.length)s.cars=[{id:newId('c'),plate:'',car:'',odo0:null,drivers:[]}];s.places=(s.places||[]).filter(p=>!p.demo);fixSettings();saveSettings();resetForm();renderAll()};
+
+/* ---------- export ---------- */
+const libs={};function lib(src){return libs[src]||(libs[src]=new Promise((ok,no)=>{const s=document.createElement('script');s.src=src;s.onload=ok;s.onerror=no;document.head.appendChild(s)}))}
+let dl=null;
+async function save(filename,data){const m=$('xMsg');m.className='msg';if(!dl){const a=document.createElement('a');a.href=URL.createObjectURL(data instanceof Blob?data:new Blob([data]));a.download=filename;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},2000);m.textContent=t('saved')+': '+filename;return}try{await dl.save({filename,data});m.textContent=t('saved')+': '+filename}catch(e){m.className='msg err';m.textContent=e&&e.code==='declined'?'':t('dlErr')+(e&&e.code?' ('+e.code+')':'')}}
+function exportRows(){const list=monthTrips(cur);const s=totals(list);return{list,s,rows:list.map(x=>{const k=x.end-x.start;return[fmtD(x.date),routeText(x),x.start,x.end,x.type==='B'?k:'',x.type==='P'?k:'',who(x)]})}}
+const fileBase=()=>'Soidupaevik_'+(car().plate||'auto').replace(/[^\w-]+/g,'')+'_'+cur;
+const headLines=()=>{const s=S.settings;const mn=MON.et[+cur.slice(5,7)-1]+' '+cur.slice(0,4);return[['Sõidupäevik',mn],['Sõiduk',[car().plate,car().car].filter(Boolean).join(', ')],['Ettevõte',s.company||'']]};
+$('xXls').onclick=async()=>{try{await lib('https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js')}catch(e){$('xMsg').textContent=t('dlErr');return}
+  const {rows,s}=exportRows();const aoa=[...headLines(),[],T.et.cols,...rows,['','KOKKU','','',s.b,s.p,'Läbisõit kokku: '+s.t]];const ws=XLSX.utils.aoa_to_sheet(aoa);ws['!cols']=[{wch:11},{wch:60},{wch:14},{wch:14},{wch:12},{wch:12},{wch:20}];const wb=XLSX.utils.book_new();XLSX.utils.book_append_sheet(wb,ws,cur);
+  const out=XLSX.write(wb,{bookType:'xlsx',type:'array'});save(fileBase()+'.xlsx',new Blob([out]))};
+$('xPdf').onclick=async()=>{try{await lib('https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js');await lib('https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.8.2/jspdf.plugin.autotable.min.js')}catch(e){$('xMsg').textContent=t('dlErr');return}
+  const {rows,s}=exportRows();const doc=new jspdf.jsPDF({orientation:'landscape',unit:'mm',format:'a4'});const h=headLines();doc.setFont('helvetica','bold');doc.setFontSize(16);doc.text('Sõidupäevik — '+h[0][1],14,16);doc.setFont('helvetica','normal');doc.setFontSize(10);doc.text('Sõiduk: '+(h[1][1]||'—')+'     Ettevõte: '+(h[2][1]||'—'),14,23);
+  doc.autoTable({startY:28,head:[T.et.cols],body:rows.map(r=>r.map(v=>typeof v==='number'?fmtN(v):v)),foot:[['','','','KOKKU',fmtN(s.b),fmtN(s.p),'Kokku: '+fmtN(s.t)]],theme:'grid',styles:{fontSize:9,cellPadding:1.8,lineColor:[150,150,150],lineWidth:.15},headStyles:{fillColor:[255,255,255],textColor:20,fontStyle:'bold',lineWidth:.3},footStyles:{fillColor:[225,225,225],textColor:20,fontStyle:'bold'},columnStyles:{0:{cellWidth:22},1:{cellWidth:'auto'},2:{cellWidth:28,halign:'right'},3:{cellWidth:28,halign:'right'},4:{cellWidth:22,halign:'right'},5:{cellWidth:22,halign:'right'},6:{cellWidth:34}}});
+  const y=doc.lastAutoTable.finalY+14;doc.text('Allkiri: ______________________',200,Math.min(y,195));save(fileBase()+'.pdf',doc.output('blob'))};
+
+/* ---------- boot ---------- */
+resetForm();applyLang();getIdx();
+(async()=>{try{dl=await claude.use('downloads')}catch(e){}})();
+(async()=>{try{[db,U]=await Promise.all([claude.use('db'),claude.use('user')])}catch(e){db=null}
+  if(U){try{const me=await U.me();myId=me.id;myName=me.name||'';boss=!!me.canEdit||!!me.isOwner}catch(e){}}
+  if(!db){mode='local';boss=true;setSync('local');renderAll();return}
+  mode='db';S={settings:{company:'',places:[],cars:[]},trips:{}};const tm=setTimeout(()=>setSync('offline'),10000);let gotS=false,gotT=false;
+  const done=()=>{if(!gotS||!gotT)return;clearTimeout(tm);setSync('synced');fixSettings();if(!editId){const fresh=!F.km.value&&!F.oe.value&&!F.to.value;if(fresh)resetForm()}renderAll()};
+  db.doc('fleet/main').onSnapshot(d=>{if(d.metadata.fromCache&&!d.exists&&!gotS)return;gotS=true;S.settings={company:'',places:[],cars:[],...clean(d.data()||{})};done()},e=>{gotS=true;setSync('offline');done()});
+  db.collection('trips').onSnapshot(q=>{if(q.metadata.fromCache&&q.empty&&!gotT)return;gotT=true;const o={};for(const d of q.docs){o[d.id]={...d.data(),id:d.id}}S.trips=o;done()},e=>{gotT=true;setSync('offline');done()})})();
+}
+</script>
+</body>
+</html>

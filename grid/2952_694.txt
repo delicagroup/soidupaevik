@@ -1,0 +1,9 @@
+Mahu	3167	59.04052	27.76221
+Karoli vaatetorn	3167	59.05500	27.76939
+Mardika	3167	59.04169	27.76902
+Permisküla metskond 156	3167	59.05445	27.77023
+Permisküla metskond 157	3167	59.05719	27.76645
+Permisküla metskond 190	3167	59.05401	27.76228
+Struuga maastikukaitseala 11	3167	59.04408	27.76153
+Struuga maastikukaitseala 12	3167	59.05062	27.76133
+Karolistruuga	3167	59.05494	27.76863

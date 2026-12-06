@@ -1,0 +1,28 @@
+9310030 Carl Robert Jakobsoni tänav L1	823	58.65152	25.04204
+9310030 Carl Robert Jakobsoni tänav L2	823	58.65330	25.03995
+9310030 Carl Robert Jakobsoni tänav L3	823	58.65631	25.03644
+9310030 Carl Robert Jakobsoni tänav L4	823	58.65820	25.03435
+9310031 Carl Robert Jakobsoni tänav L5	823	58.66076	25.03552
+9310032 Carl Robert Jakobsoni tänav L6	823	58.65923	25.03331
+9310033 Carl Robert Jakobsoni tänav L7	823	58.65720	25.03616
+Callenmarks	1399	59.20759	23.52567
+Callenmarks	3597	59.17138	23.60604
+Canterimõisa	2849	58.06479	26.59399
+Carl Robert Jakobsoni tänav	465	59.33631	25.32253
+Carl Robert Jakobsoni tänav L3	161	59.34967	26.35613
+Carl Robert Jakobsoni tänav L4	161	59.35213	26.35458
+Carl Robert Jakobsoni tänav T1	161	59.34830	26.35793
+Carl Robert Jakobsoni tänav T1	2	58.36767	25.59212
+Carl Robert Jakobsoni tänav T1	254	58.38385	26.70561
+Carl Robert Jakobsoni tänav T1	49	59.43225	24.76962
+Carl Robert Jakobsoni tänav T15	254	58.38093	26.70128
+Carl Robert Jakobsoni tänav T2	161	59.35195	26.35418
+Carl Robert Jakobsoni tänav T2	2	58.36580	25.60975
+Carl Robert Jakobsoni tänav T2	49	59.43349	24.77066
+Carl Robert Jakobsoni tänav T3	2	58.36707	25.59675
+Carl Robert Jakobsoni tänav T7	254	58.38250	26.70360
+Carl Timoleon von Neffi tänav	175	59.32355	26.37085
+Carla	587	59.39011	24.51194
+Casa-Nostra	292	58.14989	26.98248
+Klaas-Catu	892	57.81880	23.23887
+Villa-Capriccio	292	58.15014	26.97114

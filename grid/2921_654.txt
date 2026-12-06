@@ -1,0 +1,11 @@
+Laeva metskond 16	2446	58.43246	26.18768
+Laeva metskond 21	2565	58.42490	26.19149
+Tilu	1192	58.42348	26.17800
+Alam-Pedja looduskaitseala 130	1192	58.43903	26.16142
+Alam-Pedja looduskaitseala 20	2446	58.43411	26.17776
+Alam-Pedja looduskaitseala 35	1192	58.42998	26.17281
+Alam-Pedja looduskaitseala 40	1192	58.42551	26.17693
+Alam-Pedja looduskaitseala 42	1192	58.43366	26.17052
+Alam-Pedja looduskaitseala 67	2446	58.42601	26.17880
+Tasa	1192	58.43562	26.17000
+Kimeli	1192	58.43722	26.16809

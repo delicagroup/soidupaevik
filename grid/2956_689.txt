@@ -1,0 +1,3 @@
+Permisküla metskond 4	2857	59.13889	27.56797
+Permisküla metskond 6	4647	59.12969	27.56705
+Kassisaare-Kamarna tee L1	4647	59.12538	27.59175

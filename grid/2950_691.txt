@@ -1,0 +1,8 @@
+Permisküla metskond 45	1210	59.01367	27.66882
+Permisküla metskond 47	1210	59.00767	27.65630
+Permisküla metskond 48	1210	59.00686	27.64494
+Permisküla metskond 58	1210	59.00642	27.66571
+Permisküla metskond 81	1210	59.01366	27.64181
+13111 Kauksi-Vasknarva tee	1210	59.00665	27.66815
+Rabametsa	1210	59.00864	27.67196
+Rabapüü	1210	59.00471	27.67895

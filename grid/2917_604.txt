@@ -1,0 +1,6 @@
+Audru metskond 125	2194	58.35281	24.19834
+Lindi looduskaitseala 4	2194	58.34306	24.18823
+Potsepa liivamaardla	2194	58.35413	24.19683
+Potsepa liivamaardla 1	2194	58.35342	24.17560
+Kaalukoja	2194	58.35395	24.19533
+Kiviveski	2194	58.35496	24.19615

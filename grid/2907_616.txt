@@ -1,0 +1,4 @@
+Tammemetsa	1622	58.15716	24.64072
+Laiksaare metskond 26	1622	58.15339	24.67456
+Laiksaare metskond 4	1622	58.14867	24.67729
+Timmkanali tee	2413	58.14171	24.65221

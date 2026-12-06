@@ -1,0 +1,8 @@
+Tänavjärve tee L1	164	59.22977	23.83276
+Vihterpalu metskond 43	164	59.23537	23.83339
+Vihterpalu metskond 45	164	59.23580	23.82848
+Vihterpalu metskond 94	164	59.22587	23.83454
+Vihterpalu metskond 96	164	59.22093	23.83230
+Lepikumetsa	164	59.23169	23.83555
+Põlendiku tee	164	59.23903	23.82709
+Kuusiku	164	59.22372	23.83398

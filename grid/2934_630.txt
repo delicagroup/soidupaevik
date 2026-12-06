@@ -1,0 +1,7 @@
+Vändra metskond 3	3195	58.69520	25.22263
+Kellissaare liivakarjäär	3195	58.69236	25.21745
+Tõrvaaugu-Määrasmaa	3195	58.69614	25.20215
+Põldsaare	3195	58.68954	25.20477
+Väiksearu	3195	58.69855	25.20360
+Soosaare	3358	58.68365	25.23273
+Raealt-Kuusiku	3358	58.68593	25.23216

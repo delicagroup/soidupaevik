@@ -1,0 +1,5 @@
+Turbavälja	3430	58.47976	27.20125
+Alatskivi metskond 1	3430	58.46046	27.20675
+Alatskivi metskond 220	3430	58.47909	27.23530
+Poldri pumbajaam	3430	58.47818	27.22810
+Poldrivälja tee L4	3430	58.47815	27.22864

@@ -1,0 +1,6 @@
+Saunametsa-Tammuru tee	1836	58.31722	24.83467
+Kilingi metskond 9	1836	58.30795	24.83632
+Lodja metskond 99	1836	58.30223	24.82501
+Maasikselja	1836	58.31249	24.82829
+Haavasaare	1836	58.31544	24.82769
+Kikepera harjutusväli 1	1836	58.31592	24.83014

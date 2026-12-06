@@ -1,0 +1,3 @@
+Aegviidu metskond 118	684	59.37486	25.54632
+Koitjärve metskond 16	684	59.37029	25.54554
+Puraviku	1327	59.37077	25.52991

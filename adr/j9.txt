@@ -1,0 +1,8 @@
+Aleksander Puškini tänav J9	178	59.38642	28.18615
+Jõesuu tänav J9	178	59.41155	28.15911
+Mõisniku tänav J9	233	58.31617	26.73465
+Paruni tänav J9	233	58.31059	26.73180
+Pihlaka tänav J9	2290	58.42662	26.02717
+Põik tänav J9	778	57.83395	26.53311
+Ringtee J9	234	58.32091	26.69981
+Ülase tänav J9	198	59.33722	27.30313

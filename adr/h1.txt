@@ -1,0 +1,39 @@
+Aidamehe H1	691	58.41054	26.73216
+Hanerohu H1	691	58.41242	26.73062
+Hobuvankri haljak H1	21	59.49660	24.89338
+Joodi haljasala H1	850	58.88003	25.52483
+Jõesuu haljasala H1	178	59.40839	28.16321
+Kaevu haljasala H1	850	58.89200	25.57058
+Kalamaja haljasala H1	920	59.00388	22.74122
+Kalda haljasala H1	178	59.36558	28.20463
+Karu haljak H1	3	59.52056	24.83354
+Kooli haljasala H1	2032	59.23165	24.20416
+Kurereha H1	691	58.41200	26.74428
+Lepakopli haljasala H1	920	59.00498	22.74944
+Linnaku haljak H1	3	59.50526	24.81554
+Lubja haljak H1	12	59.51304	24.84887
+Maahaldja haljak H1	21	59.48761	24.92481
+Metsa haljasala H1	561	59.20432	25.10777
+Mündi haljasala H1	850	58.87040	25.54694
+Nurme haljak H1	3	59.52009	24.83546
+Nuutri haljasala H1	920	58.99644	22.75463
+Paepanga haljak H1	12	59.50833	24.84400
+Pirnipuu haljak H1	4	59.46576	24.96193
+Rabalille haljak H1	656	59.49786	24.85098
+Raudrohu H1	691	58.41063	26.73071
+Raudtee haljasala H1	850	58.87999	25.54816
+Rehepapi H1	691	58.41133	26.74001
+Rehetare H1	691	58.41236	26.72776
+Ristiku haljasala H1	850	58.88460	25.53649
+Silla roheala H1	809	58.41550	24.67080
+Sillaotsa haljasala H1	2887	58.90620	25.57838
+Sindi kalmistu H1	809	58.39562	24.64015
+Sireli haljasala H1	2032	59.23334	24.19940
+Sojamaa H1	3196	58.49800	26.67760
+Soo haljasala H1	850	58.89399	25.56502
+Soojuse haljasala H1	2032	59.23418	24.21127
+Sõpruse park H1	3	59.50325	24.82676
+Tollimetsa haljasala H1	609	58.81808	25.42063
+Tuisula H1	3196	58.49985	26.67486
+Uus haljasala H1	850	58.88377	25.54888
+Viigi haljak H1	62	59.54676	24.79618

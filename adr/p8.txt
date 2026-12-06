@@ -1,0 +1,8 @@
+Ahtme haljasala P8	1091	59.31296	27.44078
+Ahtme park P8	1091	59.32342	27.42366
+Aleviku haljasala P8	531	58.33323	24.00187
+Põhja haljasala P8	796	59.39813	27.35718
+Raudtee park P8	809	58.40246	24.65646
+Tõrvandi haljasala P8	234	58.32340	26.70513
+Uhti haljasala P8	591	58.28640	26.71762
+Ülase haljasala P8	198	59.32664	27.26516

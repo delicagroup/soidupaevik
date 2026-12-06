@@ -1,0 +1,24 @@
+Fedkini	414	59.04075	27.26678
+Fedora	227	58.38298	27.51338
+Fedora tee	227	58.38298	27.51384
+Feeri	1630	57.98882	25.66934
+Feerimetsa	1630	57.98436	25.66209
+Feeripõllu	1630	57.98619	25.66391
+Feliksi	3386	58.72005	27.05524
+Feliksi	4211	58.95515	22.67038
+Feliksi	643	59.04062	27.70724
+Feliksi/1	643	59.04079	27.70717
+Feodori	1692	59.03080	27.21056
+Feodori	982	59.00688	27.32517
+Ferdinand Gustav Adoffi tänav L3	161	59.34850	26.36408
+Ferdinand Gustav Adoffi tänav T1	161	59.34745	26.36062
+Ferdinand Johann Wiedemanni skväär	149	58.94549	23.53085
+Ferdinand Johann Wiedemanni tänav	49	59.43598	24.77996
+Ferdinand Johann Wiedemanni tänav	609	58.80865	25.43463
+Ferdinand Johann Wiedemanni tänava lõik 1	149	58.94931	23.53611
+Ferdinand Johann Wiedemanni tänava lõik 2	149	58.94789	23.53479
+Ferdinand Johann Wiedemanni tänava lõik 3	149	58.94656	23.53338
+Ferdinand Kerstensoni	3662	58.57352	24.79533
+Ferscheli	400	58.99832	27.27583
+Hansi-Ferdi	2796	57.80041	26.51762
+Männiku fekaalipumpla	2880	59.33473	24.67782

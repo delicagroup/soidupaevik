@@ -1,0 +1,8 @@
+Õmma turbaraba	655	58.96415	24.11132
+Õmma turbatootmisala	655	58.96512	24.09700
+Mulgusoo	655	58.97791	24.11104
+Märjamaa metskond 242	655	58.97895	24.11074
+Märjamaa metskond 243	655	58.96579	24.08049
+Märjamaa metskond 71	655	58.96260	24.08409
+Sõeru-Tarna	655	58.96337	24.11936
+Õmmaraba	655	58.97602	24.10231

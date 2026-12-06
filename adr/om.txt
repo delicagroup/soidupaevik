@@ -1,0 +1,134 @@
+*Omedu küla	4755	58.77023	27.00877
+43 Aovere-Kallaste-Omedu tee	1520	58.50973	26.89279
+43 Aovere-Kallaste-Omedu tee	1604	58.74340	27.06597
+43 Aovere-Kallaste-Omedu tee	1616	58.52690	27.06182
+43 Aovere-Kallaste-Omedu tee	1721	58.77830	26.98507
+43 Aovere-Kallaste-Omedu tee	1725	58.61164	27.14103
+43 Aovere-Kallaste-Omedu tee	1739	58.66742	27.15106
+43 Aovere-Kallaste-Omedu tee	1740	58.69206	27.14622
+43 Aovere-Kallaste-Omedu tee	1809	58.44958	26.81053
+43 Aovere-Kallaste-Omedu tee	2182	58.67951	27.14834
+43 Aovere-Kallaste-Omedu tee	2273	58.54163	27.10213
+43 Aovere-Kallaste-Omedu tee	231	58.61142	27.14059
+43 Aovere-Kallaste-Omedu tee	238	58.66044	27.15260
+43 Aovere-Kallaste-Omedu tee	2572	58.52887	27.02546
+43 Aovere-Kallaste-Omedu tee	2681	58.63870	27.15871
+43 Aovere-Kallaste-Omedu tee	2822	58.51154	26.93060
+43 Aovere-Kallaste-Omedu tee	3518	58.62284	27.15136
+43 Aovere-Kallaste-Omedu tee	3550	58.49548	26.86246
+43 Aovere-Kallaste-Omedu tee	3820	58.56199	27.12074
+43 Aovere-Kallaste-Omedu tee	3920	58.52490	27.00700
+43 Aovere-Kallaste-Omedu tee	507	58.64472	27.15903
+43 Aovere-Kallaste-Omedu tee L1	3820	58.55482	27.11588
+43 Aovere-Kallaste-Omedu tee L10	3049	58.58584	27.12425
+43 Aovere-Kallaste-Omedu tee L11	3049	58.58640	27.12412
+43 Aovere-Kallaste-Omedu tee L12	3049	58.58629	27.12450
+43 Aovere-Kallaste-Omedu tee L13	3049	58.58718	27.12400
+43 Aovere-Kallaste-Omedu tee L14	3049	58.58792	27.12440
+43 Aovere-Kallaste-Omedu tee L15	3049	58.59138	27.12501
+43 Aovere-Kallaste-Omedu tee L16	3049	58.59140	27.12457
+43 Aovere-Kallaste-Omedu tee L17	3049	58.59389	27.12593
+43 Aovere-Kallaste-Omedu tee L18	1725	58.59595	27.12713
+43 Aovere-Kallaste-Omedu tee L19	1725	58.59678	27.12791
+43 Aovere-Kallaste-Omedu tee L2	2975	58.57259	27.12530
+43 Aovere-Kallaste-Omedu tee L20	1725	58.59582	27.12712
+43 Aovere-Kallaste-Omedu tee L21	1725	58.59909	27.13120
+43 Aovere-Kallaste-Omedu tee L23	1725	58.60267	27.13771
+43 Aovere-Kallaste-Omedu tee L24	1725	58.60348	27.13797
+43 Aovere-Kallaste-Omedu tee L26	1725	58.60538	27.13907
+43 Aovere-Kallaste-Omedu tee L27	1725	58.60684	27.13893
+43 Aovere-Kallaste-Omedu tee L28	1725	58.59738	27.12850
+43 Aovere-Kallaste-Omedu tee L29	1725	58.59967	27.13291
+43 Aovere-Kallaste-Omedu tee L3	2975	58.57029	27.12506
+43 Aovere-Kallaste-Omedu tee L31	1725	58.60028	27.13411
+43 Aovere-Kallaste-Omedu tee L33	1725	58.60166	27.13600
+43 Aovere-Kallaste-Omedu tee L34	1725	58.60205	27.13649
+43 Aovere-Kallaste-Omedu tee L35	1725	58.60252	27.13708
+43 Aovere-Kallaste-Omedu tee L36	1725	58.60656	27.13908
+43 Aovere-Kallaste-Omedu tee L37	1725	58.60461	27.13913
+43 Aovere-Kallaste-Omedu tee L4	2975	58.57575	27.12654
+43 Aovere-Kallaste-Omedu tee L5	2975	58.57063	27.12477
+43 Aovere-Kallaste-Omedu tee L6	2975	58.57384	27.12563
+43 Aovere-Kallaste-Omedu tee L7	3049	58.57870	27.12676
+43 Aovere-Kallaste-Omedu tee L8	3049	58.58982	27.12413
+43 Aovere-Kallaste-Omedu tee L9	3049	58.58483	27.12489
+43 Aovere-Kallaste-Omedu tee T1	238	58.66539	27.15148
+43 Aovere-Kallaste-Omedu tee T2	238	58.66176	27.15229
+43 Aovere-Kallaste-Omedu tee T3	238	58.66049	27.15275
+43 Aovere-Kallaste-Omedu tee T4	238	58.66086	27.15223
+43 Aovere-Kallaste-Omedu tugimaantee	3820	58.54899	27.11146
+43 Aovere-Omedu-Kallaste tee L32	1725	58.60092	27.13476
+Oma	3408	59.12080	25.65998
+Oma alajaam	1638	58.30567	26.87822
+Oma põllumaa	1895	58.28124	25.68757
+Oma-Nigula	1675	57.98137	26.63188
+Omaette	684	59.27752	25.68034
+Omajuure	662	58.52212	22.22611
+Omakolde	3088	58.64789	24.99040
+Omandi	4248	58.83786	22.77730
+Omanurga	189	58.93614	22.43129
+Omarikivi	269	58.32484	23.90205
+Omasaare	2873	58.78753	22.86649
+Omasoo	1321	58.97000	24.30557
+Omasoo	2261	59.00589	24.30093
+Omasoo	3549	58.90796	22.90157
+Omatalu	2573	58.99371	23.23975
+Omatse	3160	58.10958	26.45997
+Omavalitsuse	3070	59.10557	24.32325
+Ombergi	3736	59.04631	26.61609
+Ombre	1003	59.62570	25.68557
+Ombre	1723	58.69630	23.79468
+Ombre	3858	58.70422	23.73831
+Omedu	689	58.77454	26.98921
+Omedu alajaam	1721	58.77332	27.00014
+Omedu keskus	1721	58.77661	26.98981
+Omedu koolimaja	1721	58.77224	27.01521
+Omedu kordon	1853	58.78215	26.96766
+Omedu külaväljak	1721	58.77332	27.01490
+Omedu puhkerand	1721	58.77847	26.98842
+Omedu vaatlustorn	689	58.78015	26.97736
+Omedu-Liiva	1721	58.77490	26.99525
+Omedu-Liiva	689	58.77101	26.95735
+Omelga	4017	58.86814	25.98395
+Omelka	4245	57.72075	27.13743
+Omelka	4716	57.72320	27.12363
+Omelko	4655	57.71607	27.11705
+Omelko	4716	57.71913	27.11742
+Omelkosaare	4245	57.71767	27.14017
+Omelku	4716	57.72474	27.11674
+Omena	1618	58.78398	22.82765
+Omleri	1579	59.35826	26.42140
+Omma	3257	58.89210	22.45300
+Ommi	2627	58.56106	24.13629
+Ommi	3387	57.68983	27.30524
+Ommi	4161	59.27196	27.28322
+Ommi	4435	59.25351	27.31566
+Ommiku	367	58.14699	25.82709
+Omra	2119	59.28747	27.23536
+Omrati	771	57.96302	27.00559
+Omrati/1	771	57.96498	27.00422
+Omri	3648	57.71916	27.15077
+Vana-Õmbleja	1678	58.11714	25.97789
+Väike-Õmblejapõllu	626	58.24854	25.83179
+Õmbleja	1194	58.27361	25.90607
+Õmbleja	1678	58.11174	25.98622
+Õmbleja	2303	58.64149	24.61097
+Õmbleja	2953	58.74934	26.86785
+Õmbleja	3452	58.27389	25.80071
+Õmbleja	626	58.24788	25.82553
+Õmbleja-Tüma tee	626	58.23110	25.83454
+Õmbleja/1	626	58.24840	25.82558
+Õmblejametsa	626	58.24323	25.82481
+Õmblejaniidu	626	58.24338	25.81682
+Õmblejanna	2953	58.74980	26.86576
+Õmblejapõllu	626	58.24248	25.82226
+Õmblejatuka	626	58.24380	25.81862
+Õmbluse	381	58.14197	24.01203
+Õmbluse	626	58.24174	25.82794
+Õmma	655	58.95362	24.09977
+Õmma rabatee	655	58.94650	24.09228
+Õmma tee L1	2398	59.01552	24.10980
+Õmma turbaraba	655	58.96415	24.11132
+Õmma turbatootmisala	655	58.96512	24.09700
+Õmmaraba	655	58.97602	24.10231
+Õmmiku	1356	58.37780	26.86626

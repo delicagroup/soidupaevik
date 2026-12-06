@@ -1,0 +1,12 @@
+Kikka sidevõimenduspunkt	3065	57.96479	27.42992
+Veriora gaasikraanisõlm	3065	57.96594	27.42829
+Ilumetsa metskond 111	3065	57.97482	27.41411
+Ilumetsa metskond 115	3065	57.96399	27.41265
+Ilumetsa metskond 116	3065	57.96689	27.42967
+Ilumetsa metskond 173	1818	57.96029	27.43714
+Ilumetsa metskond 53	1818	57.96133	27.43665
+Ilumetsa metskond 57	3065	57.96631	27.41134
+Tartu-Petseri 64,3-66,9 km	3065	57.97137	27.40620
+18101 Ilumetsa-Rõssa tee	3065	57.96540	27.41046
+90 Põlva-Karisilla tee	3065	57.96652	27.41041
+Pärna	3065	57.96801	27.41158

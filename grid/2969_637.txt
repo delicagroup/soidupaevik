@@ -1,0 +1,5 @@
+Kolga metskond 79	684	59.38000	25.49847
+Metsamaja	684	59.38551	25.48671
+Raudoja liivakarjäär	684	59.38290	25.48222
+Soodla veehoidla V1	684	59.38681	25.48399
+Tõrrepõhja	684	59.38230	25.50336

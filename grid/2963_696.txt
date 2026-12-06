@@ -1,0 +1,10 @@
+Sildoki	721	59.27382	27.86453
+Narva metskond 122	721	59.27618	27.84654
+Narva metskond 48	721	59.27078	27.85784
+Vaivara metskond 20	716	59.26650	27.86756
+Masti	716	59.26619	27.87618
+Elevaatori	721	59.27818	27.85358
+Narva karjääri tööstusterritoorium	716	59.26860	27.85973
+Narva karjääri tööstusterritoorium/1	716	59.26830	27.85304
+Kauramäe	721	59.27238	27.87488
+Sõsara	716	59.26726	27.84272

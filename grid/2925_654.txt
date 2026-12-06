@@ -1,0 +1,6 @@
+Kooli	2397	58.50338	26.17385
+Kursi metskond 16	2397	58.51110	26.18499
+Alam-Pedja looduskaitseala 53	2397	58.51094	26.17826
+Alam-Pedja looduskaitseala 54	2397	58.51846	26.18262
+Alam-Pedja looduskaitseala 55	2397	58.51131	26.16231
+Käppoja	2397	58.50302	26.18456

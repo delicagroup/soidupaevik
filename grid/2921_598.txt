@@ -1,0 +1,3 @@
+Varbla metskond 113	1750	58.42316	23.95174
+Kastna-Riidamaa-Jäärumetsa tee	1750	58.42618	23.92908
+Kaiste	1750	58.42668	23.95558

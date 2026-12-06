@@ -1,0 +1,20 @@
+Harjutusväljak K1	2327	59.42393	25.61979
+Kasemetsa kraav K1	3	59.52576	24.81963
+Narva-Jõesuu kraav K1	695	59.44088	28.00979
+Narva-Jõesuu kraav K10	695	59.43564	28.00539
+Narva-Jõesuu kraav K11	695	59.43617	28.00636
+Narva-Jõesuu kraav K12	695	59.43690	28.00760
+Narva-Jõesuu kraav K13	695	59.43773	28.00892
+Narva-Jõesuu kraav K14	695	59.43847	28.01012
+Narva-Jõesuu kraav K15	695	59.43928	28.01150
+Narva-Jõesuu kraav K16	695	59.43994	28.01266
+Narva-Jõesuu kraav K17	695	59.44428	28.01941
+Narva-Jõesuu kraav K18	695	59.44514	28.02153
+Pärnamäe kraav K1	2239	59.50110	24.86446
+Rannavalli kraav K1	1374	59.52993	24.80005
+Rannavälja kraav K1	1374	59.53192	24.79900
+Veriora-Pahtpää kergtee K1	294	58.01036	27.35359
+Veriora-Viluste kergtee K1	294	58.00380	27.34495
+Veriora-Viluste kergtee K11	3655	57.99439	27.33442
+Veriora-Viluste kergtee K12	3655	57.99375	27.33381
+Veriora-Viluste kergtee K13	3655	57.99311	27.33297

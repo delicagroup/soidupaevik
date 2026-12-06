@@ -1,0 +1,3 @@
+Sonda metskond 22	1170	59.29551	26.77106
+Sonda metskond 37	1170	59.29538	26.77566
+Miila-Kaanisoo tee T3	1170	59.29511	26.77245

@@ -1,0 +1,10 @@
+Kännu	227	58.37959	27.47830
+Putu	227	58.37993	27.47820
+Peipsi	227	58.37565	27.47850
+Peipsiveere looduskaitseala 13	227	58.37248	27.47979
+Peipsiveere looduskaitseala 14	227	58.37432	27.47863
+Peipsiveere looduskaitseala 15	227	58.37672	27.47817
+Peipsiveere looduskaitseala 16	227	58.37818	27.47773
+Peipsiveere looduskaitseala 17	227	58.37920	27.47806
+Peipsiveere looduskaitseala 5	1463	58.36350	27.44234
+Paju	227	58.37301	27.47952

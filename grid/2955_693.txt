@@ -1,0 +1,5 @@
+Permisküla metskond 19	2010	59.10964	27.73092
+Permisküla metskond 57	974	59.10561	27.75792
+Käänaku	974	59.10686	27.75728
+Puhatu looduskaitseala 3	974	59.11555	27.75934
+Männitaguse	974	59.11052	27.75522

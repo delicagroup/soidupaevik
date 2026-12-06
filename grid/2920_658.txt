@@ -1,0 +1,15 @@
+Turba	2565	58.41556	26.32546
+Laeva metskond 172	3965	58.40178	26.34794
+Laidevahe looduskaitseala 2	2565	58.40932	26.32277
+Ilvese	2565	58.41370	26.33322
+Alam-Pedja looduskaitseala 108	2565	58.41090	26.33519
+Alam-Pedja looduskaitseala 110	2289	58.41093	26.35890
+Alam-Pedja looduskaitseala 14	2661	58.40445	26.32395
+Alam-Pedja looduskaitseala 140	3965	58.40601	26.33868
+Alam-Pedja looduskaitseala 141	3965	58.40373	26.33107
+Alam-Pedja looduskaitseala 15	3965	58.40300	26.34059
+Alam-Pedja looduskaitseala 30	2446	58.41991	26.34048
+Alam-Pedja looduskaitseala 31	2446	58.41746	26.34378
+Alam-Pedja looduskaitseala 32	2446	58.41404	26.35474
+Ala-Kiho	3965	58.40044	26.32910
+Uku	2446	58.41874	26.34141

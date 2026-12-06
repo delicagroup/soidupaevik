@@ -1,0 +1,5 @@
+Koitjärve metskond 6	1901	59.43855	25.70555
+Pikkjärve	1901	59.42982	25.68573
+Põhja-Kõrvemaa looduskaitseala 4	1901	59.43099	25.68466
+Männiseljaku	1901	59.43624	25.71527
+Suureseljaku	1901	59.43596	25.70903

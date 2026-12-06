@@ -1,0 +1,4 @@
+Kloostri metskond 42	1577	59.14686	24.03856
+Vihterpalu metskond 85	1577	59.15431	24.00040
+Vihterpalu metskond 86	1577	59.14306	24.00312
+Vihterpalu metskond 87	1577	59.15742	24.02942

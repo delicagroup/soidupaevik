@@ -1,0 +1,3 @@
+Alatskivi metskond 113	3383	58.42041	27.00074
+Alatskivi metskond 225	3383	58.43959	27.03883
+Alatskivi metskond 9	3383	58.43256	27.01570

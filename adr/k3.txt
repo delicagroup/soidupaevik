@@ -1,0 +1,4 @@
+Kalmistu K3	80	58.26582	22.52670
+Narva-Jõesuu kraav K3	695	59.42991	27.99567
+Selgise liivakarjäär K3	3996	58.56781	26.97372
+Veriora-Viluste kergtee K3	294	58.00158	27.34221

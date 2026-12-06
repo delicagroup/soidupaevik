@@ -1,0 +1,10 @@
+Laevaremonditehase harutee R7	51	59.45505	24.69383
+Majaka raudteeharu R7	119	59.35201	24.06533
+Naissaare raudtee R7	2890	59.59918	24.51245
+Paljassaare raudtee R7	51	59.45498	24.70893
+Raudteeharu R7	4	59.45201	24.97858
+Sadama raudtee R7	4	59.48796	24.96594
+Supelrand R7	695	59.45879	28.02978
+Tapa-Narva raudtee R7	385	59.35915	27.07051
+Tapa-Tartu raudtee R7	480	58.63228	26.55691
+Tartu-Valga raudtee R7	1627	58.06557	26.24371

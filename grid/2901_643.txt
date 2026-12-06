@@ -1,0 +1,5 @@
+Taagepera metskond 10	1782	58.02702	25.74293
+Taagepera metskond 121	2368	58.02111	25.72757
+Taagepera metskond 44	1782	58.03762	25.72357
+Põhja-Soonaba	2368	58.02437	25.72445
+Vana Kalda	1782	58.03913	25.72462

@@ -1,0 +1,4 @@
+Ahtme metskond 156	881	59.31108	27.60241
+Ahtme metskond 157	881	59.30261	27.61261
+Ahtme metskond 40	881	59.30590	27.62796
+Ahtme metskond 48	881	59.31769	27.62815

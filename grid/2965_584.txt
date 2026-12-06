@@ -1,0 +1,4 @@
+Osmussaare tuletorn 425	4494	59.30362	23.36113
+Osmussaare tuletornlinnak	4494	59.30313	23.36180
+Osmussaare tuletornlinnak/1	4494	59.30319	23.36266
+Osmussaare tuletornlinnak/2	4494	59.30322	23.36185

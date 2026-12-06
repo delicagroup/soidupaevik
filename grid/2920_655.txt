@@ -1,0 +1,7 @@
+Kupu sihtkaitsevöönd 1	2565	58.40787	26.22084
+Rõngaskoolme sihtkaitsevöönd 1	2565	58.41635	26.20945
+Samblasaare sihtkaitsevöönd	2827	58.40119	26.22000
+Alam-Pedja looduskaitseala 5	2565	58.41750	26.22678
+Peebu	2565	58.41137	26.21192
+Kapsta	2565	58.41669	26.23490
+Jaago	2565	58.41911	26.23003

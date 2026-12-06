@@ -1,0 +1,8 @@
+Rõuge metskond 33	4037	57.81038	26.87729
+Rõuge metskond 70	4037	57.80346	26.86985
+Rõuge metskond 71	4037	57.81176	26.86681
+Nursipalu linnak	4037	57.81806	26.85022
+Pohla	4037	57.80895	26.84172
+Nursipalu harjutusväli 2	4037	57.80174	26.86774
+Nursipalu harjutusväli 3	4037	57.81572	26.86178
+Nursipalu harjutusväli 4	4037	57.80586	26.86330

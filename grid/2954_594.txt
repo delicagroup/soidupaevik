@@ -1,0 +1,3 @@
+Piirsalu metskond 29	2037	59.09366	23.79066
+Riguldi metskond 8	2037	59.08877	23.76578
+Leidissoo maastikukaitseala 9	2037	59.09645	23.77132

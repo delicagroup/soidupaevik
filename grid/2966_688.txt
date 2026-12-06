@@ -1,0 +1,14 @@
+Ahtme metskond 110	881	59.32007	27.55919
+Ahtme metskond 147	2127	59.33127	27.52312
+Ahtme metskond 19	881	59.32785	27.55706
+Ahtme metskond 49	2127	59.32049	27.53446
+Laialepa	2016	59.32006	27.52303
+Laiamänni	2016	59.32182	27.52205
+Ahtme-Viivikonna raudtee 11	2127	59.32237	27.53406
+Ahtme-Viivikonna raudtee 12	881	59.32092	27.55447
+Ahtme-Viivikonna raudtee 23	2127	59.32165	27.54527
+Ahtme-Viivikonna raudtee 24	881	59.32149	27.54833
+Kose ümbersõidu tee	2016	59.32137	27.52245
+Suurekivi	881	59.32039	27.54941
+Pähklimäe	2127	59.32103	27.54512
+Pähklimäe	881	59.32140	27.54715

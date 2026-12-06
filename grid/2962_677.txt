@@ -1,0 +1,3 @@
+Maidla metskond 29	3694	59.24036	27.10742
+Maidla metskond 40	3694	59.24548	27.11905
+Maidla metskond 9	3694	59.24878	27.10220

@@ -1,0 +1,12 @@
+Alo tuulik	814	58.61374	24.76534
+Gunnari tuulik	814	58.61988	24.78724
+Gustavi tuulik	814	58.61117	24.77014
+Kaarli tuulik	814	58.61734	24.79203
+Kristeli tuulik	814	58.61632	24.76055
+Kuido tuulik	814	58.61558	24.77880
+Maikeni tuulik	814	58.61815	24.77393
+Moonika tuulik	814	58.61301	24.78359
+Reelika tuulik	814	58.60678	24.76154
+Tõnissoni tuulik	814	58.61043	24.78839
+Vändra metskond 106	814	58.61120	24.79517
+Vändra metskond 55	814	58.61218	24.79981

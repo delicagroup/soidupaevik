@@ -1,0 +1,10 @@
+Sirgala mets 2	881	59.33659	27.63753
+Abrissi	881	59.33034	27.61422
+Ahtme metskond 22	881	59.33467	27.63609
+Ahtme metskond 47	881	59.32696	27.62149
+Ahtme metskond 53	881	59.33328	27.60856
+Ahtme metskond 54	881	59.32942	27.60942
+Ahtme metskond 55	881	59.33611	27.62869
+Süsinõmme liivakarjäär	881	59.33335	27.61699
+Ahtme-Viivikonna raudtee 14	881	59.33221	27.61805
+Ahtme-Viivikonna raudtee 22	881	59.33168	27.61642

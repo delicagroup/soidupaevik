@@ -1,0 +1,3 @@
+Türi metskond 1	1013	58.90851	25.27399
+Vahastu metskond 19	1684	58.91299	25.24232
+Kummassaare	1013	58.90063	25.27526

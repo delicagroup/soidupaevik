@@ -1,0 +1,13 @@
+Mahtra looduskaitseala 20	339	59.13993	25.00457
+Mahtra looduskaitseala 22	339	59.12103	25.00385
+Mahtra looduskaitseala 78	1532	59.12305	25.03521
+Metsise	339	59.12257	25.01565
+Vahastu metskond 10	339	59.13736	25.00446
+Vahastu metskond 11	339	59.12503	25.00019
+Vahastu metskond 2	339	59.13001	25.00975
+Vahastu metskond 6	339	59.12611	25.02334
+Vahastu metskond 8	339	59.13375	25.00619
+Vahastu metskond 9	339	59.12693	25.01361
+Soojõe	1532	59.13100	25.02272
+Suursoo	339	59.12135	25.02429
+Matsisoo	339	59.12079	25.02678

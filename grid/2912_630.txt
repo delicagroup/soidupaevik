@@ -1,0 +1,7 @@
+Kanaküla metskond 2	3489	58.24992	25.20188
+Kanaküla metskond 21	3489	58.24350	25.22515
+Kanaküla metskond 23	3489	58.25420	25.23625
+Kanaküla metskond 3	3489	58.25437	25.22446
+Kanaküla metskond 30	3489	58.24981	25.22139
+Suurepõllu	3489	58.24860	25.23234
+Palejõe	3489	58.25048	25.22902

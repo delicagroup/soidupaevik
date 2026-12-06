@@ -1,0 +1,3 @@
+Kullamaa metskond 133	3152	58.78762	23.76401
+Kullamaa metskond 136	2539	58.78055	23.78937
+Kullamaa metskond 143	4258	58.79315	23.78737

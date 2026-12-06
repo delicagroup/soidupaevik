@@ -1,0 +1,5 @@
+Ahtme metskond 21	881	59.33905	27.58324
+Ahtme metskond 79	881	59.32137	27.56957
+Linnu tee L7	881	59.32106	27.56961
+Ahtme-Viivikonna raudtee 13	881	59.32167	27.56940
+Ahtme-Viivikonna raudtee 19	881	59.32704	27.59422

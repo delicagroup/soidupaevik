@@ -1,0 +1,100 @@
+Hatiku vkt, Oja tee 1	566	58.09279	26.99929
+Hatiku vkt, Oja tee 2	566	58.09229	26.99814
+Hatiku vkt, Oja tee 3	566	58.09301	26.99962
+Hatiku vkt, Oja tee 4	566	58.09247	26.99875
+Hatiku vkt, Oja tee 5	566	58.09327	26.99987
+Hatiku vkt, Oja tee 6	566	58.09229	26.99915
+Hatiku vkt, Oja tee 8	566	58.09238	26.99977
+Hatiku vkt	566	58.09342	26.99794
+Hatiku vkt, Kesktee 1	566	58.09520	26.99934
+Hatiku vkt, Kesktee 10	566	58.09412	26.99998
+Hatiku vkt, Kesktee 11	566	58.09359	26.99856
+Hatiku vkt, Kesktee 12	566	58.09383	26.99979
+Hatiku vkt, Kesktee 13	566	58.09312	26.99790
+Hatiku vkt, Kesktee 14	566	58.09354	26.99949
+Hatiku vkt, Kesktee 15	566	58.09327	26.99713
+Hatiku vkt, Kesktee 16	566	58.09338	26.99937
+Hatiku vkt, Kesktee 17	566	58.09322	26.99665
+Hatiku vkt, Kesktee 18	566	58.09308	26.99913
+Hatiku vkt, Kesktee 19	566	58.09325	26.99590
+Hatiku vkt, Kesktee 20	566	58.09283	26.99832
+Hatiku vkt, Kesktee 21	566	58.09343	26.99501
+Hatiku vkt, Kesktee 22	566	58.09260	26.99771
+Hatiku vkt, Kesktee 23	566	58.09368	26.99470
+Hatiku vkt, Kesktee 24	566	58.09290	26.99744
+Hatiku vkt, Kesktee 25	566	58.09348	26.99417
+Hatiku vkt, Kesktee 26	566	58.09262	26.99699
+Hatiku vkt, Kesktee 28	566	58.09248	26.99663
+Hatiku vkt, Kesktee 3	566	58.09497	26.99892
+Hatiku vkt, Kesktee 30	566	58.09247	26.99628
+Hatiku vkt, Kesktee 32	566	58.09297	26.99605
+Hatiku vkt, Kesktee 32a	566	58.09234	26.99593
+Hatiku vkt, Kesktee 34	566	58.09239	26.99569
+Hatiku vkt, Kesktee 36	566	58.09262	26.99539
+Hatiku vkt, Kesktee 38	566	58.09246	26.99486
+Hatiku vkt, Kesktee 40	566	58.09243	26.99469
+Hatiku vkt, Kesktee 42	566	58.09296	26.99433
+Hatiku vkt, Kesktee 44	566	58.09269	26.99348
+Hatiku vkt, Kesktee 5	566	58.09479	26.99908
+Hatiku vkt, Kesktee 7	566	58.09456	26.99933
+Hatiku vkt, Kesktee 8	566	58.09461	26.99994
+Hatiku vkt, Kesktee 9	566	58.09419	26.99930
+Hatiku vkt, Mäe tee 1	566	58.09365	26.99907
+Hatiku vkt, Mäe tee 10	566	58.09434	26.99696
+Hatiku vkt, Mäe tee 11	566	58.09380	26.99690
+Hatiku vkt, Mäe tee 12	566	58.09440	26.99640
+Hatiku vkt, Mäe tee 13	566	58.09375	26.99668
+Hatiku vkt, Mäe tee 14	566	58.09425	26.99567
+Hatiku vkt, Mäe tee 15	566	58.09356	26.99645
+Hatiku vkt, Mäe tee 16	566	58.09407	26.99578
+Hatiku vkt, Mäe tee 17	566	58.09342	26.99614
+Hatiku vkt, Mäe tee 18	566	58.09390	26.99551
+Hatiku vkt, Mäe tee 2	566	58.09422	26.99882
+Hatiku vkt, Mäe tee 20	566	58.09389	26.99490
+Hatiku vkt, Mäe tee 22	566	58.09359	26.99512
+Hatiku vkt, Mäe tee 3	566	58.09382	26.99865
+Hatiku vkt, Mäe tee 4	566	58.09449	26.99851
+Hatiku vkt, Mäe tee 5	566	58.09385	26.99822
+Hatiku vkt, Mäe tee 6	566	58.09430	26.99798
+Hatiku vkt, Mäe tee 7	566	58.09395	26.99771
+Hatiku vkt, Mäe tee 8	566	58.09440	26.99748
+Hatiku vkt, Mäe tee 9	566	58.09390	26.99737
+Hatiku vkt, Õie tee 1	566	58.09332	26.99870
+Hatiku vkt, Õie tee 1/1	566	58.09304	26.99851
+Hatiku vkt, Õie tee 2	566	58.09356	26.99798
+Hatiku vkt, Õie tee 3	566	58.09324	26.99751
+Hatiku vkt, Õie tee 4	566	58.09358	26.99735
+18155 Kähri-Koorvere tee L4	341	58.09122	26.97292
+Ilumetsa metskond 102	341	58.08989	26.96178
+Ilumetsa metskond 135	341	58.08425	26.98493
+Ilumetsa metskond 139	341	58.08245	26.96921
+Ilumetsa metskond 142	341	58.08823	26.98411
+Ilumetsa metskond 143	341	58.08526	26.96435
+Ilumetsa metskond 188	566	58.09055	26.99221
+Ilumetsa metskond 230	566	58.08496	26.99223
+Ilumetsa metskond 232	566	58.08593	26.99379
+Ilumetsa metskond 91	341	58.09474	26.98226
+Kiidjärve metskond 51	566	58.08379	26.99855
+Metsise	566	58.08051	26.99389
+Kesktee L1	566	58.09368	26.99928
+Kuninga	341	58.09116	26.97363
+Sauna	341	58.09174	26.96883
+Königi	341	58.09083	26.97342
+Tooma	341	58.08967	26.97639
+Kaasiku	566	58.08735	26.99448
+Kadaja karjäär	566	58.08164	26.99126
+Kotka	566	58.08152	26.99386
+Atikoja	341	58.09796	26.99778
+Hainjärve	566	58.08731	26.99231
+Hainjärve tee	566	58.08556	26.99228
+Hatiku	341	58.08899	26.97354
+Hatikumetsa	341	58.08958	26.98280
+Hatikumäe	341	58.08840	26.97607
+Oru	341	58.08613	26.97118
+Hirve	566	58.09542	26.99691
+Hirvepumpla	566	58.09567	26.99992
+Rae	341	58.09048	26.97396
+Jane	566	58.08348	26.99184
+Järve	341	58.09083	26.97225
+Järvemetsa	341	58.09291	26.97687
+Kioma-Jaani	341	58.08255	26.97773

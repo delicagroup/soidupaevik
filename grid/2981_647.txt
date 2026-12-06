@@ -1,0 +1,3 @@
+Lahemaa rahvuspark 15	868	59.62387	25.91154
+Lahemaa rahvuspark 19	868	59.63102	25.90954
+Lahemaa rahvuspark 20	868	59.63263	25.91142

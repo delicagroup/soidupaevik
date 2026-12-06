@@ -1,0 +1,19 @@
+Kuressaare metskond 866	1914	57.91665	22.03000
+Kuressaare metskond 867	1914	57.91521	22.03391
+Sääre looduskaitseala 10	1914	57.91330	22.02505
+Sääre looduskaitseala 11	1914	57.91190	22.02152
+Sääre looduskaitseala 12	1914	57.91098	22.02253
+Sääre looduskaitseala 13	1914	57.91095	22.03061
+Sääre looduskaitseala 3	1914	57.91143	22.03078
+Sääre looduskaitseala 4	1914	57.91080	22.03270
+Sääre looduskaitseala 5	1914	57.90953	22.03260
+Sääre looduskaitseala 6	1914	57.90988	22.03319
+Sääre looduskaitseala 7	1914	57.90988	22.03383
+Sääre looduskaitseala 8	1914	57.91220	22.02545
+Sääre looduskaitseala 9	1914	57.91212	22.02713
+Välja	1914	57.91549	22.03257
+Linnumaa	1914	57.91988	22.02361
+Tiidu	1914	57.91170	22.03215
+Holmi	1914	57.91524	22.03479
+Havisaba	1914	57.91549	22.03824
+Loopsu tee 14	1914	57.91903	22.03923

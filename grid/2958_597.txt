@@ -1,0 +1,7 @@
+Pikasoo	1577	59.16564	23.88189
+Läänemaa Suursoo maastikukaitseala 21	1577	59.16088	23.88074
+Läänemaa Suursoo maastikukaitseala 22	1577	59.16719	23.88193
+Läänemaa Suursoo maastikukaitseala 24	1577	59.16450	23.88150
+Suursoo maastikukaitseala 27	1577	59.16939	23.90900
+Suursoo maastikukaitseala 29	1577	59.17746	23.90284
+Kanarbiku	1577	59.17818	23.91909

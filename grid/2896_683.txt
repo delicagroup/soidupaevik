@@ -1,0 +1,5 @@
+Ilumetsa-Päikeseloojangu	2519	57.93915	27.32397
+Ilumetsa metskond 130	2519	57.93575	27.35501
+Ilumetsa metskond 35	2519	57.92862	27.35157
+Ilumetsa metskond 67	2519	57.93429	27.33698
+18199 Viluste-Lindora tee	2519	57.92904	27.33634

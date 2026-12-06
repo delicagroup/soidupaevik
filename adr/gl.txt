@@ -1,0 +1,60 @@
+Glaseri	3461	57.78020	27.32295
+Gleeseri	1584	58.23168	26.62079
+Gleeseri	3100	58.22936	26.62053
+Glinkini	744	58.07409	27.59994
+Glinkini	750	58.06791	27.56920
+Gloria bastion	178	59.38197	28.19603
+Gloria vallikraav	178	59.38342	28.19910
+Glubi	2693	59.53865	24.53820
+Gluhhovi	3479	58.80043	26.95346
+N. von Glehni põik 3	37	59.38800	24.69245
+N. von Glehni põik 3a	37	59.38775	24.69239
+N. von Glehni põik 4	37	59.38783	24.69156
+N. von Glehni tn 1	37	59.38753	24.68720
+N. von Glehni tn 11	37	59.38812	24.68984
+N. von Glehni tn 12a	37	59.38779	24.69046
+N. von Glehni tn 13	37	59.38817	24.69048
+N. von Glehni tn 14	37	59.38793	24.69077
+N. von Glehni tn 14a	37	59.38766	24.69103
+N. von Glehni tn 15	37	59.38845	24.69100
+N. von Glehni tn 16	37	59.38807	24.69112
+N. von Glehni tn 17	37	59.38827	24.69157
+N. von Glehni tn 18	37	59.38817	24.69212
+N. von Glehni tn 19	37	59.38851	24.69250
+N. von Glehni tn 20	37	59.38805	24.69285
+N. von Glehni tn 21	37	59.38873	24.69296
+N. von Glehni tn 22	37	59.38831	24.69297
+N. von Glehni tn 22/1	37	59.38836	24.69308
+N. von Glehni tn 22/2	37	59.38820	24.69336
+N. von Glehni tn 23	37	59.38885	24.69404
+N. von Glehni tn 24	37	59.38846	24.69367
+N. von Glehni tn 24a	37	59.38845	24.69365
+N. von Glehni tn 25	37	59.38896	24.69485
+N. von Glehni tn 26	37	59.38853	24.69448
+N. von Glehni tn 27	37	59.38904	24.69538
+N. von Glehni tn 28	37	59.38874	24.69497
+N. von Glehni tn 29	37	59.38907	24.69601
+N. von Glehni tn 3	37	59.38767	24.68765
+N. von Glehni tn 31	37	59.38945	24.69639
+N. von Glehni tn 32	37	59.38857	24.69562
+N. von Glehni tn 32a	37	59.38869	24.69532
+N. von Glehni tn 33	37	59.38947	24.69677
+N. von Glehni tn 34	37	59.38877	24.69597
+N. von Glehni tn 34a	37	59.38856	24.69612
+N. von Glehni tn 34b	37	59.38895	24.69593
+N. von Glehni tn 35	37	59.38907	24.69713
+N. von Glehni tn 36	37	59.38880	24.69627
+N. von Glehni tn 38	37	59.38876	24.69705
+N. von Glehni tn 4	37	59.38753	24.68842
+N. von Glehni tn 5	37	59.38797	24.68773
+N. von Glehni tn 5/1	37	59.38786	24.68790
+N. von Glehni tn 5/2	37	59.38801	24.68819
+N. von Glehni tn 6	37	59.38748	24.68891
+N. von Glehni tn 7	37	59.38789	24.68861
+N. von Glehni tn 7a	37	59.38786	24.68898
+N. von Glehni tn 7b	37	59.38790	24.68901
+N. von Glehni tn 7c	37	59.38788	24.68908
+N. von Glehni tn 8	37	59.38755	24.68924
+N. von Glehni tn 9	37	59.38795	24.68938
+Nikolai von Glehni tänav T1	37	59.38693	24.69066
+Uus-Glubi	2693	59.53863	24.53752

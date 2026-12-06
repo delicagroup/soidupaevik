@@ -1,0 +1,7 @@
+Soomaa metskond 55	2466	58.33335	25.00044
+Välinõmme metskond 11	3130	58.32537	25.03023
+Välinõmme metskond 16	3130	58.32671	25.03384
+Välinõmme metskond 17	3130	58.32227	25.02681
+Välinõmme metskond 18	3130	58.32185	25.01229
+Täku-Gustavi	2466	58.33802	25.00623
+Üllikste	3130	58.32481	25.01361

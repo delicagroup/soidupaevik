@@ -1,0 +1,13 @@
+Tagametsa	725	58.32162	22.15115
+Kihelkonna metskond 132	725	58.32535	22.14946
+Kihelkonna metskond 174	4535	58.33921	22.15793
+Kihelkonna metskond 21	725	58.32450	22.13583
+Lagenõmme	725	58.33456	22.13146
+Lagenõmme karjäär	725	58.32538	22.13070
+Lagenõmme karjäär 1	725	58.32416	22.12803
+Lagenõmme karjäär 2	725	58.32598	22.13308
+Lagenõmme karjäär 5	725	58.32076	22.13181
+Lagenõmme kruusakarjäär	725	58.32359	22.12949
+Lagenõmme tee	725	58.33318	22.13104
+Tiinivälja	725	58.32450	22.14629
+Maastiku	725	58.32147	22.14796

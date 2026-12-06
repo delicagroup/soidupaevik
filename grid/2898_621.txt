@@ -1,0 +1,4 @@
+Piirisepa	213	57.97575	24.84228
+Puussepa	213	57.97815	24.84102
+Sookuninga looduskaitseala 1	213	57.97836	24.84403
+Rästiku	213	57.97573	24.84775
